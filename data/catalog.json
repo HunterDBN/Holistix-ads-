@@ -10682,43 +10682,43 @@
   ],
   "price": "19.99",
   "compareAt": "19.99",
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Bird",
     "price": "19.99",
     "compareAt": "19.99",
-    "available": true
+    "available": false
    },
    {
     "title": "Bear",
     "price": "19.99",
     "compareAt": "19.99",
-    "available": true
+    "available": false
    },
    {
     "title": "Turtle",
     "price": "19.99",
     "compareAt": "19.99",
-    "available": true
+    "available": false
    },
    {
     "title": "Cat",
     "price": "19.99",
     "compareAt": "19.99",
-    "available": true
+    "available": false
    },
    {
     "title": "Dog",
     "price": "19.99",
     "compareAt": "19.99",
-    "available": true
+    "available": false
    },
    {
     "title": "Elephant",
     "price": "19.99",
     "compareAt": "19.99",
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -11508,7 +11508,7 @@
     "title": "7",
     "price": "32.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "8",
@@ -16553,31 +16553,31 @@
   ],
   "price": "69.99",
   "compareAt": "69.99",
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Amy Amethyst",
     "price": "69.99",
     "compareAt": "69.99",
-    "available": true
+    "available": false
    },
    {
     "title": "Rosie Rose Quartz",
     "price": "69.99",
     "compareAt": "69.99",
-    "available": true
+    "available": false
    },
    {
     "title": "Callie Clear Quartz",
     "price": "69.99",
     "compareAt": "69.99",
-    "available": true
+    "available": false
    },
    {
     "title": "Obie Obsidian",
     "price": "69.99",
     "compareAt": "69.99",
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -35385,7 +35385,7 @@
     "title": "6\" Pot - Medium",
     "price": "50.00",
     "compareAt": null,
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -40448,13 +40448,13 @@
   ],
   "price": "29.99",
   "compareAt": "29.99",
-  "available": false,
+  "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "29.99",
     "compareAt": "29.99",
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -40528,7 +40528,7 @@
     "title": "Black / Cat Head",
     "price": "249.99",
     "compareAt": "249.99",
-    "available": false
+    "available": true
    },
    {
     "title": "Black / Paw",
@@ -56810,7 +56810,7 @@
     "title": "Black / L",
     "price": "68.00",
     "compareAt": "68.00",
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -60841,7 +60841,7 @@
     "title": "Sac 10g / Vrac",
     "price": "7.95",
     "compareAt": "9.95",
-    "available": true
+    "available": false
    },
    {
     "title": "Sac 500g / Vrac",
@@ -64223,13 +64223,13 @@
   ],
   "price": "12.99",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Default Title",
     "price": "12.99",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -65382,25 +65382,25 @@
    "Tease - Tea Inspired Wellness & Beauty"
   ],
   "price": "115.00",
-  "compareAt": "115.00",
+  "compareAt": "137.00",
   "available": true,
   "variants": [
    {
     "title": "Deep Mint",
     "price": "115.00",
-    "compareAt": "115.00",
+    "compareAt": "137.00",
     "available": true
    },
    {
     "title": "Verbena Pink",
     "price": "115.00",
-    "compareAt": "115.00",
+    "compareAt": "137.00",
     "available": false
    },
    {
     "title": "Oat Straw",
     "price": "115.00",
-    "compareAt": "115.00",
+    "compareAt": "137.00",
     "available": true
    }
   ],
@@ -68746,37 +68746,37 @@
    "Shopify Collective"
   ],
   "price": "44.00",
-  "compareAt": "44.00",
+  "compareAt": null,
   "available": false,
   "variants": [
    {
     "title": "Lemon Iced Tea",
     "price": "44.00",
-    "compareAt": "44.00",
+    "compareAt": null,
     "available": false
    },
    {
     "title": "Pink Lemonade",
     "price": "44.00",
-    "compareAt": "44.00",
+    "compareAt": null,
     "available": false
    },
    {
     "title": "Blue Slushie",
     "price": "44.00",
-    "compareAt": "44.00",
+    "compareAt": null,
     "available": false
    },
    {
     "title": "Peach Rings",
     "price": "44.00",
-    "compareAt": "44.00",
+    "compareAt": null,
     "available": false
    },
    {
     "title": "Cherrylime Slushie",
     "price": "44.00",
-    "compareAt": "44.00",
+    "compareAt": null,
     "available": false
    }
   ],
@@ -69083,31 +69083,31 @@
    "Shopify Collective"
   ],
   "price": "39.99",
-  "compareAt": "44.00",
-  "available": true,
+  "compareAt": null,
+  "available": false,
   "variants": [
    {
     "title": "Cosmic Rose",
     "price": "39.99",
-    "compareAt": "44.00",
-    "available": true
+    "compareAt": null,
+    "available": false
    },
    {
     "title": "Clementine Crush",
     "price": "39.99",
-    "compareAt": "44.00",
-    "available": true
+    "compareAt": null,
+    "available": false
    },
    {
     "title": "Cherry Slushy",
     "price": "39.99",
-    "compareAt": "44.00",
+    "compareAt": null,
     "available": false
    },
    {
     "title": "Unflavored",
     "price": "39.99",
-    "compareAt": "44.00",
+    "compareAt": null,
     "available": false
    }
   ],
@@ -69142,7 +69142,7 @@
     "title": "Pink Paradise",
     "price": "39.99",
     "compareAt": "47.00",
-    "available": true
+    "available": false
    },
    {
     "title": "Royal lemonade",
