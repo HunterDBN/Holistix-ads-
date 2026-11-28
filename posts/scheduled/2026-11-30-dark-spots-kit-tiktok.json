@@ -7,5 +7,14 @@
     "3-step-solution-for-dark-spots-with-bag"
   ],
   "style": "quote-over-product",
-  "dueAt": "2026-11-30T09:00:00-05:00"
+  "dueAt": "2026-11-30T09:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b0af2b5b9b186a7f7b58262",
+      "dueAt": "2026-11-30T14:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-11-28T15:26:45.870Z"
 }

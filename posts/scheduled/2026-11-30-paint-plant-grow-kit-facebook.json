@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "Paint it, plant it, watch it grow. 🌻\n\nThe Paint, Plant & Grow DIY Kit comes with a clay pot, paint, a brush, soil and sunflower seeds: a sunny little project for kids (and fun for all ages). A thoughtful gift for the budding gardener on your list.\n\n$28 CAD.\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #GiftIdeas #KidsCrafts #DIYKit #Sunflower #HealEvolveThrive",
   "image": "creatives/2026-11-30-paint-plant-grow-kit.png",
   "canvaDesign": "https://www.canva.com/design/DAHcIyWzVVc",
@@ -7,5 +7,14 @@
     "kit-paint-plant-grow-diy-kit-with-clay-pot-sunflower-seeds-paint-brush-paint-soil"
   ],
   "style": "split-panel",
-  "dueAt": "2026-11-30T17:00:00-05:00"
+  "dueAt": "2026-11-30T17:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b0af2b687a1e2d7ec712d84",
+      "dueAt": "2026-11-30T22:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-11-28T15:26:46.187Z"
 }
