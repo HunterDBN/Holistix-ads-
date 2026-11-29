@@ -7,5 +7,14 @@
     "advanced-hydration-kit-for-all-skin-types-with-bag"
   ],
   "style": "botanical-card",
-  "dueAt": "2026-12-01T12:30:00-05:00"
+  "dueAt": "2026-12-01T12:30:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b0c7adc3e3c740122dc0b38",
+      "dueAt": "2026-12-01T17:30:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-11-29T19:19:56.701Z"
 }

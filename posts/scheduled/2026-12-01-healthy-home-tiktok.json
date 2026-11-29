@@ -1,5 +1,5 @@
 {
-  "channel": "facebook",
+  "channel": "tiktok",
   "text": "Make home your calmest place. 🏡🌿\n\nOur Healthy Home collection is full of pieces that slow things down: the Takora faux fur throw, woven Origan pendant lights, the sculptural Tadanari wall light and more.\n\nFast shipping + 30-day money-back guarantee.\nShop the collection 👉 holistixhealth.ca/collections/health-home\n\n#HolistixHealth #HealthyHome #CozyHome #HomeDecor #SlowLiving #HealEvolveThrive",
   "image": "creatives/2026-12-01-healthy-home.png",
   "canvaDesign": "https://www.canva.com/design/DAHcU1OfP5s",
@@ -10,5 +10,14 @@
   ],
   "collection": "health-home",
   "style": "photo-band",
-  "dueAt": "2026-12-01T20:00:00-05:00"
+  "dueAt": "2026-12-01T20:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b0c7ade29c771e720cd47d3",
+      "dueAt": "2026-12-02T01:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-11-29T19:19:58.276Z"
 }
