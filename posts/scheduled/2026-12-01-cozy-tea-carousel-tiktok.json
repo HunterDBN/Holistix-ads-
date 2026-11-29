@@ -18,5 +18,14 @@
     "tisane-en-vrac-thuya-lavande"
   ],
   "style": "framed-arch",
-  "dueAt": "2026-12-01T09:00:00-05:00"
+  "dueAt": "2026-12-01T09:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b0bd1a364285fb3376fe680",
+      "dueAt": "2026-12-01T14:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-11-29T07:17:56.022Z"
 }
