@@ -7,5 +7,14 @@
     "evenskyn®-cosmo-ultrasonic-facial-cleanser-scrubber"
   ],
   "style": "quote-over-product",
-  "dueAt": "2026-12-02T09:00:00-05:00"
+  "dueAt": "2026-12-02T09:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b0d2ef0c1f25bc8653147fa",
+      "dueAt": "2026-12-02T14:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-11-30T08:08:16.294Z"
 }
