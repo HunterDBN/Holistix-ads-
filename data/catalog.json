@@ -6318,15 +6318,33 @@
    "MRJCOS",
    "Shopify Collective"
   ],
-  "price": "9.99",
+  "price": "19.99",
   "compareAt": "19.99",
-  "available": true,
+  "available": false,
   "variants": [
    {
-    "title": "Default Title",
-    "price": "9.99",
+    "title": "Open Crotch / Nude Crotchless",
+    "price": "19.99",
     "compareAt": "19.99",
-    "available": true
+    "available": false
+   },
+   {
+    "title": "Open Crotch / Nude Regular",
+    "price": "19.99",
+    "compareAt": "19.99",
+    "available": false
+   },
+   {
+    "title": "Open Crotch / Black Crotchless",
+    "price": "19.99",
+    "compareAt": "19.99",
+    "available": false
+   },
+   {
+    "title": "Open Crotch / Black Regular",
+    "price": "19.99",
+    "compareAt": "19.99",
+    "available": false
    }
   ],
   "images": [
@@ -12643,7 +12661,7 @@
     "title": "8",
     "price": "28.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "9",
@@ -13604,7 +13622,7 @@
     "title": "Or",
     "price": "35.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Argent",
@@ -35263,7 +35281,7 @@
     "title": "4\" - Pot Small / White",
     "price": "20.00",
     "compareAt": null,
-    "available": false
+    "available": true
    },
    {
     "title": "6\" Pot - Medium / White",
@@ -36088,7 +36106,7 @@
     "title": "3.5\" Pot - Small",
     "price": "12.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "6\" Pot - Medium",
@@ -40696,19 +40714,19 @@
   ],
   "price": "139.99",
   "compareAt": "139.99",
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Black",
     "price": "139.99",
     "compareAt": "139.99",
-    "available": true
+    "available": false
    },
    {
     "title": "Grey",
     "price": "139.99",
     "compareAt": "139.99",
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -42530,25 +42548,25 @@
   ],
   "price": "13.99",
   "compareAt": "13.99",
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Buy 1",
     "price": "13.99",
     "compareAt": "13.99",
-    "available": true
+    "available": false
    },
    {
     "title": "Buy 2",
     "price": "25.18",
     "compareAt": "27.98",
-    "available": true
+    "available": false
    },
    {
     "title": "Buy 4",
     "price": "47.57",
     "compareAt": "55.96",
-    "available": true
+    "available": false
    },
    {
     "title": "Buy 8",
@@ -44808,7 +44826,7 @@
     "title": "50g",
     "price": "23.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "100g",
@@ -53905,7 +53923,7 @@
     "title": "Black / 8",
     "price": "56.00",
     "compareAt": "56.00",
-    "available": false
+    "available": true
    },
    {
     "title": "Black / 10",
@@ -60743,13 +60761,13 @@
   ],
   "price": "22.00",
   "compareAt": null,
-  "available": false,
+  "available": true,
   "variants": [
    {
     "title": "25h / 4oz",
     "price": "22.00",
     "compareAt": null,
-    "available": false
+    "available": true
    }
   ],
   "images": [
