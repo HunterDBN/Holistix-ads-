@@ -7,5 +7,14 @@
     "heated-neck-pillow-massager"
   ],
   "style": "framed-arch",
-  "dueAt": "2026-12-02T12:30:00-05:00"
+  "dueAt": "2026-12-02T12:30:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b0dcce9e290f6bb35c771fa",
+      "dueAt": "2026-12-02T17:30:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-11-30T19:22:17.585Z"
 }
