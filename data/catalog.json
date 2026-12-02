@@ -6219,13 +6219,13 @@
   ],
   "price": "74.99",
   "compareAt": "119.99",
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "M",
     "price": "74.99",
     "compareAt": "119.99",
-    "available": true
+    "available": false
    },
    {
     "title": "L",
@@ -9601,13 +9601,13 @@
    "Shopify Collective"
   ],
   "price": "98.50",
-  "compareAt": "99.98",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "98.50",
-    "compareAt": "99.98",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -9631,13 +9631,13 @@
    "Shopify Collective"
   ],
   "price": "60.00",
-  "compareAt": "61.00",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "60.00",
-    "compareAt": "61.00",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -9661,13 +9661,13 @@
    "Shopify Collective"
   ],
   "price": "55.65",
-  "compareAt": "56.75",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "55.65",
-    "compareAt": "56.75",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -9795,13 +9795,13 @@
    "Shopify Collective"
   ],
   "price": "32.50",
-  "compareAt": "32.50",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "32.50",
-    "compareAt": "32.50",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -9850,19 +9850,19 @@
    "Shopify Collective"
   ],
   "price": "45.00",
-  "compareAt": "45.95",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "5 Pairs",
     "price": "45.00",
-    "compareAt": "45.95",
+    "compareAt": null,
     "available": true
    },
    {
     "title": "1 Pair",
     "price": "9.95",
-    "compareAt": "9.95",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -9971,13 +9971,13 @@
    "Shopify Collective"
   ],
   "price": "45.00",
-  "compareAt": "45.00",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "45.00",
-    "compareAt": "45.00",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -10079,13 +10079,13 @@
    "Shopify Collective"
   ],
   "price": "82.00",
-  "compareAt": "83.50",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "82.00",
-    "compareAt": "83.50",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -10133,13 +10133,13 @@
    "Shopify Collective"
   ],
   "price": "94.00",
-  "compareAt": "95.85",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "94.00",
-    "compareAt": "95.85",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -10212,13 +10212,13 @@
    "Shopify Collective"
   ],
   "price": "45.00",
-  "compareAt": "45.95",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "45.00",
-    "compareAt": "45.95",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -10268,13 +10268,13 @@
    "Shopify Collective"
   ],
   "price": "44.50",
-  "compareAt": "45.50",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "44.50",
-    "compareAt": "45.50",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -10297,13 +10297,13 @@
    "Shopify Collective"
   ],
   "price": "59.00",
-  "compareAt": "60.00",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "59.00",
-    "compareAt": "60.00",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -10326,13 +10326,13 @@
    "Shopify Collective"
   ],
   "price": "45.00",
-  "compareAt": "45.75",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "45.00",
-    "compareAt": "45.75",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -10355,13 +10355,13 @@
    "Shopify Collective"
   ],
   "price": "55.00",
-  "compareAt": "56.00",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "55.00",
-    "compareAt": "56.00",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -10383,13 +10383,13 @@
    "Shopify Collective"
   ],
   "price": "82.00",
-  "compareAt": "84.50",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "82.00",
-    "compareAt": "84.50",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -10412,13 +10412,13 @@
    "Shopify Collective"
   ],
   "price": "37.00",
-  "compareAt": "37.99",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "37.00",
-    "compareAt": "37.99",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -10440,13 +10440,13 @@
    "Shopify Collective"
   ],
   "price": "60.00",
-  "compareAt": "61.00",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "60.00",
-    "compareAt": "61.00",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -10499,20 +10499,20 @@
    "Shopify Collective"
   ],
   "price": "46.00",
-  "compareAt": "46.95",
-  "available": true,
+  "compareAt": null,
+  "available": false,
   "variants": [
    {
     "title": "4 Sheets",
     "price": "46.00",
-    "compareAt": "46.95",
-    "available": true
+    "compareAt": null,
+    "available": false
    },
    {
     "title": "1 Sheet",
     "price": "13.50",
-    "compareAt": "13.50",
-    "available": true
+    "compareAt": null,
+    "available": false
    }
   ],
   "images": [
@@ -11006,13 +11006,13 @@
     "title": "7",
     "price": "38.00",
     "compareAt": null,
-    "available": false
+    "available": true
    },
    {
     "title": "8",
     "price": "38.00",
     "compareAt": null,
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -11835,7 +11835,7 @@
     "title": "7",
     "price": "32.00",
     "compareAt": null,
-    "available": false
+    "available": true
    },
    {
     "title": "8",
@@ -12661,7 +12661,7 @@
     "title": "8",
     "price": "28.00",
     "compareAt": null,
-    "available": false
+    "available": true
    },
    {
     "title": "9",
@@ -16275,13 +16275,13 @@
   ],
   "price": "19.99",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Default Title",
     "price": "19.99",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -36378,13 +36378,13 @@
   ],
   "price": "15.00",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "4.5\" Pot - Small",
     "price": "15.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "6\" Pot - Medium",
@@ -37138,13 +37138,13 @@
    "Shopify Collective"
   ],
   "price": "29.99",
-  "compareAt": "29.99",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "29.99",
-    "compareAt": "29.99",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -37206,19 +37206,19 @@
    "Shopify Collective"
   ],
   "price": "42.00",
-  "compareAt": "42.00",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "cotton wick / classic",
     "price": "42.00",
-    "compareAt": "42.00",
+    "compareAt": null,
     "available": true
    },
    {
     "title": "wood wick / classic",
     "price": "42.00",
-    "compareAt": "42.00",
+    "compareAt": null,
     "available": false
    }
   ],
@@ -37239,25 +37239,25 @@
    "Shopify Collective"
   ],
   "price": "42.00",
-  "compareAt": "42.00",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "cotton wick / classic",
     "price": "42.00",
-    "compareAt": "42.00",
+    "compareAt": null,
     "available": true
    },
    {
     "title": "cotton wick / mini",
     "price": "26.00",
-    "compareAt": "26.00",
+    "compareAt": null,
     "available": true
    },
    {
     "title": "wood wick / classic",
     "price": "42.00",
-    "compareAt": "42.00",
+    "compareAt": null,
     "available": false
    }
   ],
@@ -37277,43 +37277,43 @@
    "Shopify Collective"
   ],
   "price": "42.00",
-  "compareAt": "42.00",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "cotton wick / classic",
     "price": "42.00",
-    "compareAt": "42.00",
+    "compareAt": null,
     "available": true
    },
    {
     "title": "wood wick / classic",
     "price": "42.00",
-    "compareAt": "42.00",
+    "compareAt": null,
     "available": true
    },
    {
     "title": "wood wick / mini",
     "price": "26.00",
-    "compareAt": "26.00",
+    "compareAt": null,
     "available": false
    },
    {
     "title": "wood wick / jumbo",
     "price": "64.00",
-    "compareAt": "64.00",
+    "compareAt": null,
     "available": false
    },
    {
     "title": "cotton wick / mini",
     "price": "26.00",
-    "compareAt": "26.00",
+    "compareAt": null,
     "available": true
    },
    {
     "title": "cotton wick / jumbo",
     "price": "64.00",
-    "compareAt": "64.00",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -37336,43 +37336,43 @@
    "Shopify Collective"
   ],
   "price": "42.00",
-  "compareAt": "42.00",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "cotton wick / classic",
     "price": "42.00",
-    "compareAt": "42.00",
+    "compareAt": null,
     "available": true
    },
    {
     "title": "wood wick / classic",
     "price": "42.00",
-    "compareAt": "42.00",
+    "compareAt": null,
     "available": false
    },
    {
     "title": "wood wick / mini",
     "price": "26.00",
-    "compareAt": "26.00",
+    "compareAt": null,
     "available": false
    },
    {
     "title": "wood wick / jumbo",
     "price": "64.00",
-    "compareAt": "64.00",
+    "compareAt": null,
     "available": false
    },
    {
     "title": "cotton wick / mini",
     "price": "26.00",
-    "compareAt": "26.00",
+    "compareAt": null,
     "available": true
    },
    {
     "title": "cotton wick / jumbo",
     "price": "64.00",
-    "compareAt": "64.00",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -37395,19 +37395,19 @@
    "Shopify Collective"
   ],
   "price": "42.00",
-  "compareAt": "42.00",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "cotton wick / classic",
     "price": "42.00",
-    "compareAt": "42.00",
+    "compareAt": null,
     "available": true
    },
    {
     "title": "wood wick / classic",
     "price": "42.00",
-    "compareAt": "42.00",
+    "compareAt": null,
     "available": false
    }
   ],
@@ -37430,25 +37430,25 @@
    "Shopify Collective"
   ],
   "price": "42.00",
-  "compareAt": "42.00",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "cotton wick / classic",
     "price": "42.00",
-    "compareAt": "42.00",
+    "compareAt": null,
     "available": true
    },
    {
     "title": "cotton wick / mini",
     "price": "26.00",
-    "compareAt": "26.00",
+    "compareAt": null,
     "available": true
    },
    {
     "title": "wood wick / classic",
     "price": "42.00",
-    "compareAt": "42.00",
+    "compareAt": null,
     "available": false
    }
   ],
@@ -37468,19 +37468,19 @@
    "Shopify Collective"
   ],
   "price": "42.00",
-  "compareAt": "42.00",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "cotton wick / classic",
     "price": "42.00",
-    "compareAt": "42.00",
+    "compareAt": null,
     "available": true
    },
    {
     "title": "wood wick / classic",
     "price": "42.00",
-    "compareAt": "42.00",
+    "compareAt": null,
     "available": false
    }
   ],
@@ -37502,19 +37502,19 @@
    "Shopify Collective"
   ],
   "price": "42.00",
-  "compareAt": "42.00",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "cotton wick / classic",
     "price": "42.00",
-    "compareAt": "42.00",
+    "compareAt": null,
     "available": true
    },
    {
     "title": "wood wick / classic",
     "price": "42.00",
-    "compareAt": "42.00",
+    "compareAt": null,
     "available": false
    }
   ],
@@ -37536,25 +37536,25 @@
    "Shopify Collective"
   ],
   "price": "42.00",
-  "compareAt": "42.00",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "cotton wick / classic",
     "price": "42.00",
-    "compareAt": "42.00",
+    "compareAt": null,
     "available": true
    },
    {
     "title": "cotton wick / mini",
     "price": "26.00",
-    "compareAt": "26.00",
+    "compareAt": null,
     "available": true
    },
    {
     "title": "wood wick / classic",
     "price": "42.00",
-    "compareAt": "42.00",
+    "compareAt": null,
     "available": false
    }
   ],
@@ -37576,13 +37576,13 @@
    "Shopify Collective"
   ],
   "price": "42.00",
-  "compareAt": "42.00",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "cotton / classic",
     "price": "42.00",
-    "compareAt": "42.00",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -37656,13 +37656,13 @@
    "Shopify Collective"
   ],
   "price": "42.00",
-  "compareAt": "42.00",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "cotton / classic",
     "price": "42.00",
-    "compareAt": "42.00",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -37681,13 +37681,13 @@
    "Shopify Collective"
   ],
   "price": "42.00",
-  "compareAt": "42.00",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "cotton / classic",
     "price": "42.00",
-    "compareAt": "42.00",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -37708,13 +37708,13 @@
   ],
   "price": "29.99",
   "compareAt": null,
-  "available": false,
+  "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "29.99",
     "compareAt": null,
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -37857,7 +37857,7 @@
     "title": "Brown",
     "price": "25.00",
     "compareAt": null,
-    "available": false
+    "available": true
    },
    {
     "title": "Black",
@@ -38032,13 +38032,13 @@
    "Shopify Collective"
   ],
   "price": "32.22",
-  "compareAt": null,
+  "compareAt": "34.95",
   "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "32.22",
-    "compareAt": null,
+    "compareAt": "34.95",
     "available": true
    }
   ],
@@ -40320,19 +40320,19 @@
    "Shopify Collective"
   ],
   "price": "99.99",
-  "compareAt": "99.99",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "Black",
     "price": "99.99",
-    "compareAt": "99.99",
+    "compareAt": null,
     "available": true
    },
    {
     "title": "Grey",
     "price": "99.99",
-    "compareAt": "99.99",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -40358,19 +40358,19 @@
    "Shopify Collective"
   ],
   "price": "29.99",
-  "compareAt": "29.99",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "Grey",
     "price": "29.99",
-    "compareAt": "29.99",
+    "compareAt": null,
     "available": true
    },
    {
     "title": "Black",
     "price": "29.99",
-    "compareAt": "29.99",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -40389,25 +40389,25 @@
    "Shopify Collective"
   ],
   "price": "69.99",
-  "compareAt": "69.99",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "Grey",
     "price": "69.99",
-    "compareAt": "69.99",
+    "compareAt": null,
     "available": true
    },
    {
     "title": "Black",
     "price": "69.99",
-    "compareAt": "69.99",
+    "compareAt": null,
     "available": true
    },
    {
     "title": "White",
     "price": "69.99",
-    "compareAt": "69.99",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -40430,19 +40430,19 @@
    "Shopify Collective"
   ],
   "price": "199.99",
-  "compareAt": "199.99",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "Natural",
     "price": "199.99",
-    "compareAt": "199.99",
+    "compareAt": null,
     "available": true
    },
    {
     "title": "Pink",
     "price": "199.99",
-    "compareAt": "199.99",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -40465,13 +40465,13 @@
    "Shopify Collective"
   ],
   "price": "29.99",
-  "compareAt": "29.99",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "29.99",
-    "compareAt": "29.99",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -40501,19 +40501,19 @@
    "Shopify Collective"
   ],
   "price": "89.99",
-  "compareAt": "89.99",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "Black",
     "price": "89.99",
-    "compareAt": "89.99",
+    "compareAt": null,
     "available": true
    },
    {
     "title": "Grey",
     "price": "89.99",
-    "compareAt": "89.99",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -40539,43 +40539,43 @@
    "Shopify Collective"
   ],
   "price": "249.99",
-  "compareAt": "249.99",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "Black / Cat Head",
     "price": "249.99",
-    "compareAt": "249.99",
+    "compareAt": null,
     "available": true
    },
    {
     "title": "Black / Paw",
     "price": "249.99",
-    "compareAt": "249.99",
+    "compareAt": null,
     "available": true
    },
    {
     "title": "Gray / Cat Head",
     "price": "249.99",
-    "compareAt": "249.99",
+    "compareAt": null,
     "available": false
    },
    {
     "title": "Gray / Paw",
     "price": "249.99",
-    "compareAt": "249.99",
+    "compareAt": null,
     "available": true
    },
    {
     "title": "White / Cat Head",
     "price": "249.99",
-    "compareAt": "249.99",
+    "compareAt": null,
     "available": true
    },
    {
     "title": "White / Paw",
     "price": "249.99",
-    "compareAt": "249.99",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -40606,43 +40606,43 @@
    "Shopify Collective"
   ],
   "price": "159.99",
-  "compareAt": "159.99",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "Black / Circle",
     "price": "159.99",
-    "compareAt": "159.99",
+    "compareAt": null,
     "available": true
    },
    {
     "title": "Black / Cat",
     "price": "159.99",
-    "compareAt": "159.99",
+    "compareAt": null,
     "available": true
    },
    {
     "title": "Grey / Circle",
     "price": "159.99",
-    "compareAt": "159.99",
+    "compareAt": null,
     "available": true
    },
    {
     "title": "Grey / Cat",
     "price": "159.99",
-    "compareAt": "159.99",
+    "compareAt": null,
     "available": true
    },
    {
     "title": "White / Circle",
     "price": "159.99",
-    "compareAt": "159.99",
+    "compareAt": null,
     "available": true
    },
    {
     "title": "White / Cat",
     "price": "159.99",
-    "compareAt": "159.99",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -40689,13 +40689,13 @@
    "Shopify Collective"
   ],
   "price": "11.99",
-  "compareAt": "11.99",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "11.99",
-    "compareAt": "11.99",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -40713,19 +40713,19 @@
    "Shopify Collective"
   ],
   "price": "139.99",
-  "compareAt": "139.99",
+  "compareAt": null,
   "available": false,
   "variants": [
    {
     "title": "Black",
     "price": "139.99",
-    "compareAt": "139.99",
+    "compareAt": null,
     "available": false
    },
    {
     "title": "Grey",
     "price": "139.99",
-    "compareAt": "139.99",
+    "compareAt": null,
     "available": false
    }
   ],
@@ -40750,19 +40750,19 @@
    "Shopify Collective"
   ],
   "price": "69.99",
-  "compareAt": "69.99",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "Black",
     "price": "69.99",
-    "compareAt": "69.99",
+    "compareAt": null,
     "available": true
    },
    {
     "title": "Grey",
     "price": "69.99",
-    "compareAt": "69.99",
+    "compareAt": null,
     "available": false
    }
   ],
@@ -40787,13 +40787,13 @@
    "Shopify Collective"
   ],
   "price": "9.99",
-  "compareAt": "9.99",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "9.99",
-    "compareAt": "9.99",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -41106,31 +41106,31 @@
   ],
   "price": "17.99",
   "compareAt": "17.99",
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Buy 1",
     "price": "17.99",
     "compareAt": "17.99",
-    "available": true
+    "available": false
    },
    {
     "title": "Buy 2",
     "price": "32.38",
     "compareAt": "35.98",
-    "available": true
+    "available": false
    },
    {
     "title": "Buy 4",
     "price": "61.17",
     "compareAt": "71.96",
-    "available": true
+    "available": false
    },
    {
     "title": "Buy 8",
     "price": "115.14",
     "compareAt": "143.92",
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -42548,31 +42548,31 @@
   ],
   "price": "13.99",
   "compareAt": "13.99",
-  "available": false,
+  "available": true,
   "variants": [
    {
     "title": "Buy 1",
     "price": "13.99",
     "compareAt": "13.99",
-    "available": false
+    "available": true
    },
    {
     "title": "Buy 2",
     "price": "25.18",
     "compareAt": "27.98",
-    "available": false
+    "available": true
    },
    {
     "title": "Buy 4",
     "price": "47.57",
     "compareAt": "55.96",
-    "available": false
+    "available": true
    },
    {
     "title": "Buy 8",
     "price": "89.54",
     "compareAt": "111.92",
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -42621,13 +42621,13 @@
   ],
   "price": "104.93",
   "compareAt": "139.90",
-  "available": false,
+  "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "104.93",
     "compareAt": "139.90",
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -43934,7 +43934,7 @@
     "title": "100g",
     "price": "20.00",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -54720,7 +54720,7 @@
     "title": "Black / 12",
     "price": "88.00",
     "compareAt": "88.00",
-    "available": true
+    "available": false
    },
    {
     "title": "Coffee / 2",
@@ -55064,7 +55064,7 @@
     "title": "Cream Ivory / 6",
     "price": "80.00",
     "compareAt": "0.00",
-    "available": true
+    "available": false
    },
    {
     "title": "Cream Ivory / 8",
@@ -59089,7 +59089,7 @@
     "title": "Cherry Red / 10",
     "price": "52.00",
     "compareAt": "52.00",
-    "available": true
+    "available": false
    },
    {
     "title": "Ivory / 4",
@@ -60813,13 +60813,13 @@
   ],
   "price": "9.95",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Sac 10g / Vrac",
     "price": "9.95",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Sac 500g / Vrac",
@@ -63259,7 +63259,7 @@
     "title": "Odin: Cedar, wine & honey",
     "price": "8.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Persephone: Peony, pomegranate & lily of the valley",
@@ -63663,7 +63663,7 @@
     "title": "Hekate",
     "price": "5.99",
     "compareAt": "6.99",
-    "available": true
+    "available": false
    },
    {
     "title": "Morrígan",
@@ -64753,13 +64753,13 @@
   ],
   "price": "29.99",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Default Title",
     "price": "29.99",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -64978,13 +64978,13 @@
    "Tease - Tea Inspired Wellness & Beauty"
   ],
   "price": "22.00",
-  "compareAt": "22.00",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "22.00",
-    "compareAt": "22.00",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -65077,13 +65077,13 @@
    "Tease - Tea Inspired Wellness & Beauty"
   ],
   "price": "22.00",
-  "compareAt": "22.00",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "22.00",
-    "compareAt": "22.00",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -65139,13 +65139,13 @@
    "Tease - Tea Inspired Wellness & Beauty"
   ],
   "price": "35.00",
-  "compareAt": "39.00",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "1 PACK",
     "price": "35.00",
-    "compareAt": "39.00",
+    "compareAt": null,
     "available": true
    },
    {
@@ -65246,13 +65246,13 @@
   ],
   "price": "18.00",
   "compareAt": "22.00",
-  "available": false,
+  "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "18.00",
     "compareAt": "22.00",
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -65308,13 +65308,13 @@
    "Tease - Tea Inspired Wellness & Beauty"
   ],
   "price": "22.00",
-  "compareAt": "22.00",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "22.00",
-    "compareAt": "22.00",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -65400,25 +65400,25 @@
    "Tease - Tea Inspired Wellness & Beauty"
   ],
   "price": "115.00",
-  "compareAt": "137.00",
+  "compareAt": "149.00",
   "available": true,
   "variants": [
    {
     "title": "Deep Mint",
     "price": "115.00",
-    "compareAt": "137.00",
+    "compareAt": "149.00",
     "available": true
    },
    {
     "title": "Verbena Pink",
     "price": "115.00",
-    "compareAt": "137.00",
+    "compareAt": "149.00",
     "available": false
    },
    {
     "title": "Oat Straw",
     "price": "115.00",
-    "compareAt": "137.00",
+    "compareAt": "149.00",
     "available": true
    }
   ],
@@ -65443,13 +65443,13 @@
    "Tease - Tea Inspired Wellness & Beauty"
   ],
   "price": "22.00",
-  "compareAt": "22.00",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "22.00",
-    "compareAt": "22.00",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -65505,13 +65505,13 @@
    "Tease - Tea Inspired Wellness & Beauty"
   ],
   "price": "22.00",
-  "compareAt": "19.00",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "22.00",
-    "compareAt": "19.00",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -65534,301 +65534,301 @@
   ],
   "price": "30.00",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Lucent White / S",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lucent White / M",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lucent White / L",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lucent White / XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lucent White / 2XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lucent White / 3XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lucent White / 4XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Formal Gray / S",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Formal Gray / M",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Formal Gray / L",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Formal Gray / XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Formal Gray / 2XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Formal Gray / 3XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Formal Gray / 4XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Pirate Black / S",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Pirate Black / M",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Pirate Black / L",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Pirate Black / XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Pirate Black / 2XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Pirate Black / 3XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Pirate Black / 4XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Blue Pansy / S",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Blue Pansy / M",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Blue Pansy / L",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Blue Pansy / XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Blue Pansy / 2XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Blue Pansy / 3XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Blue Pansy / 4XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Fern Green / S",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Fern Green / M",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Fern Green / L",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Fern Green / XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Fern Green / 2XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Fern Green / 3XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Fern Green / 4XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Daisy Daze / S",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Daisy Daze / M",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Daisy Daze / L",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Daisy Daze / XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Daisy Daze / 2XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Daisy Daze / 3XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Daisy Daze / 4XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Ice Water / S",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Ice Water / M",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Ice Water / L",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Ice Water / XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Ice Water / 2XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Ice Water / 3XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Ice Water / 4XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -65866,217 +65866,217 @@
   ],
   "price": "55.00",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Lucent White / S",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lucent White / M",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lucent White / L",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lucent White / XL",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lucent White / 2XL",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lucent White / 3XL",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lucent White / 4XL",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Pirate Black / S",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Pirate Black / M",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Pirate Black / L",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Pirate Black / XL",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Pirate Black / 2XL",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Pirate Black / 3XL",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Pirate Black / 4XL",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Honey Peach / S",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Honey Peach / M",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Honey Peach / L",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Honey Peach / XL",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Honey Peach / 2XL",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Honey Peach / 3XL",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Honey Peach / 4XL",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Formal Gray / S",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Formal Gray / M",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Formal Gray / L",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Formal Gray / XL",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Formal Gray / 2XL",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Formal Gray / 3XL",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Formal Gray / 4XL",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Ice Water / S",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Ice Water / M",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Ice Water / L",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Ice Water / XL",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Ice Water / 2XL",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Ice Water / 3XL",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Ice Water / 4XL",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -66103,127 +66103,127 @@
   ],
   "price": "70.00",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Oat Gray / S",
     "price": "70.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Oat Gray / M",
     "price": "70.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Oat Gray / L",
     "price": "70.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Oat Gray / XL",
     "price": "70.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Oat Gray / 2XL",
     "price": "70.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Gray Camel / S",
     "price": "70.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Gray Camel / M",
     "price": "70.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Gray Camel / L",
     "price": "70.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Gray Camel / XL",
     "price": "70.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Gray Camel / 2XL",
     "price": "70.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Dark Gray / S",
     "price": "70.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Dark Gray / M",
     "price": "70.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Dark Gray / L",
     "price": "70.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Dark Gray / XL",
     "price": "70.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Dark Gray / 2XL",
     "price": "70.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Light Apricot / S",
     "price": "70.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Light Apricot / M",
     "price": "70.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Light Apricot / L",
     "price": "70.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Light Apricot / XL",
     "price": "70.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Light Apricot / 2XL",
     "price": "70.00",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -66248,67 +66248,67 @@
   ],
   "price": "60.00",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Grayish White / S",
     "price": "60.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Grayish White / M",
     "price": "60.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Grayish White / L",
     "price": "60.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Grayish White / XL",
     "price": "60.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Grayish White / 2XL",
     "price": "60.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Dark Gray / S",
     "price": "60.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Dark Gray / M",
     "price": "60.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Dark Gray / L",
     "price": "60.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Dark Gray / XL",
     "price": "60.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Dark Gray / 2XL",
     "price": "60.00",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -66329,13 +66329,13 @@
   ],
   "price": "60.00",
   "compareAt": "69.99",
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Default Title",
     "price": "60.00",
     "compareAt": "69.99",
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -66358,13 +66358,13 @@
   ],
   "price": "60.00",
   "compareAt": "69.99",
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Default Title",
     "price": "60.00",
     "compareAt": "69.99",
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -66387,67 +66387,67 @@
   ],
   "price": "60.00",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Chorcoal / S",
     "price": "60.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Chorcoal / M",
     "price": "60.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Chorcoal / L",
     "price": "60.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Chorcoal / XL",
     "price": "60.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Chorcoal / 2XL",
     "price": "60.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Bone / S",
     "price": "60.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Bone / M",
     "price": "60.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Bone / L",
     "price": "60.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Bone / XL",
     "price": "60.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Bone / 2XL",
     "price": "60.00",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -66468,301 +66468,301 @@
   ],
   "price": "30.00",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Lucent White / S",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lucent White / M",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lucent White / L",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lucent White / XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lucent White / 2XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lucent White / 3XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lucent White / 4XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Formal Gray / S",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Formal Gray / M",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Formal Gray / L",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Formal Gray / XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Formal Gray / 2XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Formal Gray / 3XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Formal Gray / 4XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Pirate Black / S",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Pirate Black / M",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Pirate Black / L",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Pirate Black / XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Pirate Black / 2XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Pirate Black / 3XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Pirate Black / 4XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Blue Pansy / S",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Blue Pansy / M",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Blue Pansy / L",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Blue Pansy / XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Blue Pansy / 2XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Blue Pansy / 3XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Blue Pansy / 4XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Daisy Daze / S",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Daisy Daze / M",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Daisy Daze / L",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Daisy Daze / XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Daisy Daze / 2XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Daisy Daze / 3XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Daisy Daze / 4XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Ice Water / S",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Ice Water / M",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Ice Water / L",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Ice Water / XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Ice Water / 2XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Ice Water / 3XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Ice Water / 4XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Fern Green / S",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Fern Green / M",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Fern Green / L",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Fern Green / XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Fern Green / 2XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Fern Green / 3XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Fern Green / 4XL",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -66800,277 +66800,277 @@
   ],
   "price": "40.00",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "White / S",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "White / M",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "White / L",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "White / XL",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "White / 2XL",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Apricot / S",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Apricot / M",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Apricot / L",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Apricot / XL",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Apricot / 2XL",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Pink / S",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Pink / M",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Pink / L",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Pink / XL",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Pink / 2XL",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Sky Blue / S",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Sky Blue / M",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Sky Blue / L",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Sky Blue / XL",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Sky Blue / 2XL",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Misty Purple / S",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Misty Purple / M",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Misty Purple / L",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Misty Purple / XL",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Misty Purple / 2XL",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Green / S",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Green / M",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Green / L",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Green / XL",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Green / 2XL",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Dark Gray / S",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Dark Gray / M",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Dark Gray / L",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Dark Gray / XL",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Dark Gray / 2XL",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Red / S",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Red / M",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Red / L",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Red / XL",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Red / 2XL",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Blue / S",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Blue / M",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Blue / L",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Blue / XL",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Blue / 2XL",
     "price": "40.00",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
