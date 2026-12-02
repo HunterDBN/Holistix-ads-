@@ -7,5 +7,14 @@
     "blisspod-portable-personal-full-body-60-min-rapid-steam-sauna-pentagonal-grey-powerful-1600-watts-3-6l-stronger-steamer-90x90x190cm"
   ],
   "style": "sale-icons",
-  "dueAt": "2026-12-03T20:00:00-05:00"
+  "dueAt": "2026-12-03T20:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b106f8ce23b85619d595945",
+      "dueAt": "2026-12-04T01:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-02T19:20:44.745Z"
 }

@@ -7,5 +7,14 @@
     "aura-signature-body-butter"
   ],
   "style": "framed-arch",
-  "dueAt": "2026-12-04T17:00:00-05:00"
+  "dueAt": "2026-12-04T17:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b106f8f1a781e2498382776",
+      "dueAt": "2026-12-04T22:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-02T19:20:47.192Z"
 }

@@ -1,5 +1,5 @@
 {
-  "channel": "facebook",
+  "channel": "tiktok",
   "text": "Move more. Feel stronger. 💪🌿\n\nGet a head start on your new-year routine with our Fitness Collection: soft high-rise leggings, zip tops and tanks, plus clean creatine and pre-workout to fuel every session.\n\nFast shipping + 30-day money-back guarantee.\nShop the collection 👉 holistixhealth.ca/collections/fitness-collection\n\n#HolistixHealth #FitnessCollection #Activewear #WorkoutMotivation #HealthyHabits #HealEvolveThrive",
   "image": "creatives/2026-12-04-fitness-collection.png",
   "canvaDesign": "https://www.canva.com/design/DAHcgzRfNLM",
@@ -10,5 +10,14 @@
   ],
   "collection": "fitness-collection",
   "style": "hero-collage",
-  "dueAt": "2026-12-04T09:00:00-05:00"
+  "dueAt": "2026-12-04T09:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b106f8f46826c00f25b3b30",
+      "dueAt": "2026-12-04T14:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-02T19:20:47.992Z"
 }
