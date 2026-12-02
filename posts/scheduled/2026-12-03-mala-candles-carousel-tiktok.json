@@ -17,5 +17,14 @@
     "barney-x-mala-warm-milk-cinnamon-amber-tonka-bean"
   ],
   "style": "flatlay-quote",
-  "dueAt": "2026-12-03T12:30:00-05:00"
+  "dueAt": "2026-12-03T12:30:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b0f7e384d8d8b8a7355aca1",
+      "dueAt": "2026-12-03T17:30:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-02T02:11:04.733Z"
 }

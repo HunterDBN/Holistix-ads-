@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "Your daily glow, wherever you go. ❤️✨\n\nThe Kivo Elite Mini is a compact, rechargeable red and near-infrared light panel with a smart timer, made for targeted sessions at home, at work or on the road.\n\n$339 CAD.\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #RedLightTherapy #WellnessTech #SelfCare #Recovery #HealEvolveThrive",
   "image": "creatives/2026-12-03-kivo-elite-mini.png",
   "canvaDesign": "https://www.canva.com/design/DAHca-qOVhA",
@@ -7,5 +7,14 @@
     "kivo-elite-mini-portable-red-light"
   ],
   "style": "quote-over-product",
-  "dueAt": "2026-12-03T17:00:00-05:00"
+  "dueAt": "2026-12-03T17:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b0f7e364d8d8b8a7355ac42",
+      "dueAt": "2026-12-03T22:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-02T02:11:03.088Z"
 }
