@@ -1,5 +1,5 @@
 {
-  "channel": "facebook",
+  "channel": "tiktok",
   "text": "Wild herbs. Warm cups. 🌲🍵\n\nOur Raw Herbs collection brings the boreal forest to your kettle: balsam fir tips, black spruce tips and Labrador tea, hand-harvested and dried for cozy winter infusions.\n\nFast shipping + 30-day money-back guarantee.\nShop Raw Herbs 👉 holistixhealth.ca/collections/raw-herbs\n\n#HolistixHealth #RawHerbs #HerbalTea #WildHarvested #WinterWellness #HealEvolveThrive",
   "image": "creatives/2026-12-04-raw-herbs.png",
   "canvaDesign": "https://www.canva.com/design/DAHcm7zYf9w",
@@ -10,5 +10,14 @@
   ],
   "collection": "raw-herbs",
   "style": "hero-collage",
-  "dueAt": "2026-12-04T20:00:00-05:00"
+  "dueAt": "2026-12-04T20:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b1070a6ab56a3562a2e8c0a",
+      "dueAt": "2026-12-05T01:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-02T19:25:26.456Z"
 }
