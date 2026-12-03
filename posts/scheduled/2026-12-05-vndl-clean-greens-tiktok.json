@@ -7,5 +7,14 @@
     "vndl-project-clean-greens"
   ],
   "style": "botanical-card",
-  "dueAt": "2026-12-05T09:00:00-05:00"
+  "dueAt": "2026-12-05T09:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b11148ef2ff418fa8bb9893",
+      "dueAt": "2026-12-05T14:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-03T07:04:46.786Z"
 }
