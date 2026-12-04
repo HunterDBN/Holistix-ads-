@@ -1,5 +1,5 @@
 {
-  "channel": "facebook",
+  "channel": "tiktok",
   "text": "Bring the green indoors this winter. 🪴\n\nSwipe through three easy houseplants for brighter grey days:\n• Coffee Plant: glossy green leaves, from $12 CAD\n• Croton Petra: bold red, orange and gold leaves, from $12 CAD\n• Pothos N’Joy: cream-and-green trailing leaves, from $15 CAD\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #Houseplants #PlantLover #IndoorJungle #HealthyHome #HealEvolveThrive",
   "images": [
     "creatives/2026-12-05-houseplants-carousel-1.png",
@@ -17,5 +17,14 @@
     "pothos-n-joy"
   ],
   "style": "flatlay-quote",
-  "dueAt": "2026-12-05T12:30:00-05:00"
+  "dueAt": "2026-12-05T12:30:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b127102cdf2d3a0413bbe60",
+      "dueAt": "2026-12-05T17:30:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-04T07:51:31.189Z"
 }

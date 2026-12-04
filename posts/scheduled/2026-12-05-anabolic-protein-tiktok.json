@@ -1,5 +1,5 @@
 {
-  "channel": "facebook",
+  "channel": "tiktok",
   "text": "Recover stronger. 💪\n\nAnabolic Protein gives you 27 g of whey protein plus 5 g of leucine in every scoop to support muscle recovery after training. Vanilla or chocolate.\n\n$64.99 CAD (1 kg).\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #AnabolicProtein #WheyProtein #PostWorkout #FitnessGoals #HealEvolveThrive",
   "image": "creatives/2026-12-05-anabolic-protein.png",
   "canvaDesign": "https://www.canva.com/design/DAHcm-Ggc9M",
@@ -7,5 +7,14 @@
     "anabolic-protein"
   ],
   "style": "photo-band",
-  "dueAt": "2026-12-05T17:00:00-05:00"
+  "dueAt": "2026-12-05T17:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b127101cdf2d3a0413bbdbf",
+      "dueAt": "2026-12-05T22:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-04T07:51:30.018Z"
 }
