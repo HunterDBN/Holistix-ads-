@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "Little luxuries, every day. 👜✨\n\nFrom brocade travel pouches to everyday bags and pretty extras, our Handbags & Accessories collection is full of gifts they'll actually reach for.\n\nFast shipping + 30-day money-back guarantee.\nShop the collection 👉 holistixhealth.ca/collections/handbags-accessories\n\n#HolistixHealth #Handbags #Accessories #GiftIdeas #HolidayGifts #HealEvolveThrive",
   "image": "creatives/2026-12-05-handbags-accessories.png",
   "canvaDesign": "https://www.canva.com/design/DAHcszXuMK4",
@@ -8,5 +8,14 @@
   ],
   "collection": "handbags-accessories",
   "style": "split-panel",
-  "dueAt": "2026-12-05T20:00:00-05:00"
+  "dueAt": "2026-12-05T20:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b13d5e6440ea314297b0fb5",
+      "dueAt": "2026-12-06T01:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-05T09:14:14.223Z"
 }

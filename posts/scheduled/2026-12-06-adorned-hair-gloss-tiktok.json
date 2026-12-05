@@ -1,5 +1,5 @@
 {
-  "channel": "facebook",
+  "channel": "tiktok",
   "text": "From dull to dazzling. ✨\n\nAdorned Hair Gloss is an all-in-one serum with lavender and peppermint oils, made to repair strands and bring back a mirror-like shine.\n\nOn sale: $69.99 CAD (was $85).\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HairCare #HairGloss #ShinyHair #SelfCare #HealEvolveThrive",
   "image": "creatives/2026-12-06-adorned-hair-gloss.png",
   "canvaDesign": "https://www.canva.com/design/DAHcs__lS2I",
@@ -7,5 +7,14 @@
     "hair-serum-50ml-hair-gloss"
   ],
   "style": "sale-icons",
-  "dueAt": "2026-12-06T17:00:00-05:00"
+  "dueAt": "2026-12-06T17:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b13d5e7a9e9f3efc01c6724",
+      "dueAt": "2026-12-06T22:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-05T09:14:15.616Z"
 }

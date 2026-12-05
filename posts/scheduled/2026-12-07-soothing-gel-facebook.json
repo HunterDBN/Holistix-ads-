@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "Cool. Calm. Soothed. 💧\n\nSoothing Gel is a cooling gel with botanical extracts that calms, hydrates and refreshes irritated skin. Lovely after shaving, waxing or a long day in dry winter air. Great for sensitive, oily and acne-prone skin.\n\n$45.00 CAD (118 ml).\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #SensitiveSkin #Skincare #CalmSkin #WinterSkincare #HealEvolveThrive",
   "image": "creatives/2026-12-07-soothing-gel.png",
   "canvaDesign": "https://www.canva.com/design/DAHcy39y2Ls",
@@ -7,5 +7,14 @@
     "soothing-gel"
   ],
   "style": "framed-arch",
-  "dueAt": "2026-12-07T09:00:00-05:00"
+  "dueAt": "2026-12-07T09:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b13d5ea440ea314297b1157",
+      "dueAt": "2026-12-07T14:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-05T09:14:18.113Z"
 }

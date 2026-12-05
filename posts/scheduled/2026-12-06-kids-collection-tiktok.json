@@ -10,5 +10,14 @@
   ],
   "collection": "kids-collection",
   "style": "hero-collage",
-  "dueAt": "2026-12-06T20:00:00-05:00"
+  "dueAt": "2026-12-06T20:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b13d5e8791eaf0af26c67e6",
+      "dueAt": "2026-12-07T01:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-05T09:14:17.062Z"
 }

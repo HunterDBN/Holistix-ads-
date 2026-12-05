@@ -7,5 +7,14 @@
     "unity-supplements-creatine"
   ],
   "style": "flatlay-quote",
-  "dueAt": "2026-12-06T12:30:00-05:00"
+  "dueAt": "2026-12-06T12:30:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b13d5e9a9e9f3efc01c67a1",
+      "dueAt": "2026-12-06T17:30:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-05T09:14:17.385Z"
 }

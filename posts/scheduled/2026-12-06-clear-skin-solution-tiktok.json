@@ -1,5 +1,5 @@
 {
-  "channel": "facebook",
+  "channel": "tiktok",
   "text": "Smooth skin starts with a gentle reset. 🌸\n\nClear Skin Solution is a leave-on AHA/BHA at-home peel that gently exfoliates and clears pores for a smoother-looking complexion.\n\n$32.50 CAD.\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #Skincare #AtHomePeel #AHABHA #GlowingSkin #HealEvolveThrive",
   "image": "creatives/2026-12-06-clear-skin-solution.png",
   "canvaDesign": "https://www.canva.com/design/DAHcs6HrSkk",
@@ -7,5 +7,14 @@
     "clear-skin-solution-at-home-peel"
   ],
   "style": "quote-over-product",
-  "dueAt": "2026-12-06T09:00:00-05:00"
+  "dueAt": "2026-12-06T09:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b13d5e8a9e9f3efc01c676f",
+      "dueAt": "2026-12-06T14:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-05T09:14:16.443Z"
 }
