@@ -7,5 +7,14 @@
     "mx-1-rugged-wireless-bluetooth-speaker-m-series-portable-wireless-20w-vss-301-mx1"
   ],
   "style": "photo-band",
-  "dueAt": "2026-12-07T12:30:00-05:00"
+  "dueAt": "2026-12-07T12:30:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b1472f91835e1e9e9e2a793",
+      "dueAt": "2026-12-07T17:30:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-05T20:24:26.089Z"
 }
