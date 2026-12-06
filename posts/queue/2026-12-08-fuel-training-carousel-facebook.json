@@ -1,0 +1,18 @@
+{
+  "channel": "facebook",
+  "text": "Fuel your training. 💪 Swipe through:\n\n1. Drive Pre-Workout, $59.99 CAD: energy and performance for high-intensity sessions, no colour additives.\n2. VNDL Project Pure L-Citrulline, $38 CAD: supports blood flow and endurance, mixes easily with water or juice.\n3. Project M CoQ10, $34.99 CAD: supports cellular energy production with antioxidant support.\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #PreWorkout #Fitness #GymLife #Supplements #HealEvolveThrive",
+  "images": [
+    "https://export-download.canva.com/mzaZI/DAHc9mmzaZI/-1/0/0001-8173431847906476725.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261205%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261205T203110Z&X-Amz-Expires=70669&X-Amz-Signature=c321a1d76f80e188a24e879a4b8965dcc028f72c3d71dcb87dcf2e54f27a8fa1&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2006%20Dec%202026%2016%3A08%3A59%20GMT",
+    "https://export-download.canva.com/7b7AM/DAHc9t7b7AM/-1/0/0001-2048536356577059832.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261206%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261206T002348Z&X-Amz-Expires=56957&X-Amz-Signature=bb52eee4c921e50f9631a8686446d8e6fb4d611a5db4cd3c00589378994093ee&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2006%20Dec%202026%2016%3A13%3A05%20GMT",
+    "https://export-download.canva.com/kvM44/DAHc9mkvM44/-1/0/0001-828060858812917276.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261206%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261206T102453Z&X-Amz-Expires=19646&X-Amz-Signature=b09bc9a52525d01b53653f1e2e53e0dbbb3409c45634d0d62f39862b8b49165c&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2006%20Dec%202026%2015%3A52%3A19%20GMT"
+  ],
+  "canvaDesign": "https://www.canva.com/design/DAHc9mmzaZI",
+  "products": [
+    "drive-pre-workout",
+    "vndl-project-pure-l-citrulline",
+    "project-m-coq10-ubiquinone"
+  ],
+  "style": "quote-over-product",
+  "kind": "carousel",
+  "dueAt": "2026-12-08T20:30:00-05:00"
+}
