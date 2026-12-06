@@ -17,10 +17,11 @@ const QUEUE_DIR = join(ROOT, "posts", "queue");
 const DONE_DIR = join(ROOT, "posts", "scheduled");
 const FAILED_DIR = join(ROOT, "posts", "failed");
 const CREATIVES_DIR = join(ROOT, "creatives");
-// Buffer's free plan allows 10 scheduled posts per channel. At 4 posts a day, only
+// Buffer's free plan allows 10 scheduled posts per channel. At 5 posts a day (all
+// within about 12 hours of each day), any 36-hour window holds at most 10, so only
 // send posts due within the next WINDOW_HOURS; the rest wait in posts/queue/ and
-// a later run (the workflow runs every few hours) sends them.
-const WINDOW_HOURS = Number(process.env.WINDOW_HOURS || 56);
+// a later run (the workflow runs every 6 hours) sends them at least ~30h ahead.
+const WINDOW_HOURS = Number(process.env.WINDOW_HOURS || 36);
 const API_URL = "https://api.buffer.com";
 
 loadDotEnv();
