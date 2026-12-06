@@ -1,5 +1,5 @@
 {
-  "channel": "facebook",
+  "channel": "tiktok",
   "text": "Hydrate. Recover. Repeat. 💧\n\nVNDL Project Vital blends electrolytes, coconut water powder and taurine with essential amino acids, BCAAs and vitamins B6 + B12, for before, during and after your workout. 5 flavours, including Peach Mango and Pink Lemonade.\n\nNow $40.00 CAD (was $44.99).\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #Hydration #Electrolytes #WorkoutRecovery #FitnessCanada #HealEvolveThrive",
   "image": "creatives/2026-12-08-vndl-project-vital.png",
   "canvaDesign": "https://www.canva.com/design/DAHc48lTKng",
@@ -7,5 +7,14 @@
     "vndl-project-vital-endurance-recovery-hydration"
   ],
   "style": "flatlay-quote",
-  "dueAt": "2026-12-08T09:00:00-05:00"
+  "dueAt": "2026-12-08T09:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b1527b31c202fc1dc7002c0",
+      "dueAt": "2026-12-08T14:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-06T09:15:31.371Z"
 }
