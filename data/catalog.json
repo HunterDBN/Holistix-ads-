@@ -699,7 +699,7 @@
     "title": "XS / pink candy",
     "price": "59.99",
     "compareAt": "69.99",
-    "available": true
+    "available": false
    },
    {
     "title": "S / Black",
@@ -53541,7 +53541,7 @@
     "title": "Black / 6",
     "price": "96.00",
     "compareAt": "96.00",
-    "available": false
+    "available": true
    },
    {
     "title": "Black / 8",
@@ -53791,7 +53791,7 @@
     "title": "Ivory / 4",
     "price": "56.00",
     "compareAt": "56.00",
-    "available": false
+    "available": true
    },
    {
     "title": "Ivory / 6",
@@ -56580,7 +56580,7 @@
     "title": "Black / 10",
     "price": "90.00",
     "compareAt": "0.00",
-    "available": false
+    "available": true
    },
    {
     "title": "Black / 12",
@@ -56816,7 +56816,7 @@
     "title": "Black / S",
     "price": "68.00",
     "compareAt": "68.00",
-    "available": false
+    "available": true
    },
    {
     "title": "Black / M",
@@ -56828,7 +56828,7 @@
     "title": "Black / L",
     "price": "68.00",
     "compareAt": "68.00",
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -60039,79 +60039,79 @@
    "Shopify Collective"
   ],
   "price": "64.00",
-  "compareAt": "64.00",
+  "compareAt": "0.00",
   "available": true,
   "variants": [
    {
     "title": "Midnight Blue / 4",
     "price": "64.00",
-    "compareAt": "64.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Midnight Blue / 6",
     "price": "64.00",
-    "compareAt": "64.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Midnight Blue / 8",
     "price": "64.00",
-    "compareAt": "64.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Midnight Blue / 10",
     "price": "64.00",
-    "compareAt": "64.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Midnight Blue / 12",
     "price": "64.00",
-    "compareAt": "64.00",
+    "compareAt": "0.00",
     "available": false
    },
    {
     "title": "Midnight Blue / 14",
     "price": "64.00",
-    "compareAt": "64.00",
+    "compareAt": "0.00",
     "available": false
    },
    {
     "title": "Black / 4",
     "price": "64.00",
-    "compareAt": "64.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Black / 6",
     "price": "64.00",
-    "compareAt": "64.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Black / 8",
     "price": "64.00",
-    "compareAt": "64.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Black / 10",
     "price": "64.00",
-    "compareAt": "64.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Black / 12",
     "price": "64.00",
-    "compareAt": "64.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Black / 14",
     "price": "64.00",
-    "compareAt": "64.00",
+    "compareAt": "0.00",
     "available": true
    }
   ],
@@ -63253,13 +63253,13 @@
     "title": "Morrígan: Rose wine & fresh earth",
     "price": "8.00",
     "compareAt": null,
-    "available": false
+    "available": true
    },
    {
     "title": "Odin: Cedar, wine & honey",
     "price": "8.00",
     "compareAt": null,
-    "available": false
+    "available": true
    },
    {
     "title": "Persephone: Peony, pomegranate & lily of the valley",
@@ -63277,7 +63277,7 @@
     "title": "Ishtar: Oats, Honey, Berries",
     "price": "8.00",
     "compareAt": null,
-    "available": false
+    "available": true
    }
   ],
   "images": [
