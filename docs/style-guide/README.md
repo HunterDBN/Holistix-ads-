@@ -26,6 +26,7 @@ Rotate through these so that no two posts in a row use the same one. `scripts/ro
 | `sale-icons` | [06](references/06-sale-price-feature-icons.jpg) | Product large on one side on draped fabric with flowers; on the other side the product name, "SALE", the price, the struck-out "was" price, and 3 round feature icons with short labels; a two-line tagline. Logo + URL at the bottom. | Products that are on sale on the site |
 | `flatlay-quote` | [07](references/07-flatlay-lifestyle-quote.jpg) | Top-down wood or linen flat lay with leaves and real products along one edge, sunlight shadows, a large serif statement and a short paragraph on the open side. Logo + URL in a corner. | Brand messages, herbal and wellness categories |
 | `botanical-card` | [08](references/08-botanical-product-card.jpg) | Cream background, the product framed by dried botanicals on a torn-paper panel, product name in a green serif, one benefit line, price, then logo + URL. | Single products, especially bottles and jars |
+| `how-to-guide` | (no reference; same palette) | Informational post. Calm cream or sage card, headline such as "How to use ..." or "3 ways to use ...", the real product photo on one side and 3 short numbered steps, uses or benefits on the other (one line each, taken from the product page), price under the product. Logo at the top, URL at the bottom. | The daily informational post |
 
 ## Colours and type
 
@@ -37,7 +38,24 @@ Rotate through these so that no two posts in a row use the same one. `scripts/ro
 
 Hunter wants **every product on the site** to get a turn, and **category ads** too (for example Dog & Cat, Healthy Home, Skincare, Supplements, Teas, Wellness Tech, Saunas, Candles, Crystals, Swimwear).
 
-- Aim for about 1 category ad for every 3 product ads (so roughly 1 of the 4 daily posts).
+- Aim for about 1 category ad for every 3 product ads.
 - A category ad may show several real products from that category, links to the collection page (`holistixhealth.ca/collections/<handle>`), and needs no price.
 - A product ad shows one product (carousels: one product per slide, 3 slides on a shared theme).
 - Run `node scripts/rotation.mjs` to see which in-stock products and which collections have gone longest without an ad, and the next style to use. Add `"products"` (handles), `"collection"` (handle, for category ads) and `"style"` to every queue file so the rotation keeps track.
+
+## The daily mix (Hunter, 2026-12-06)
+
+**5 posts a day**, every day, at these America/Toronto times:
+
+| Time | Post | Notes |
+| --- | --- | --- |
+| 09:00 | Esthetic post | One product or one category, in a rotating style like the recent posts. |
+| 12:00 | Carousel | 3 slides on a shared theme, one product per slide. |
+| 15:00 | Informational post | `how-to-guide` style: how to use a health product, its uses, or its benefits. Facts only from the product page; no medical claims (no "cures", "treats", "prevents"). |
+| 18:00 | Carousel | 3 slides on a shared theme, one product per slide. |
+| 20:30 | Esthetic post | One product or one category, in a rotating style. |
+
+- **Mix higher- and lower-priced items every day.** `scripts/rotation.mjs` splits products at $50 CAD. Across the day's posts use at least 2 higher-priced and 2 lower-priced products, and give each carousel at least one of each.
+- One of the two esthetic posts may be a category ad (no price).
+- The 4 non-informational posts use 4 different styles; `node scripts/rotation.mjs` prints the day's plan with styles assigned. Add `"kind"` (`esthetic`, `carousel` or `educational`) to every queue file.
+- Buffer's free plan holds 10 scheduled posts per channel, so the sender only sends posts due within 36 hours (at most 10 at 5 a day). The rest wait in `posts/queue/` for the next 6-hourly run.
