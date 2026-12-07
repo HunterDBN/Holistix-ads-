@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "Light it, pour a drink, stay a while. 🕯️\n\nSilk is a velvety blend of jasmine, coconut and tonka bean: rich but never overwhelming, made for cozy nights in and holiday dinner parties. Choose a cotton or wood wick.\n\n$42.00 CAD (classic), mini $26, jumbo $64.\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #Candles #CozyNights #HolidayGifts #Jasmine #HealEvolveThrive",
   "image": "creatives/2026-12-08-silk-candle.png",
   "canvaDesign": "https://www.canva.com/design/DAHc41yh7Gw",
@@ -7,5 +7,14 @@
     "silk-jasmine-coconut-tonka-bean"
   ],
   "style": "quote-over-product",
-  "dueAt": "2026-12-08T12:30:00-05:00"
+  "dueAt": "2026-12-08T12:30:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b16672985735df213a808f4",
+      "dueAt": "2026-12-08T17:30:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-07T07:58:33.760Z"
 }
