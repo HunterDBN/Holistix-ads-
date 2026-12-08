@@ -10,5 +10,14 @@
   "collection": "home",
   "style": "split-panel",
   "kind": "esthetic",
-  "dueAt": "2026-12-09T09:00:00-05:00"
+  "dueAt": "2026-12-09T09:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b1788a4b0e92e6cb1c20b75",
+      "dueAt": "2026-12-09T14:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-08T04:33:40.097Z"
 }

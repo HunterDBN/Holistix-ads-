@@ -10,5 +10,14 @@
   "collection": "home",
   "style": "split-panel",
   "kind": "esthetic",
-  "dueAt": "2026-12-09T09:00:00-05:00"
+  "dueAt": "2026-12-09T09:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b1788a48f7a00e624f41ab2",
+      "dueAt": "2026-12-09T14:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-08T04:33:40.493Z"
 }
