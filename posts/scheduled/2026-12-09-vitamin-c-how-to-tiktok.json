@@ -1,5 +1,5 @@
 {
-  "channel": "facebook",
+  "channel": "tiktok",
   "text": "How to use Vitamin C Serum. 🍊\n\n1. Smooth a few drops onto clean skin.\n2. Highly stabilized vitamin C brightens and evens out your complexion.\n3. It's packed with antioxidants that help protect against free radical damage.\n\nSuits all skin types, including dry, sensitive and oily. Mini size, 15 ml, $35.00 CAD.\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #VitaminC #SkincareTips #BrightSkin #SkincareRoutine #HealEvolveThrive",
   "image": "creatives/2026-12-09-vitamin-c-how-to.png",
   "canvaDesign": "https://www.canva.com/design/DAHc-7_j7h8",
@@ -8,5 +8,14 @@
   ],
   "style": "how-to-guide",
   "kind": "educational",
-  "dueAt": "2026-12-09T15:00:00-05:00"
+  "dueAt": "2026-12-09T15:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b18488a29799a75940ab7c8",
+      "dueAt": "2026-12-09T20:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-08T18:12:26.583Z"
 }

@@ -1,5 +1,5 @@
 {
-  "channel": "facebook",
+  "channel": "tiktok",
   "text": "Sip the Canadian wild. 🌸\n\nWild-Harvested Canadian Fireweed Tea is a rare, single-origin herbal tea made from hand-picked fireweed blossoms from the Kootenays. Mild, floral and small batch. $32.00 CAD.\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HerbalTea #FireweedTea #CanadianMade #TeaTime #HealEvolveThrive",
   "image": "creatives/2026-12-09-fireweed-tea.png",
   "canvaDesign": "https://www.canva.com/design/DAHc-_ps6_s",
@@ -8,5 +8,14 @@
   ],
   "style": "hero-collage",
   "kind": "esthetic",
-  "dueAt": "2026-12-09T20:30:00-05:00"
+  "dueAt": "2026-12-09T20:30:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b184888469aeabef77fbe4e",
+      "dueAt": "2026-12-10T01:30:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-08T18:12:24.230Z"
 }

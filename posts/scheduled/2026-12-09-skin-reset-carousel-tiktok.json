@@ -1,5 +1,5 @@
 {
-  "channel": "facebook",
+  "channel": "tiktok",
   "text": "Your 3-step skin reset. ✨ Swipe through:\n\n1. Facial Scrub, $44.50 CAD: gentle jojoba beads buff away dull, dry skin. 60 ml.\n2. Moisturizer for Dry Skin, $59.00 CAD: rich, fragrance-free hydration that supports your skin's barrier. 60 ml.\n3. Clarifying Charcoal Mask, $45.00 CAD: draws out impurities, absorbs excess oil and refines pores. 60 ml.\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #SkincareRoutine #GlowingSkin #SelfCareSunday #CleanBeauty #HealEvolveThrive",
   "images": [
     "creatives/2026-12-09-skin-reset-carousel-1.png",
@@ -14,5 +14,14 @@
   ],
   "style": "sale-icons",
   "kind": "carousel",
-  "dueAt": "2026-12-09T12:00:00-05:00"
+  "dueAt": "2026-12-09T12:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b1848899f3cb7e0fdedad91",
+      "dueAt": "2026-12-09T17:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-08T18:12:25.373Z"
 }
