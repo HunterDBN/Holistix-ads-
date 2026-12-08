@@ -11073,13 +11073,13 @@
   ],
   "price": "20.00",
   "compareAt": null,
-  "available": false,
+  "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "20.00",
     "compareAt": null,
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -11427,13 +11427,13 @@
   ],
   "price": "32.00",
   "compareAt": null,
-  "available": false,
+  "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "32.00",
     "compareAt": null,
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -11572,7 +11572,7 @@
     "title": "8",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "9",
@@ -12667,7 +12667,7 @@
     "title": "9",
     "price": "28.00",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -13233,7 +13233,7 @@
     "title": "Argent",
     "price": "30.00",
     "compareAt": null,
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -35761,7 +35761,7 @@
   ],
   "price": "50.00",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "6\" Pot - Medium",
@@ -35773,7 +35773,7 @@
     "title": "1 Gallon Pot - Large",
     "price": "60.00",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -36411,7 +36411,7 @@
   ],
   "price": "15.00",
   "compareAt": null,
-  "available": false,
+  "available": true,
   "variants": [
    {
     "title": "4\" Pot - Medium",
@@ -36423,7 +36423,7 @@
     "title": "6\" Pot - Medium",
     "price": "35.00",
     "compareAt": null,
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -38381,19 +38381,19 @@
    "Shopify Collective"
   ],
   "price": "10.95",
-  "compareAt": "8.95",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "Pet First Aid Kit",
     "price": "10.95",
-    "compareAt": "8.95",
+    "compareAt": null,
     "available": true
    },
    {
-    "title": "Refill",
+    "title": "Refill - No Bag",
     "price": "8.95",
-    "compareAt": "6.95",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -56047,7 +56047,7 @@
     "title": "White / 8",
     "price": "56.00",
     "compareAt": "56.00",
-    "available": false
+    "available": true
    },
    {
     "title": "White / 10",
@@ -56580,7 +56580,7 @@
     "title": "Black / 10",
     "price": "90.00",
     "compareAt": "0.00",
-    "available": true
+    "available": false
    },
    {
     "title": "Black / 12",
@@ -63175,7 +63175,7 @@
     "title": "Cailleach: Oatmeal, honey & cream",
     "price": "8.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Cerridwen: fresh bread, tea & spices",
@@ -63199,13 +63199,13 @@
     "title": "Freyja: Honeycakes, apple & amber",
     "price": "8.00",
     "compareAt": null,
-    "available": false
+    "available": true
    },
    {
     "title": "Gaia: coffee, honey, tobacco",
     "price": "8.00",
     "compareAt": null,
-    "available": false
+    "available": true
    },
    {
     "title": "Hades: Coffee, cocoa & hazelnut",
@@ -63223,7 +63223,7 @@
     "title": "Isis: vanilla, sandalwood & rose",
     "price": "8.00",
     "compareAt": null,
-    "available": false
+    "available": true
    },
    {
     "title": "Lilith: Apple & spiced rum",
@@ -64445,13 +64445,13 @@
   ],
   "price": "12.99",
   "compareAt": null,
-  "available": false,
+  "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "12.99",
     "compareAt": null,
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -64689,13 +64689,13 @@
   ],
   "price": "29.99",
   "compareAt": null,
-  "available": false,
+  "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "29.99",
     "compareAt": null,
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -64753,13 +64753,13 @@
   ],
   "price": "29.99",
   "compareAt": null,
-  "available": false,
+  "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "29.99",
     "compareAt": null,
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -64783,13 +64783,13 @@
   ],
   "price": "22.99",
   "compareAt": null,
-  "available": false,
+  "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "22.99",
     "compareAt": null,
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -64852,13 +64852,13 @@
   ],
   "price": "29.99",
   "compareAt": null,
-  "available": false,
+  "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "29.99",
     "compareAt": null,
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -65209,13 +65209,13 @@
   ],
   "price": "45.00",
   "compareAt": "45.00",
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Bluebell",
     "price": "45.00",
     "compareAt": "45.00",
-    "available": true
+    "available": false
    },
    {
     "title": "Cinnamon",
