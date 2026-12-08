@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "Holiday meals coming up? Here's how Revive Digest Aid fits in. 🍽️\n\n1. Take it with meals, as directed on the label.\n2. Its enzymes help break down proteins, fats, starches and fiber.\n3. It supports your body's natural digestion and nutrient absorption.\n\nNow $44.99 CAD (was $49.00).\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #DigestiveHealth #Enzymes #Wellness #Supplements #HealEvolveThrive",
   "image": "creatives/2026-12-08-digest-aid-how-to.png",
   "canvaDesign": "https://www.canva.com/design/DAHc9p-7ZRU",
@@ -8,5 +8,14 @@
   ],
   "style": "how-to-guide",
   "kind": "educational",
-  "dueAt": "2026-12-08T15:00:00-05:00"
+  "dueAt": "2026-12-08T15:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b1763862b7208a76135028b",
+      "dueAt": "2026-12-08T20:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-08T01:55:18.232Z"
 }
