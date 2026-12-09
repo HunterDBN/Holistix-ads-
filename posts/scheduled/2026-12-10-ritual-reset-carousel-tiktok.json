@@ -14,5 +14,14 @@
   ],
   "style": "flatlay-quote",
   "kind": "carousel",
-  "dueAt": "2026-12-10T18:00:00-05:00"
+  "dueAt": "2026-12-10T18:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b19abb75b79a37652659dc5",
+      "dueAt": "2026-12-10T23:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-09T19:27:51.812Z"
 }

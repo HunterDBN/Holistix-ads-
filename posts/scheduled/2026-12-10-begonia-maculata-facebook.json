@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "Bring the polka dots indoors. 🌱\n\nBegonia Maculata: silver-spotted, angel-wing leaves that brighten any shelf all winter. 6\" pot, $40.00 CAD.\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #Houseplants #BegoniaMaculata #PlantLover #HealthyHome #HealEvolveThrive",
   "image": "creatives/2026-12-10-begonia-maculata.png",
   "canvaDesign": "https://www.canva.com/design/DAHdE1h6c5Y",
@@ -8,5 +8,14 @@
   ],
   "style": "quote-over-product",
   "kind": "esthetic",
-  "dueAt": "2026-12-10T20:30:00-05:00"
+  "dueAt": "2026-12-10T20:30:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b19abb45b79a37652659cf5",
+      "dueAt": "2026-12-11T01:30:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-09T19:27:48.301Z"
 }

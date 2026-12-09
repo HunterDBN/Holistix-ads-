@@ -14,5 +14,14 @@
   ],
   "style": "flatlay-quote",
   "kind": "carousel",
-  "dueAt": "2026-12-10T18:00:00-05:00"
+  "dueAt": "2026-12-10T18:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b19abb72128abd559d22adb",
+      "dueAt": "2026-12-10T23:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-09T19:27:51.274Z"
 }
