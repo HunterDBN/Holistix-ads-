@@ -699,7 +699,7 @@
     "title": "XS / pink candy",
     "price": "59.99",
     "compareAt": "69.99",
-    "available": false
+    "available": true
    },
    {
     "title": "S / Black",
@@ -1689,13 +1689,13 @@
    "Shopify Collective"
   ],
   "price": "189.99",
-  "compareAt": "159.98",
+  "compareAt": "127.97",
   "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "189.99",
-    "compareAt": "159.98",
+    "compareAt": "127.97",
     "available": true
    }
   ],
@@ -3838,13 +3838,13 @@
   ],
   "price": "4.99",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Default Title",
     "price": "4.99",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -11752,7 +11752,7 @@
     "title": "6",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "7",
@@ -12169,13 +12169,13 @@
   ],
   "price": "38.00",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Default Title",
     "price": "38.00",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -35909,7 +35909,7 @@
     "title": "3.5\" Pot - Small",
     "price": "25.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "6\" Pot - Medium",
@@ -36235,7 +36235,7 @@
     "title": "4\" Pot - Small",
     "price": "20.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "6\" Pot - Medium",
@@ -53845,7 +53845,7 @@
     "title": "Cherry Red / 6",
     "price": "56.00",
     "compareAt": "56.00",
-    "available": true
+    "available": false
    },
    {
     "title": "Cherry Red / 8",
@@ -53917,7 +53917,7 @@
     "title": "Black / 6",
     "price": "56.00",
     "compareAt": "56.00",
-    "available": true
+    "available": false
    },
    {
     "title": "Black / 8",
@@ -56065,7 +56065,7 @@
     "title": "Americano Brown / 6",
     "price": "56.00",
     "compareAt": "56.00",
-    "available": true
+    "available": false
    },
    {
     "title": "Americano Brown / 8",
@@ -63978,13 +63978,13 @@
   ],
   "price": "14.99",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Default Title",
     "price": "14.99",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
