@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "Weekend baking, in a candle. 🕯️🥞\n\nMilk and Sugar by Mala: creamy vanilla and sweet cinnamon, like baking cookies on a slow Sunday. Classic size, $42.00 CAD.\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #Candles #CozyHome #SelfCare #WinterVibes #HealEvolveThrive",
   "image": "creatives/2026-12-10-milk-and-sugar-candle.png",
   "canvaDesign": "https://www.canva.com/design/DAHdE5-cex0",
@@ -8,5 +8,14 @@
   ],
   "style": "botanical-card",
   "kind": "esthetic",
-  "dueAt": "2026-12-10T09:00:00-05:00"
+  "dueAt": "2026-12-10T09:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b18ce096c8b830c75f50fc5",
+      "dueAt": "2026-12-10T14:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-09T03:42:01.232Z"
 }
