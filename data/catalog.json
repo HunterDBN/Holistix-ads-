@@ -11752,7 +11752,7 @@
     "title": "6",
     "price": "30.00",
     "compareAt": null,
-    "available": false
+    "available": true
    },
    {
     "title": "7",
@@ -12649,7 +12649,7 @@
     "title": "6",
     "price": "28.00",
     "compareAt": null,
-    "available": false
+    "available": true
    },
    {
     "title": "7",
@@ -35425,13 +35425,13 @@
    "Shopify Collective"
   ],
   "price": "12.00",
-  "compareAt": "12.00",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "3.5\" Pot - Small",
     "price": "12.00",
-    "compareAt": "12.00",
+    "compareAt": null,
     "available": true
    },
    {
@@ -35909,7 +35909,7 @@
     "title": "3.5\" Pot - Small",
     "price": "25.00",
     "compareAt": null,
-    "available": false
+    "available": true
    },
    {
     "title": "6\" Pot - Medium",
@@ -36331,7 +36331,7 @@
     "title": "3.5” Pot - Small",
     "price": "15.00",
     "compareAt": null,
-    "available": false
+    "available": true
    },
    {
     "title": "6\" Pot - Medium",
@@ -64368,13 +64368,13 @@
   ],
   "price": "19.99",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Default Title",
     "price": "19.99",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
