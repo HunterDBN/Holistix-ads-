@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "A wavy statement piece for your space. 🪞\n\nYuzo Mirror: a wavy frame with contemporary style and artistic flair. Elevate your living space. $721.00 CAD.\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HomeDecor #WavyMirror #ModernHome #HealthyHome #HealEvolveThrive",
   "image": "creatives/2026-12-11-yuzo-mirror.png",
   "canvaDesign": "https://www.canva.com/design/DAHdK8Hz4X0",
@@ -8,5 +8,14 @@
   ],
   "style": "sale-icons",
   "kind": "esthetic",
-  "dueAt": "2026-12-11T12:00:00-05:00"
+  "dueAt": "2026-12-11T12:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b1ab5e70160fbcee2037f41",
+      "dueAt": "2026-12-11T17:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-10T14:23:35.435Z"
 }

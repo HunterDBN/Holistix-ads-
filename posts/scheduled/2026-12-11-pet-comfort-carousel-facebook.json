@@ -15,5 +15,14 @@
   "style": "hero-collage",
   "kind": "carousel",
   "carousel": "theme",
-  "dueAt": "2026-12-11T20:30:00-05:00"
+  "dueAt": "2026-12-11T20:30:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b1ab5e6e8f515f509822704",
+      "dueAt": "2026-12-12T01:30:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-10T14:23:34.428Z"
 }

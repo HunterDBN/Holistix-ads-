@@ -15,5 +15,14 @@
   "style": "framed-arch",
   "kind": "carousel",
   "carousel": "theme",
-  "dueAt": "2026-12-11T18:00:00-05:00"
+  "dueAt": "2026-12-11T18:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b1ab5e5e8f515f5098226d3",
+      "dueAt": "2026-12-11T23:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-10T14:23:33.419Z"
 }
