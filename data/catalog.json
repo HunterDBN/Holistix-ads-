@@ -11284,7 +11284,7 @@
     "title": "8",
     "price": "38.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "9",
@@ -12577,13 +12577,13 @@
   ],
   "price": "55.00",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Default Title",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -37810,13 +37810,13 @@
   ],
   "price": "29.99",
   "compareAt": null,
-  "available": false,
+  "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "29.99",
     "compareAt": null,
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -59149,7 +59149,7 @@
     "title": "Black / 6",
     "price": "52.00",
     "compareAt": "0.00",
-    "available": true
+    "available": false
    },
    {
     "title": "Black / 8",
@@ -63175,7 +63175,7 @@
     "title": "Cailleach: Oatmeal, honey & cream",
     "price": "8.00",
     "compareAt": null,
-    "available": false
+    "available": true
    },
    {
     "title": "Cerridwen: fresh bread, tea & spices",
@@ -63776,13 +63776,13 @@
   ],
   "price": "4.99",
   "compareAt": "9.99",
-  "available": false,
+  "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "4.99",
     "compareAt": "9.99",
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -64368,13 +64368,13 @@
   ],
   "price": "19.99",
   "compareAt": null,
-  "available": false,
+  "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "19.99",
     "compareAt": null,
-    "available": false
+    "available": true
    }
   ],
   "images": [
