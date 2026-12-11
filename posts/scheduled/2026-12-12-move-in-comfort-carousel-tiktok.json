@@ -1,5 +1,5 @@
 {
-  "channel": "facebook",
+  "channel": "tiktok",
   "text": "Move in comfort. 🧘‍♀️ Swipe through:\n\n1. SplitForm Tank, $35.95 CAD: a breathable tank for workouts and everyday wear.\n2. Second Skin Long Sleeve, $56 CAD: an ultra-thin top that moves with you, alone or as a base layer.\n3. CozyCrop Sweatshirt, $64.95 CAD: a loose-fit cropped sweatshirt with a soft face that resists pilling.\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #Activewear #AthleisureStyle #FitnessFashion #CozyStyle #HealEvolveThrive",
   "images": [
     "creatives/2026-12-12-move-in-comfort-carousel-1.png",
@@ -15,5 +15,14 @@
   "style": "quote-over-product",
   "kind": "carousel",
   "carousel": "theme",
-  "dueAt": "2026-12-12T20:30:00-05:00"
+  "dueAt": "2026-12-12T20:30:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b1c4ddd8f298016c65ade98",
+      "dueAt": "2026-12-13T01:30:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-11T19:24:13.501Z"
 }

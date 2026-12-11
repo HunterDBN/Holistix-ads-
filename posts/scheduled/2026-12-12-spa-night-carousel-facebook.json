@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "Your spa night, sorted. 🛁 Swipe through:\n\n1. Coconut Chamomile Dreams Bath Soak, $8 CAD (was $9): a calming soak for a slow evening.\n2. Cashmere Bath Bomb, $10 CAD: a soft, fizzy treat for your bath.\n3. Exosome Skin Repair Serum, $82 CAD: finish the night with a nourishing serum.\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #SpaNight #SelfCareSunday #BathTime #Skincare #HealEvolveThrive",
   "images": [
     "creatives/2026-12-12-spa-night-carousel-1.png",
@@ -15,5 +15,14 @@
   "style": "flatlay-quote",
   "kind": "carousel",
   "carousel": "theme",
-  "dueAt": "2026-12-12T18:00:00-05:00"
+  "dueAt": "2026-12-12T18:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b1c4ddda005c256b60b52b7",
+      "dueAt": "2026-12-12T23:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-11T19:24:14.007Z"
 }
