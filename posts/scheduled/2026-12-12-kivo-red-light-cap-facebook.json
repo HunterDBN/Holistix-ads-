@@ -8,5 +8,14 @@
   ],
   "style": "photo-band",
   "kind": "esthetic",
-  "dueAt": "2026-12-12T12:00:00-05:00"
+  "dueAt": "2026-12-12T12:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b1bbe3360700427ded36a83",
+      "dueAt": "2026-12-12T17:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-11T09:11:15.215Z"
 }

@@ -1,5 +1,5 @@
 {
-  "channel": "facebook",
+  "channel": "tiktok",
   "text": "Meet the Glow Getter Earl Grey Body Scrub ✨ Swipe through:\n\n1. What it does: scrubs away dull skin for a smooth, glowing finish.\n2. How to use it: massage onto damp skin, then rinse.\n3. Why you'll love it: earl grey tea + hydrating coconut oil.\n\nNow $19.00 CAD (was $24).\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #BodyScrub #SelfCare #SkincareRoutine #GlowingSkin #HealEvolveThrive",
   "images": [
     "creatives/2026-12-12-glow-getter-scrub-explainer-1.png",
@@ -13,5 +13,14 @@
   "style": "botanical-card",
   "kind": "carousel",
   "carousel": "explainer",
-  "dueAt": "2026-12-12T09:00:00-05:00"
+  "dueAt": "2026-12-12T09:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b1bbe32c1057e0cdfec594a",
+      "dueAt": "2026-12-12T14:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-11T09:11:14.735Z"
 }
