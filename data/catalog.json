@@ -699,7 +699,7 @@
     "title": "XS / pink candy",
     "price": "59.99",
     "compareAt": "69.99",
-    "available": true
+    "available": false
    },
    {
     "title": "S / Black",
@@ -10470,13 +10470,13 @@
    "Shopify Collective"
   ],
   "price": "99.00",
-  "compareAt": "99.00",
+  "compareAt": null,
   "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "99.00",
-    "compareAt": "99.00",
+    "compareAt": null,
     "available": true
    }
   ],
@@ -10611,12 +10611,6 @@
    },
    {
     "title": "Cranberry Ginger",
-    "price": "39.00",
-    "compareAt": null,
-    "available": true
-   },
-   {
-    "title": "Lavender Lemonade",
     "price": "39.00",
     "compareAt": null,
     "available": true
@@ -35984,7 +35978,7 @@
     "title": "3.5\" Pot - Small",
     "price": "15.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "6\" Pot - Medium",
@@ -37857,7 +37851,7 @@
     "title": "Brown",
     "price": "25.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Black",
@@ -40514,7 +40508,7 @@
     "title": "Grey",
     "price": "89.99",
     "compareAt": null,
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -43934,7 +43928,7 @@
     "title": "100g",
     "price": "20.00",
     "compareAt": null,
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -54708,7 +54702,7 @@
     "title": "Black / 8",
     "price": "88.00",
     "compareAt": "88.00",
-    "available": true
+    "available": false
    },
    {
     "title": "Black / 10",
@@ -56047,7 +56041,7 @@
     "title": "White / 8",
     "price": "56.00",
     "compareAt": "56.00",
-    "available": true
+    "available": false
    },
    {
     "title": "White / 10",
