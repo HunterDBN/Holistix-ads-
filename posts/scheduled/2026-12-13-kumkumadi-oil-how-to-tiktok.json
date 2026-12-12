@@ -8,5 +8,14 @@
   ],
   "style": "how-to-guide",
   "kind": "informational",
-  "dueAt": "2026-12-13T15:00:00-05:00"
+  "dueAt": "2026-12-13T15:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b1d9fba669944ad5ff08dad",
+      "dueAt": "2026-12-13T20:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-12T19:25:46.663Z"
 }
