@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "Cozy season, in four scents. 🕯️\n\nThe Fall/Winter Bundle brings together Coffee Cream, Matcha Latte, Cashmere and Golden Hour candles with cotton wicks. Bundle and save.\n\nNow $155 CAD (was $168).\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #Candles #CozySeason #HomeFragrance #GiftIdeas #HealEvolveThrive",
   "image": "creatives/2026-12-13-fall-winter-candle-bundle.png",
   "canvaDesign": "https://www.canva.com/design/DAHdW2OQExw",
@@ -8,5 +8,14 @@
   ],
   "style": "sale-icons",
   "kind": "esthetic",
-  "dueAt": "2026-12-13T12:00:00-05:00"
+  "dueAt": "2026-12-13T12:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b1ce064eb81417f37efda42",
+      "dueAt": "2026-12-13T17:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-12T05:49:24.203Z"
 }

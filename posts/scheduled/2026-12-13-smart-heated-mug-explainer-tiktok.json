@@ -13,5 +13,14 @@
   "style": "split-panel",
   "kind": "carousel",
   "carousel": "explainer",
-  "dueAt": "2026-12-13T09:00:00-05:00"
+  "dueAt": "2026-12-13T09:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b1ce065f30f22d706aaced3",
+      "dueAt": "2026-12-13T14:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-12T05:49:25.503Z"
 }
