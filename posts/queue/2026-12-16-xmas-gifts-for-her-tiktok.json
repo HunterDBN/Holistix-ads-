@@ -1,0 +1,20 @@
+{
+  "channel": "tiktok",
+  "text": "🎁 Gifts for her, all on holiday sale. Swipe through:\n\n• The Gisele Pant, $90 CAD (was $109): cozy heavyweight lounge pant\n• La Signet Ring, $10 (was $25): a simple everyday signet\n• Le Micro Étui, $10 (was $22): a tiny case for the essentials\n\nFast shipping + 30-day money-back guarantee.\nShop the holiday sale 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftsForHer #ChristmasGifts #GiftIdeas #HealEvolveThrive",
+  "images": [
+    "https://export-download.canva.com/Elw1g/DAHdo-Elw1g/-1/0/0001-2578835955560722604.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261213%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261213T013736Z&X-Amz-Expires=70756&X-Amz-Signature=2d97528425c726e05c94b8184b7029b1eec534ea2c2a5d98b43e9e07ca309ee8&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2013%20Dec%202026%2021%3A16%3A52%20GMT",
+    "https://export-download.canva.com/wqW4Q/DAHdo0wqW4Q/-1/0/0001-1354982756581438611.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261213%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261213T075557Z&X-Amz-Expires=45383&X-Amz-Signature=369491242ce159b0fad6f4eaf537d2cf10135f375c98b995dc7f7086a248ede3&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2013%20Dec%202026%2020%3A32%3A20%20GMT",
+    "https://export-download.canva.com/MkKQg/DAHdo7MkKQg/-1/0/0001-4791229274385336008.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261213%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261213T110028Z&X-Amz-Expires=34362&X-Amz-Signature=1bf4edd1d284617e7f4d760cb5aa49d01bba5b9b6621b5621a9ead7da70f48fa&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2013%20Dec%202026%2020%3A33%3A10%20GMT"
+  ],
+  "canvaDesign": "https://www.canva.com/design/DAHdo-Elw1g",
+  "products": [
+    "the-gisele-pant-heavyweight-heathered-white",
+    "la-signet",
+    "le-micro-etui"
+  ],
+  "style": "festive-snow-window",
+  "kind": "carousel",
+  "carousel": "theme",
+  "holiday": true,
+  "dueAt": "2026-12-16T11:00:00-05:00"
+}
