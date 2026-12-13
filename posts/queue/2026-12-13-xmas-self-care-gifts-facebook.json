@@ -1,0 +1,20 @@
+{
+  "channel": "facebook",
+  "text": "🎁 Self-care gifts, all on sale. Swipe for 3 picks:\n\n1. Kama Ayurveda Kumkumadi Brightening Day Cream: $100.25 CAD (was $145.46)\n2. Natural Deodorant: a clean stocking stuffer, $14.99 CAD (was $19.99)\n3. Florida Water Mini Simmer Pot: cozy holiday scent, $6.99 CAD (was $10.99)\n\nFast shipping + 30-day money-back guarantee.\nShop the holiday sale 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #SelfCareGifts #StockingStuffers #ChristmasGifts #HealEvolveThrive",
+  "images": [
+    "https://export-download.canva.com/cWL8Q/DAHdmFcWL8Q/-1/0/0001-7038525440140508152.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261213%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261213T035823Z&X-Amz-Expires=19266&X-Amz-Signature=77266ae2126ce77d6cf87a934b1c03230fbc959b2b31fefe9ac48dc69ecfc3c5&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2013%20Dec%202026%2009%3A19%3A29%20GMT",
+    "https://export-download.canva.com/LfPSE/DAHdmJLfPSE/-1/0/0001-8654191806571900655.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261213%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261213T042717Z&X-Amz-Expires=17609&X-Amz-Signature=641422f80115a1d0381458c015b45d98831243f0b9d6d44c274b11dfe31d42f8&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2013%20Dec%202026%2009%3A20%3A46%20GMT",
+    "https://export-download.canva.com/_pbJw/DAHdmF_pbJw/-1/0/0001-6531870480500799265.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261213%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261213T052814Z&X-Amz-Expires=15347&X-Amz-Signature=dd60b3bc8aa3b7c939c0e497d483bcf217c18530ccd7407559e2b7aa1497a741&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2013%20Dec%202026%2009%3A44%3A01%20GMT"
+  ],
+  "canvaDesign": "https://www.canva.com/design/DAHdmFcWL8Q",
+  "products": [
+    "kama-ayurveda-kumkumadi-youth-revitalizing-soft-cream-brightening-day-cream",
+    "natural-deodorant",
+    "florida-water-mini-simmer-pot"
+  ],
+  "style": "festive-fireplace",
+  "kind": "carousel",
+  "carousel": "theme",
+  "holiday": true,
+  "dueAt": "2026-12-13T16:30:00-05:00"
+}
