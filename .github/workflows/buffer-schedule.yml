@@ -1,15 +1,15 @@
 name: Buffer - schedule posts
 
-# Sends posts in posts/queue/ that are due within the next 36 hours to Buffer, then
+# Sends posts in posts/queue/ that are due within the next 24 hours to Buffer, then
 # moves each to posts/scheduled/ so it is never sent twice. Posts further out wait
 # in the queue (Buffer's free plan caps each channel at 10 scheduled posts) and are
-# picked up by the next run. Runs when queue files land on main, every 6 hours, or by hand.
+# picked up by the next run. Runs when queue files land on main, every 3 hours, or by hand.
 on:
   push:
     branches: [main]
     paths: ["posts/queue/**"]
   schedule:
-    - cron: "17 */6 * * *"
+    - cron: "17 */3 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
