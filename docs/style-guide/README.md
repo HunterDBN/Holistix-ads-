@@ -68,4 +68,27 @@ A product explainer carousel splits these three across its three slides (slide 1
 - **Mix higher- and lower-priced items every day.** `scripts/rotation.mjs` splits products at $50 CAD. Across the day's posts use at least 2 higher-priced and 2 lower-priced products, and give each theme carousel at least one of each. Alternate the explainer carousel between a higher-priced product one day and a lower-priced one the next.
 - The esthetic post may be a category ad (no price) about every other day; a theme carousel may also feature a category, one product per slide.
 - The 4 non-informational posts use 4 different styles; `node scripts/rotation.mjs` prints the day's plan with styles assigned. Add `"kind"` (`esthetic`, `carousel` or `educational`) to every queue file, and `"carousel": "explainer"` or `"carousel": "theme"` to carousel queue files.
-- Buffer's free plan holds 10 scheduled posts per channel, so the sender only sends posts due within 36 hours (at most 10 at 5 a day). The rest wait in `posts/queue/` for the next 6-hourly run.
+- Buffer's free plan holds 10 scheduled posts per channel, so the sender only sends posts due within 24 hours (at most 8 at 8 a day, 5 at 5 a day). The rest wait in `posts/queue/` for the next run (every 3 hours).
+
+## Christmas sale season (Hunter, 2026-12-13): Dec 13 to Dec 28
+
+From **Dec 13 through Dec 28** every day has **8 posts**, mostly carousels, spread evenly across the day. On Dec 29 the normal 5-post mix above comes back (`scripts/rotation.mjs` switches by date; `--date YYYY-MM-DD` plans a given day).
+
+| Time | Post | Notes |
+| --- | --- | --- |
+| 07:00 | Carousel (explainer) | One sale or gift product: what it does / how to use it / why buy, with the real price (and "was" price if the site shows one). |
+| 09:00 | Holiday sale post | One product, big real price, festive scene. |
+| 11:00 | Carousel (gift guide) | 3 products on a theme, one per slide, each with what / how / why + price; mix higher and lower prices. |
+| 13:00 | Informational post | Festive `how-to-guide`: how to use, uses or benefits of a health product; no medical claims. |
+| 15:00 | Carousel (explainer) | One product, the other price tier from 07:00. |
+| 17:00 | Holiday sale post | One product, or a gift category ad (stocking stuffers, gifts for her, him, pets, home). |
+| 19:00 | Carousel (gift guide) | 3 products on a theme, one per slide. |
+| 21:00 | Carousel (explainer) | One product. |
+
+**Look:** bursting with Christmas. Stockings hung over a fireplace, gingerbread, Santa hats, snow, fairy lights, pine, wrapped gifts; reds, deep greens, gold and cream. AI is fine for that background and props only: the product is always the real photo from the site.
+
+**Sale and product focused:** lead with products the site shows on sale (`rotation.mjs` lists them, biggest saving first) and real gift picks. Headlines such as "Holiday Sale", "Gift it", "Stocking stuffer", "Under $30". Never invent a discount: show a "was" price only when the site shows one.
+
+**Carousels inform:** each slide explains the product in short lines (what it does, how to use it, its benefits, why buy). The **last slide always carries the Holistix logo and holistixhealth.ca** prominently with "SHOP NOW" (every other slide keeps them too, as on every image).
+
+Captions: festive and sale-led, price, "Fast shipping + 30-day money-back guarantee.", "Shop now 👉 holistixhealth.ca", hashtags incl. #HolistixHealth #HolidaySale #GiftIdeas #HealEvolveThrive. Add `"holiday": true` to these queue files.

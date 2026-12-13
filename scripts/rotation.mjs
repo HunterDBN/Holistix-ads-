@@ -2,7 +2,8 @@
 // Suggests what the next ads should feature, so every product and category on
 // holistixhealth.ca gets a turn and the styles in docs/style-guide rotate.
 //
-//   node scripts/rotation.mjs            daily plan (5 posts), next products, collections, styles
+//   node scripts/rotation.mjs            daily plan (5 posts; 8 in Christmas season Dec 13-28), next products, collections, styles
+//   node scripts/rotation.mjs --date 2026-12-16   plan for that day
 //   node scripts/rotation.mjs --json     same, as JSON
 //   node scripts/rotation.mjs -n 20      more product suggestions
 //
@@ -41,6 +42,27 @@ const DAILY_PLAN = [
   { time: "18:00", kind: "carousel", carousel: "theme", note: "3 products on a theme, each slide: what it does + how to use + why buy; mix higher + lower prices" },
   { time: "20:30", kind: "carousel", carousel: "theme", note: "3 products on a theme, each slide: what it does + how to use + why buy; mix higher + lower prices" },
 ];
+// Hunter, 2026-12-13: Christmas sale season. From Dec 13 to Dec 28 every day has 8
+// posts, mostly carousels, spread evenly from 07:00 to 21:00 (America/Toronto), with a
+// festive look (stockings over the fireplace, gingerbread, Santa hats, snow). After
+// Dec 28 the normal DAILY_PLAN above comes back on its own.
+const HOLIDAY_FROM = "2026-12-13";
+const HOLIDAY_UNTIL = "2026-12-28";
+const HOLIDAY_PLAN = [
+  { time: "07:00", kind: "carousel", carousel: "explainer", note: "1 sale/gift product, 3 slides: what it does / how to use it / why buy (price, was-price if the site shows one)" },
+  { time: "09:00", kind: "esthetic", note: "holiday sale post: one product, big real price (+ was-price), festive scene" },
+  { time: "11:00", kind: "carousel", carousel: "theme", note: "gift guide: 3 products on a theme, each slide what / how / why + price; mix higher + lower" },
+  { time: "13:00", kind: "educational", note: "festive how-to / uses / benefits of one health product, no medical claims" },
+  { time: "15:00", kind: "carousel", carousel: "explainer", note: "1 product, 3 slides: what it does / how to use it / why buy; other price tier than 07:00" },
+  { time: "17:00", kind: "esthetic", note: "holiday sale post or gift category ad (stocking stuffers, gifts for her/him/pets)" },
+  { time: "19:00", kind: "carousel", carousel: "theme", note: "gift guide: 3 products on a theme, each slide what / how / why + price; mix higher + lower" },
+  { time: "21:00", kind: "carousel", carousel: "explainer", note: "1 product, 3 slides: what it does / how to use it / why buy" },
+];
+// The day being planned: --date YYYY-MM-DD, else today in Toronto.
+const dIdx = process.argv.indexOf("--date");
+const planDate = dIdx >= 0 ? process.argv[dIdx + 1] : new Date().toLocaleDateString("en-CA", { timeZone: "America/Toronto" });
+const holiday = planDate >= HOLIDAY_FROM && planDate <= HOLIDAY_UNTIL;
+const PLAN = holiday ? HOLIDAY_PLAN : DAILY_PLAN;
 // Store collections that are not real shopping categories.
 const SKIP_COLLECTIONS = /^(all|frontpage|home-page|featured|best-?sellers?|new-arrivals?|sale|coming-soon)$/i;
 
@@ -129,11 +151,12 @@ const collectionPicks = collections
 const recentStyles = history.filter((a) => a.style).map((a) => a.style);
 const last = recentStyles.at(-1);
 const start = last && STYLES.includes(last) ? (STYLES.indexOf(last) + 1) % STYLES.length : 0;
-const nextStyles = [0, 1, 2, 3].map((i) => STYLES[(start + i) % STYLES.length]);
+const nonEdu = PLAN.filter((s) => s.kind !== "educational").length;
+const nextStyles = [...Array(nonEdu).keys()].map((i) => STYLES[(start + i) % STYLES.length]);
 const lastEdu = history.filter((a) => a.kind === "educational" || a.style === EDU_STYLE).at(-1)?.date || null;
-// Assign the 4 rotating styles to the esthetic and carousel slots; the informational slot uses EDU_STYLE.
+// Assign the rotating styles to the esthetic and carousel slots; the informational slot uses EDU_STYLE.
 let si = 0;
-const dailyPlan = DAILY_PLAN.map((slot) => ({ ...slot, style: slot.kind === "educational" ? EDU_STYLE : nextStyles[si++] }));
+const dailyPlan = PLAN.map((slot) => ({ ...slot, style: slot.kind === "educational" ? EDU_STYLE : nextStyles[si++] }));
 
 const toOut = (p) => ({
   handle: p.handle, title: p.title, type: p.type, price: p.price, tier: tier(p.price),
@@ -142,8 +165,19 @@ const toOut = (p) => ({
   url: `https://holistixhealth.ca/products/${p.handle}`, image: p.images[0],
 });
 const products = productPicks.map(toOut);
+// Items that don't fit a wellness holiday sale feed (collectible cases, costumes, swimwear in winter).
+const OFF_BRAND = /star wars|evoretro|cosplay|costume|lingerie|swimsuit|swimwear|bikini|camera/i;
+// Products on sale on the site (compare-at above price), biggest saving first: lead with these in holiday season.
+const onSale = eligible
+  .filter((p) => Number(p.compareAt) > Number(p.price) && (key(p) || "") < recentCut && !OFF_BRAND.test(`${p.title} ${p.type}`))
+  .sort((a, b) => (Number(b.compareAt) - Number(b.price)) / Number(b.compareAt) - (Number(a.compareAt) - Number(a.price)) / Number(a.compareAt))
+  .slice(0, 12)
+  .map(toOut);
 const out = {
+  planDate,
+  holiday,
   dailyPlan,
+  onSale,
   higherPriceFrom: HIGHER_PRICE,
   lastEducational: lastEdu,
   nextStyles,
@@ -162,10 +196,16 @@ const out = {
 
 if (asJson) console.log(JSON.stringify(out, null, 2));
 else {
-  console.log("Daily plan (5 posts, America/Toronto):");
+  console.log(`Daily plan for ${planDate} (${PLAN.length} posts, America/Toronto)${holiday ? ", CHRISTMAS SALE season (until " + HOLIDAY_UNTIL + ")" : ""}:`);
   for (const s of dailyPlan) console.log(`  ${s.time}  ${(s.kind + (s.carousel ? ` (${s.carousel})` : "")).padEnd(22)} style ${s.style.padEnd(18)} ${s.note}`);
   console.log(`Mix higher-priced ($${HIGHER_PRICE}+) and lower-priced items every day: at least 2 of each across the day, and each theme carousel has both.`);
   console.log("Every carousel slide: short what it does / how to use / why buy, logo + holistixhealth.ca, no medical claims.\n");
+  if (holiday) {
+    console.log("Holiday look: Christmas scene behind the real product (stockings over the fireplace, gingerbread, Santa hats, snow, fairy lights, red/green/gold + cream). Sale and product focused; real prices only.\n");
+    console.log("On sale on the site now (lead with these):");
+    for (const p of onSale) console.log(`    ${p.title} $${p.price} (was $${p.compareAt}) [${p.tier}]  last ad: ${p.lastAd || "never"}  ${p.url}`);
+    console.log("");
+  }
   console.log(`Next styles: ${nextStyles.join(", ")}`);
   console.log(`Coverage: ${out.coverage.advertised} of ${out.coverage.inStockProducts} in-stock products have had an ad\n`);
   console.log("Products to feature next:");
