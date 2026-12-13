@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "Light up the season 🕯️❄️ Our Winter Tree Silhouette Taper Candles: four Nordic tree silhouettes for minimalist holiday decor, and a gorgeous gift.\n\n$112.89 CAD\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HolidayDecor #TaperCandles #NordicHome #GiftIdeas #HealEvolveThrive",
   "image": "creatives/2026-12-14-winter-tree-candles.png",
   "canvaDesign": "https://www.canva.com/design/DAHdcyH8xdw",
@@ -8,5 +8,14 @@
   ],
   "style": "photo-band",
   "kind": "esthetic",
-  "dueAt": "2026-12-14T12:00:00-05:00"
+  "dueAt": "2026-12-14T12:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b1ef1c7cc218f1d97c3ec2c",
+      "dueAt": "2026-12-14T17:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-13T19:28:07.440Z"
 }
