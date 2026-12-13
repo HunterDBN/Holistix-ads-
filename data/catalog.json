@@ -12637,7 +12637,7 @@
     "title": "5",
     "price": "28.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "6",
@@ -53809,7 +53809,7 @@
     "title": "Light Blue Grey / 4",
     "price": "56.00",
     "compareAt": "56.00",
-    "available": true
+    "available": false
    },
    {
     "title": "Light Blue Grey / 6",
@@ -54848,7 +54848,7 @@
     "title": "Russet / 8",
     "price": "88.00",
     "compareAt": "112.00",
-    "available": true
+    "available": false
    },
    {
     "title": "Russet / 10",
@@ -54938,7 +54938,7 @@
     "title": "Pebble Grey / 8",
     "price": "88.00",
     "compareAt": "112.00",
-    "available": true
+    "available": false
    },
    {
     "title": "Pebble Grey / 10",
@@ -54987,13 +54987,13 @@
   ],
   "price": "65.00",
   "compareAt": "0.00",
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Light Grey",
     "price": "65.00",
     "compareAt": "0.00",
-    "available": true
+    "available": false
    },
    {
     "title": "Charcoal Grey",
