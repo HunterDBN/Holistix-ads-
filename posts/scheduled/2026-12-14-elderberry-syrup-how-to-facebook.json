@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "How to make elderberry syrup at home 🫐\n\n1. Add the pre-measured elderberries + spices to a pot\n2. Add water and follow the included instructions\n3. Stir in honey for your own homemade syrup\n\nElderberry Syrup Kit, $14.00 CAD\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #Elderberry #DIYWellness #ElderberrySyrup #WinterRituals #HealEvolveThrive",
   "image": "creatives/2026-12-14-elderberry-syrup-how-to.png",
   "canvaDesign": "https://www.canva.com/design/DAHdc7fmTMQ",
@@ -8,5 +8,14 @@
   ],
   "style": "how-to-guide",
   "kind": "informational",
-  "dueAt": "2026-12-14T15:00:00-05:00"
+  "dueAt": "2026-12-14T15:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b1f3df5cc218f1d97da1e7d",
+      "dueAt": "2026-12-14T20:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-14T00:53:09.415Z"
 }

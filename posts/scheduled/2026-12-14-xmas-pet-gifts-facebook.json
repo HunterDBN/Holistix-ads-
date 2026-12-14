@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "🐾 Don't forget the fur babies! Swipe for 3 pet gifts on sale:\n\n1. Salmon Skin Strips (case of 10): crunchy salmon chews, $104.93 CAD (was $139.90)\n2. Large Treat Pouch, Teal: clip it on for walks and training, $22.99 CAD (was $29.99)\n3. 8\" Silicone Lick Mat: under $10 at $8.80 CAD (was $15.99)\n\nFast shipping + 30-day money-back guarantee.\nShop the holiday sale 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #PetGifts #DogGifts #StockingStuffers #HealEvolveThrive",
   "images": [
     "creatives/2026-12-14-xmas-pet-gifts-1.png",
@@ -16,5 +16,14 @@
   "kind": "carousel",
   "carousel": "theme",
   "holiday": true,
-  "dueAt": "2026-12-14T16:30:00-05:00"
+  "dueAt": "2026-12-14T16:30:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b1f3df64e5641fbccf5525c",
+      "dueAt": "2026-12-14T21:30:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-14T00:53:10.691Z"
 }
