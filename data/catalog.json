@@ -11566,7 +11566,7 @@
     "title": "8",
     "price": "30.00",
     "compareAt": null,
-    "available": false
+    "available": true
    },
    {
     "title": "9",
@@ -35209,7 +35209,7 @@
     "title": "240ml",
     "price": "29.95",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "480ml",
@@ -54866,7 +54866,7 @@
     "title": "Black / 4",
     "price": "88.00",
     "compareAt": "112.00",
-    "available": true
+    "available": false
    },
    {
     "title": "Black / 6",
@@ -61049,13 +61049,13 @@
   ],
   "price": "1.40",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "1 sachet / 1.5g",
     "price": "1.40",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -69396,79 +69396,79 @@
   ],
   "price": "279.99",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "US / Black",
     "price": "279.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "US / White",
     "price": "279.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "US / Pink",
     "price": "279.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "UK / Black",
     "price": "279.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "UK / White",
     "price": "279.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "UK / Pink",
     "price": "279.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "EU / Black",
     "price": "279.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "EU / White",
     "price": "279.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "EU / Pink",
     "price": "279.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "AUS / Black",
     "price": "279.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "AUS / White",
     "price": "279.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "AUS / Pink",
     "price": "279.99",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -69502,13 +69502,13 @@
   ],
   "price": "109.99",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Black",
     "price": "109.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "White",
@@ -69543,31 +69543,31 @@
   ],
   "price": "149.99",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Venus⁺ Anti-Aging Device Only / White",
     "price": "149.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Venus⁺ Anti-Aging Device Only / Pearlescent Pink",
     "price": "149.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Venus⁺ + 1-Conduction Gel Bottle / White",
     "price": "179.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Venus⁺ + 1-Conduction Gel Bottle / Pearlescent Pink",
     "price": "179.99",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -69634,13 +69634,13 @@
   ],
   "price": "594.99",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Lumo⁺ + Venus Bundle / US/CA / Pearlescent Pink",
     "price": "594.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lumo⁺ + Venus Bundle / US/CA / White",
@@ -69652,7 +69652,7 @@
     "title": "Lumo⁺ + Venus Bundle / UK / Pearlescent Pink",
     "price": "594.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lumo⁺ + Venus Bundle / UK / White",
@@ -69664,7 +69664,7 @@
     "title": "Lumo⁺ + Venus Bundle / EU / Pearlescent Pink",
     "price": "594.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lumo⁺ + Venus Bundle / EU / White",
@@ -69676,7 +69676,7 @@
     "title": "Lumo⁺ + Venus Bundle / AUS / Pearlescent Pink",
     "price": "594.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lumo⁺ + Venus Bundle / AUS / White",
@@ -69688,7 +69688,7 @@
     "title": "Lumo⁺ + Venus Bundle w/ Conduction Gel / US/CA / Pearlescent Pink",
     "price": "634.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lumo⁺ + Venus Bundle w/ Conduction Gel / US/CA / White",
@@ -69700,7 +69700,7 @@
     "title": "Lumo⁺ + Venus Bundle w/ Conduction Gel / UK / Pearlescent Pink",
     "price": "634.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lumo⁺ + Venus Bundle w/ Conduction Gel / UK / White",
@@ -69712,7 +69712,7 @@
     "title": "Lumo⁺ + Venus Bundle w/ Conduction Gel / EU / Pearlescent Pink",
     "price": "634.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lumo⁺ + Venus Bundle w/ Conduction Gel / EU / White",
@@ -69724,7 +69724,7 @@
     "title": "Lumo⁺ + Venus Bundle w/ Conduction Gel / AUS / Pearlescent Pink",
     "price": "634.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lumo⁺ + Venus Bundle w/ Conduction Gel / AUS / White",
@@ -69765,13 +69765,13 @@
   ],
   "price": "559.99",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Lumo⁺ + Phoenix Bundle / US/CA / Pearlescent Pink",
     "price": "559.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lumo⁺ + Phoenix Bundle / US/CA / White",
@@ -69783,7 +69783,7 @@
     "title": "Lumo⁺ + Phoenix Bundle / UK / Pearlescent Pink",
     "price": "559.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lumo⁺ + Phoenix Bundle / UK / White",
@@ -69795,7 +69795,7 @@
     "title": "Lumo⁺ + Phoenix Bundle / EU / Pearlescent Pink",
     "price": "559.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lumo⁺ + Phoenix Bundle / EU / White",
@@ -69807,7 +69807,7 @@
     "title": "Lumo⁺ + Phoenix Bundle / AUS / Pearlescent Pink",
     "price": "559.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lumo⁺ + Phoenix Bundle / AUS / White",
@@ -69819,7 +69819,7 @@
     "title": "Lumo⁺ + Phoenix Bundle w/ Conduction Gel / US/CA / Pearlescent Pink",
     "price": "599.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lumo⁺ + Phoenix Bundle w/ Conduction Gel / US/CA / White",
@@ -69831,7 +69831,7 @@
     "title": "Lumo⁺ + Phoenix Bundle w/ Conduction Gel / UK / Pearlescent Pink",
     "price": "599.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lumo⁺ + Phoenix Bundle w/ Conduction Gel / UK / White",
@@ -69843,7 +69843,7 @@
     "title": "Lumo⁺ + Phoenix Bundle w/ Conduction Gel / EU / Pearlescent Pink",
     "price": "599.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lumo⁺ + Phoenix Bundle w/ Conduction Gel / EU / White",
@@ -69855,7 +69855,7 @@
     "title": "Lumo⁺ + Phoenix Bundle w/ Conduction Gel / AUS / Pearlescent Pink",
     "price": "599.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lumo⁺ + Phoenix Bundle w/ Conduction Gel / AUS / White",
@@ -69897,13 +69897,13 @@
   ],
   "price": "499.99",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Lumo⁺ Anti-Aging Device Only / US / Pearlescent Pink",
     "price": "499.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lumo⁺ Anti-Aging Device Only / US / White",
@@ -69915,7 +69915,7 @@
     "title": "Lumo⁺ Anti-Aging Device Only / UK / Pearlescent Pink",
     "price": "499.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lumo⁺ Anti-Aging Device Only / UK / White",
@@ -69927,7 +69927,7 @@
     "title": "Lumo⁺ Anti-Aging Device Only / EU / Pearlescent Pink",
     "price": "499.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lumo⁺ Anti-Aging Device Only / EU / White",
@@ -69939,7 +69939,7 @@
     "title": "Lumo⁺ Anti-Aging Device Only / AUS / Pearlescent Pink",
     "price": "499.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lumo⁺ Anti-Aging Device Only / AUS / White",
@@ -69951,7 +69951,7 @@
     "title": "Lumo⁺ + 1-Conduction Gel Bottle / US / Pearlescent Pink",
     "price": "529.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lumo⁺ + 1-Conduction Gel Bottle / US / White",
@@ -69963,7 +69963,7 @@
     "title": "Lumo⁺ + 1-Conduction Gel Bottle / UK / Pearlescent Pink",
     "price": "529.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lumo⁺ + 1-Conduction Gel Bottle / UK / White",
@@ -69975,7 +69975,7 @@
     "title": "Lumo⁺ + 1-Conduction Gel Bottle / EU / Pearlescent Pink",
     "price": "529.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lumo⁺ + 1-Conduction Gel Bottle / EU / White",
@@ -69987,7 +69987,7 @@
     "title": "Lumo⁺ + 1-Conduction Gel Bottle / AUS / Pearlescent Pink",
     "price": "529.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lumo⁺ + 1-Conduction Gel Bottle / AUS / White",
@@ -70153,13 +70153,13 @@
   ],
   "price": "699.00",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Lumo⁺ + Venus + Phoenix Bundle / US/CA / Pearlescent Pink",
     "price": "699.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lumo⁺ + Venus + Phoenix Bundle / US/CA / White",
@@ -70171,7 +70171,7 @@
     "title": "Lumo⁺ + Venus + Phoenix Bundle / UK / Pearlescent Pink",
     "price": "699.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lumo⁺ + Venus + Phoenix Bundle / UK / White",
@@ -70183,7 +70183,7 @@
     "title": "Lumo⁺ + Venus + Phoenix Bundle / EU / Pearlescent Pink",
     "price": "699.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lumo⁺ + Venus + Phoenix Bundle / EU / White",
@@ -70195,7 +70195,7 @@
     "title": "Lumo⁺ + Venus + Phoenix Bundle / AUS / Pearlescent Pink",
     "price": "699.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lumo⁺ + Venus + Phoenix Bundle / AUS / White",
@@ -70207,7 +70207,7 @@
     "title": "Lumo⁺ + Venus + Phoenix w/ Conduction Gel / US/CA / Pearlescent Pink",
     "price": "739.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lumo⁺ + Venus + Phoenix w/ Conduction Gel / US/CA / White",
@@ -70219,7 +70219,7 @@
     "title": "Lumo⁺ + Venus + Phoenix w/ Conduction Gel / UK / Pearlescent Pink",
     "price": "739.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lumo⁺ + Venus + Phoenix w/ Conduction Gel / UK / White",
@@ -70231,7 +70231,7 @@
     "title": "Lumo⁺ + Venus + Phoenix w/ Conduction Gel / EU / Pearlescent Pink",
     "price": "739.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lumo⁺ + Venus + Phoenix w/ Conduction Gel / EU / White",
@@ -70243,7 +70243,7 @@
     "title": "Lumo⁺ + Venus + Phoenix w/ Conduction Gel / AUS / Pearlescent Pink",
     "price": "739.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Lumo⁺ + Venus + Phoenix w/ Conduction Gel / AUS / White",
@@ -70426,13 +70426,13 @@
   ],
   "price": "119.99",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Default Title",
     "price": "119.99",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -70461,19 +70461,19 @@
   ],
   "price": "199.99",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Eclipse Anti-Aging Device Only",
     "price": "199.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Eclipse + 1-Conduction Gel Bottle",
     "price": "229.99",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -70502,19 +70502,19 @@
   ],
   "price": "49.99",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "1 x 300mL bottle",
     "price": "49.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "2 x 300mL bottles",
     "price": "79.99",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -70543,19 +70543,19 @@
   ],
   "price": "69.99",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "1-Month Supply — 8 pairs (16 patches)",
     "price": "69.99",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "2-Month Supply — 16 pairs (32 patches)",
     "price": "99.99",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [

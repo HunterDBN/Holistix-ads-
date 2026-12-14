@@ -1,0 +1,18 @@
+{
+  "channel": "tiktok",
+  "text": "🍵 Holiday sale: Golden Hour Tea is $17 CAD (was $19). Swipe for what it is, how to brew it and why you'll love it.\n\n• Herbal blend of elderberries, rhodiola, organic roses + warm spices\n• Steep 1 tsp in 8oz boiling water for 5-7 min, or brew strong with warm milk\n• A cozy evening ritual: one 50g pouch makes about 20 cups\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftIdeas #HerbalTea #CozySeason #HealEvolveThrive",
+  "images": [
+    "https://export-download.canva.com/FtTeA/DAHdu8FtTeA/-1/0/0001-3842095754565644029.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261214%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261214T130558Z&X-Amz-Expires=28306&X-Amz-Signature=2d98c840ee13240ad8494496914056e2dde3c417942a42af1050799b0061011c&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2014%20Dec%202026%2020%3A57%3A44%20GMT",
+    "https://export-download.canva.com/PKKqs/DAHdu1PKKqs/-1/0/0001-3355706993225575894.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261214%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261214T100734Z&X-Amz-Expires=37844&X-Amz-Signature=b033249efb458752597d95790205b3816ec92cf22576bf0cb89854d1925f4ce8&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2014%20Dec%202026%2020%3A38%3A18%20GMT",
+    "https://export-download.canva.com/3EpVw/DAHdu43EpVw/-1/0/0001-1925814114322764511.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261214%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261214T042200Z&X-Amz-Expires=58731&X-Amz-Signature=914a6baa92cb9d62141669aca401062307ebf2fbd5e28bcbb3ad7e63bf8b6fdc&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2014%20Dec%202026%2020%3A40%3A51%20GMT"
+  ],
+  "canvaDesign": "https://www.canva.com/design/DAHdu8FtTeA",
+  "products": [
+    "golden-hour-tea"
+  ],
+  "style": "festive-gingerbread",
+  "kind": "carousel",
+  "carousel": "explainer",
+  "holiday": true,
+  "dueAt": "2026-12-17T15:00:00-05:00"
+}
