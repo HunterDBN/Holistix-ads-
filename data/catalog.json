@@ -6320,13 +6320,13 @@
   ],
   "price": "19.99",
   "compareAt": "19.99",
-  "available": false,
+  "available": true,
   "variants": [
    {
     "title": "Open Crotch / Nude Crotchless",
     "price": "19.99",
     "compareAt": "19.99",
-    "available": false
+    "available": true
    },
    {
     "title": "Open Crotch / Nude Regular",
@@ -11260,7 +11260,7 @@
     "title": "5",
     "price": "38.00",
     "compareAt": null,
-    "available": false
+    "available": true
    },
    {
     "title": "6",
@@ -11284,7 +11284,7 @@
     "title": "9",
     "price": "38.00",
     "compareAt": null,
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -11595,13 +11595,13 @@
   ],
   "price": "55.00",
   "compareAt": null,
-  "available": false,
+  "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "55.00",
     "compareAt": null,
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -12163,13 +12163,13 @@
   ],
   "price": "38.00",
   "compareAt": null,
-  "available": false,
+  "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "38.00",
     "compareAt": null,
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -23242,13 +23242,13 @@
    "Shopify Collective"
   ],
   "price": "39.98",
-  "compareAt": "129.99",
+  "compareAt": "79.99",
   "available": false,
   "variants": [
    {
     "title": "Default Title",
     "price": "39.98",
-    "compareAt": "129.99",
+    "compareAt": "79.99",
     "available": false
    }
   ],
@@ -36112,7 +36112,7 @@
     "title": "6\" Hanging Basket",
     "price": "30.00",
     "compareAt": null,
-    "available": false
+    "available": true
    },
    {
     "title": "8\" - Hanging Basket",
@@ -36337,7 +36337,7 @@
     "title": "6” Hanging Basket",
     "price": "30.00",
     "compareAt": null,
-    "available": false
+    "available": true
    },
    {
     "title": "8” Hanging Basket",
@@ -36372,19 +36372,19 @@
   ],
   "price": "15.00",
   "compareAt": null,
-  "available": false,
+  "available": true,
   "variants": [
    {
     "title": "4.5\" Pot - Small",
     "price": "15.00",
     "compareAt": null,
-    "available": false
+    "available": true
    },
    {
     "title": "6\" Pot - Medium",
     "price": "30.00",
     "compareAt": null,
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -37390,13 +37390,13 @@
   ],
   "price": "42.00",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "cotton wick / classic",
     "price": "42.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "wood wick / classic",
@@ -40831,7 +40831,7 @@
     "title": "Buy 8",
     "price": "313.59",
     "compareAt": "391.99",
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -44917,7 +44917,7 @@
     "title": "100g",
     "price": "23.00",
     "compareAt": null,
-    "available": false
+    "available": true
    },
    {
     "title": "150g",
@@ -61049,13 +61049,13 @@
   ],
   "price": "1.40",
   "compareAt": null,
-  "available": false,
+  "available": true,
   "variants": [
    {
     "title": "1 sachet / 1.5g",
     "price": "1.40",
     "compareAt": null,
-    "available": false
+    "available": true
    }
   ],
   "images": [
