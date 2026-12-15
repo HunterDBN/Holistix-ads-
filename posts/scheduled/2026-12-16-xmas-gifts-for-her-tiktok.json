@@ -1,5 +1,5 @@
 {
-  "channel": "facebook",
+  "channel": "tiktok",
   "text": "🎁 Gifts for her, all on holiday sale. Swipe through:\n\n• The Gisele Pant, $90 CAD (was $109): cozy heavyweight lounge pant\n• La Signet Ring, $10 (was $25): a simple everyday signet\n• Le Micro Étui, $10 (was $22): a tiny case for the essentials\n\nFast shipping + 30-day money-back guarantee.\nShop the holiday sale 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftsForHer #ChristmasGifts #GiftIdeas #HealEvolveThrive",
   "images": [
     "creatives/2026-12-16-xmas-gifts-for-her-1.png",
@@ -16,5 +16,14 @@
   "kind": "carousel",
   "carousel": "theme",
   "holiday": true,
-  "dueAt": "2026-12-16T11:00:00-05:00"
+  "dueAt": "2026-12-16T11:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b219529c91e8ca8223f2c3f",
+      "dueAt": "2026-12-16T16:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-15T19:29:45.226Z"
 }
