@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "🎧 Stocking stuffer under $30: Nightshade Wireless Bluetooth Headphones, now $25.99 CAD (was $59.99). Up to 8 hours of battery and a built-in mic for calls.\n\nFast shipping + 30-day money-back guarantee.\nShop the holiday sale 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #StockingStuffers #GiftIdeas #ChristmasGifts #HealEvolveThrive",
   "image": "creatives/2026-12-16-xmas-headphones-sale.png",
   "canvaDesign": "https://www.canva.com/design/DAHdo-gjJC4",
@@ -9,5 +9,14 @@
   "style": "festive-gingerbread",
   "kind": "esthetic",
   "holiday": true,
-  "dueAt": "2026-12-16T09:00:00-05:00"
+  "dueAt": "2026-12-16T09:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b215c059a7be88f243f9afc",
+      "dueAt": "2026-12-16T14:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-15T15:25:57.770Z"
 }

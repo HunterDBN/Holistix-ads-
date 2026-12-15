@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "Fresh green corner 🌿 Swipe for 3 picks:\n\n1. Yanagi Vase: handmade ceramic, every piece one of a kind. $85 CAD\n2. Alocasia Polly: arrow-shaped leaves with crisp white veins. $18 CAD\n3. Aglaonema Spring Snow: happy in lower light and pet-friendly. $15 CAD\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #Houseplants #PlantDecor #HealthyHome #CeramicVase #HealEvolveThrive",
   "images": [
     "creatives/2026-12-15-fresh-green-corner-carousel-1.png",
@@ -15,5 +15,14 @@
   "style": "framed-arch",
   "kind": "carousel",
   "carousel": "theme",
-  "dueAt": "2026-12-15T18:00:00-05:00"
+  "dueAt": "2026-12-15T18:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b215c03a5adad9cf7263f18",
+      "dueAt": "2026-12-15T23:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-15T15:25:55.604Z"
 }

@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "Cozy cup season ☕ Swipe for 3 picks:\n\n1. The Kootenay Sampler: syrup kit, elderberry tea + 2 hot chocolates. $75 CAD\n2. Spicy Elderberry Hot Chocolate: organic cocoa with cayenne + cinnamon. $26 CAD\n3. Aim Chai: black tea, ginger + cocoa beans with a chocolate finish. $22 CAD\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HotChocolate #Chai #CozySeason #WinterRituals #HealEvolveThrive",
   "images": [
     "creatives/2026-12-15-cozy-cup-carousel-1.png",
@@ -15,5 +15,14 @@
   "style": "hero-collage",
   "kind": "carousel",
   "carousel": "theme",
-  "dueAt": "2026-12-15T20:30:00-05:00"
+  "dueAt": "2026-12-15T20:30:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b215c009a7be88f243f9878",
+      "dueAt": "2026-12-16T01:30:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-15T15:25:53.196Z"
 }

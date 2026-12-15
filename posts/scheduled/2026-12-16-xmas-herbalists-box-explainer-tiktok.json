@@ -1,5 +1,5 @@
 {
-  "channel": "facebook",
+  "channel": "tiktok",
   "text": "🌿 Gift the apothecary: The Herbalist's Box is $226 CAD this holiday (was $246). Swipe to see what's inside, how to use it and why you'll love it.\n\n• 18 wildcrafted pieces in one gift\n• 6 syrup kits, 6 teas and 6 dried elderberry packs\n• Make syrups at home, brew the teas, share the extras\n\nFast shipping + 30-day money-back guarantee.\nShop the holiday sale 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #HerbalGifts #ChristmasGifts #GiftIdeas #HealEvolveThrive",
   "images": [
     "creatives/2026-12-16-xmas-herbalists-box-explainer-1.png",
@@ -14,5 +14,14 @@
   "kind": "carousel",
   "carousel": "explainer",
   "holiday": true,
-  "dueAt": "2026-12-16T07:00:00-05:00"
+  "dueAt": "2026-12-16T07:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b215c0723a0fa7a0c56df7e",
+      "dueAt": "2026-12-16T12:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-15T15:25:59.865Z"
 }
