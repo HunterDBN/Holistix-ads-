@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "✨ Vitamin C 101: our Vitamin C Serum for Face & Eye, $99 CAD.\n\n• Antioxidant serum made with stabilized Vitamin C\n• Helps brighten and even the look of skin tone\n• Smooth a few drops on clean skin, morning or night\n• 50ml, suits all skin types\n\nA glow-up gift for your skincare lover.\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftIdeas #Skincare #VitaminC #HealEvolveThrive",
   "image": "creatives/2026-12-17-vitamin-c-101.png",
   "canvaDesign": "https://www.canva.com/design/DAHdu4WmXNY",
@@ -9,5 +9,14 @@
   "style": "festive-gingerbread",
   "kind": "informational",
   "holiday": true,
-  "dueAt": "2026-12-17T13:00:00-05:00"
+  "dueAt": "2026-12-17T13:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b22e6513cd13139e9c88757",
+      "dueAt": "2026-12-17T18:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-16T19:28:18.004Z"
 }
