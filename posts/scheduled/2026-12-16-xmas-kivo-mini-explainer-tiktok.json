@@ -1,5 +1,5 @@
 {
-  "channel": "facebook",
+  "channel": "tiktok",
   "text": "❤️ Holiday sale: the Kivo Elite Mini Portable Red Light is $339 CAD (was $499), $160 off. Swipe for what it does, how to use it and why you'll love it.\n\n• Portable red + near-infrared light panel\n• Rechargeable with a smart timer and silicone grip\n• Compact and battery powered, so it travels with you\n\nFast shipping + 30-day money-back guarantee.\nShop the holiday sale 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #RedLightTherapy #WellnessGifts #ChristmasGifts #HealEvolveThrive",
   "images": [
     "creatives/2026-12-16-xmas-kivo-mini-explainer-1.png",
@@ -14,5 +14,14 @@
   "kind": "carousel",
   "carousel": "explainer",
   "holiday": true,
-  "dueAt": "2026-12-16T21:00:00-05:00"
+  "dueAt": "2026-12-16T21:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b224c58dce9e2108cf33618",
+      "dueAt": "2026-12-17T02:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-16T08:31:20.342Z"
 }

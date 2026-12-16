@@ -16,5 +16,14 @@
   "kind": "carousel",
   "carousel": "theme",
   "holiday": true,
-  "dueAt": "2026-12-16T19:00:00-05:00"
+  "dueAt": "2026-12-16T19:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b224c557d5b780da280ed72",
+      "dueAt": "2026-12-17T00:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-16T08:31:17.990Z"
 }
