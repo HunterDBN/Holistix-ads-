@@ -9689,13 +9689,13 @@
   ],
   "price": "210.40",
   "compareAt": "263.00",
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Default Title",
     "price": "210.40",
     "compareAt": "263.00",
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -9887,13 +9887,13 @@
   ],
   "price": "211.38",
   "compareAt": "285.65",
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Default Title",
     "price": "211.38",
     "compareAt": "285.65",
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -12637,7 +12637,7 @@
     "title": "5",
     "price": "28.00",
     "compareAt": null,
-    "available": false
+    "available": true
    },
    {
     "title": "6",
@@ -13837,13 +13837,13 @@
   ],
   "price": "60.00",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Default Title",
     "price": "60.00",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -35326,13 +35326,13 @@
   ],
   "price": "35.00",
   "compareAt": null,
-  "available": false,
+  "available": true,
   "variants": [
    {
     "title": "6\" Pot - Medium",
     "price": "35.00",
     "compareAt": null,
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -40831,7 +40831,7 @@
     "title": "Buy 8",
     "price": "313.59",
     "compareAt": "391.99",
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -56550,13 +56550,13 @@
   ],
   "price": "90.00",
   "compareAt": "0.00",
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Black / 4",
     "price": "90.00",
     "compareAt": "0.00",
-    "available": true
+    "available": false
    },
    {
     "title": "Black / 6",
@@ -56580,7 +56580,7 @@
     "title": "Black / 12",
     "price": "90.00",
     "compareAt": "0.00",
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -61678,13 +61678,13 @@
   ],
   "price": "13.95",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "10 sachets / 18g",
     "price": "13.95",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -63211,7 +63211,7 @@
     "title": "Hekate: Pomegranate & cake",
     "price": "8.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Isis: vanilla, sandalwood & rose",
@@ -65270,13 +65270,13 @@
   ],
   "price": "22.00",
   "compareAt": "22.00",
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Default Title",
     "price": "22.00",
     "compareAt": "22.00",
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -65500,13 +65500,13 @@
   ],
   "price": "22.00",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Default Title",
     "price": "22.00",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
