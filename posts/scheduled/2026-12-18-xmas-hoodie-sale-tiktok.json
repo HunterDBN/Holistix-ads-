@@ -9,5 +9,14 @@
   "style": "festive-snow-flatlay",
   "kind": "esthetic",
   "holiday": true,
-  "dueAt": "2026-12-18T17:00:00-05:00"
+  "dueAt": "2026-12-18T17:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b245becc0c7ba1de15acb53",
+      "dueAt": "2026-12-18T22:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-17T22:02:20.981Z"
 }

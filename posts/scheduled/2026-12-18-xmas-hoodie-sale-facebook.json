@@ -9,5 +9,14 @@
   "style": "festive-snow-flatlay",
   "kind": "esthetic",
   "holiday": true,
-  "dueAt": "2026-12-18T17:00:00-05:00"
+  "dueAt": "2026-12-18T17:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b245becfe56bf747ccc73f5",
+      "dueAt": "2026-12-18T22:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-17T22:02:20.502Z"
 }
