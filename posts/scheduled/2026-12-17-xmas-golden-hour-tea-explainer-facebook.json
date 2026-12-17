@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "🍵 Holiday sale: Golden Hour Tea is $17 CAD (was $19). Swipe for what it is, how to brew it and why you'll love it.\n\n• Herbal blend of elderberries, rhodiola, organic roses + warm spices\n• Steep 1 tsp in 8oz boiling water for 5-7 min, or brew strong with warm milk\n• A cozy evening ritual: one 50g pouch makes about 20 cups\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftIdeas #HerbalTea #CozySeason #HealEvolveThrive",
   "images": [
     "creatives/2026-12-17-xmas-golden-hour-tea-explainer-1.png",
@@ -14,5 +14,14 @@
   "kind": "carousel",
   "carousel": "explainer",
   "holiday": true,
-  "dueAt": "2026-12-17T15:00:00-05:00"
+  "dueAt": "2026-12-17T15:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b233f33ee13432a33a2722f",
+      "dueAt": "2026-12-17T20:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-17T01:47:31.338Z"
 }

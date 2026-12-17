@@ -14,5 +14,14 @@
   "kind": "carousel",
   "carousel": "explainer",
   "holiday": true,
-  "dueAt": "2026-12-17T07:00:00-05:00"
+  "dueAt": "2026-12-17T07:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b233f349cdc00899a6c7780",
+      "dueAt": "2026-12-17T12:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-17T01:47:32.640Z"
 }
