@@ -11595,13 +11595,13 @@
   ],
   "price": "55.00",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Default Title",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -12027,13 +12027,13 @@
   ],
   "price": "55.00",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Default Title",
     "price": "55.00",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -28277,13 +28277,13 @@
   ],
   "price": "39.00",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Default Title",
     "price": "39.00",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -35790,13 +35790,13 @@
   ],
   "price": "30.00",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "3.5\" Pot - Small",
     "price": "30.00",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -37337,7 +37337,7 @@
     "title": "cotton wick / classic",
     "price": "42.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "wood wick / classic",
@@ -60853,7 +60853,7 @@
     "title": "Sac 10g / Vrac",
     "price": "7.95",
     "compareAt": "9.95",
-    "available": false
+    "available": true
    },
    {
     "title": "Sac 500g / Vrac",
@@ -63157,7 +63157,7 @@
     "title": "Athena: olive oil, sweet bread & pear",
     "price": "8.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Bastet: Cedar, rose, lavender & myrrh",
@@ -63972,13 +63972,13 @@
   ],
   "price": "14.99",
   "compareAt": null,
-  "available": false,
+  "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "14.99",
     "compareAt": null,
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -68627,13 +68627,13 @@
   ],
   "price": "44.99",
   "compareAt": "49.00",
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Default Title",
     "price": "44.99",
     "compareAt": "49.00",
-    "available": true
+    "available": false
    }
   ],
   "images": [
