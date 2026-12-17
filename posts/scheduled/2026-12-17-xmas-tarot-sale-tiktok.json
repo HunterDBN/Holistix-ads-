@@ -9,5 +9,14 @@
   "style": "festive-snow-window",
   "kind": "esthetic",
   "holiday": true,
-  "dueAt": "2026-12-17T09:00:00-05:00"
+  "dueAt": "2026-12-17T09:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b24220ad03bb74d1f13ba16",
+      "dueAt": "2026-12-17T18:05:22.042Z"
+    }
+  ],
+  "scheduledAt": "2026-12-17T17:55:22.490Z"
 }
