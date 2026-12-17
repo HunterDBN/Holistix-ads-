@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "🎨 Holiday sale: the Endless Creativity Gift Set is $58.40 CAD (was $68.71). Swipe for what's inside, how kids use it and why you'll love it.\n\n• Natural earth paint kit, 3 bamboo brushes + a 49-page art e-book\n• Kids add water to the powder paint and paint on wood, fabric, rocks and more\n• Non-toxic, washable earth pigments: a creative, eco-friendly gift\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftIdeas #KidsGifts #ChristmasGifts #HealEvolveThrive",
   "images": [
     "creatives/2026-12-17-xmas-creativity-set-explainer-1.png",
@@ -14,5 +14,14 @@
   "kind": "carousel",
   "carousel": "explainer",
   "holiday": true,
-  "dueAt": "2026-12-17T21:00:00-05:00"
+  "dueAt": "2026-12-17T21:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b23af4e391948b0d0074c3f",
+      "dueAt": "2026-12-18T02:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-17T09:45:50.597Z"
 }
