@@ -699,7 +699,7 @@
     "title": "XS / pink candy",
     "price": "59.99",
     "compareAt": "69.99",
-    "available": false
+    "available": true
    },
    {
     "title": "S / Black",
@@ -5734,6 +5734,12 @@
    {
     "title": "M / With Crotch Zipper",
     "price": "107.99",
+    "compareAt": "0.00",
+    "available": true
+   },
+   {
+    "title": "M / Open Crotch",
+    "price": "109.99",
     "compareAt": "0.00",
     "available": true
    }
@@ -16183,13 +16189,13 @@
   ],
   "price": "59.99",
   "compareAt": "129.99",
-  "available": false,
+  "available": true,
   "variants": [
    {
     "title": "Travel/Small",
     "price": "59.99",
     "compareAt": "129.99",
-    "available": false
+    "available": true
    },
    {
     "title": "Large",
@@ -16216,13 +16222,13 @@
   ],
   "price": "30.99",
   "compareAt": "39.99",
-  "available": false,
+  "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "30.99",
     "compareAt": "39.99",
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -40714,7 +40720,7 @@
     "title": "Black",
     "price": "139.99",
     "compareAt": null,
-    "available": false
+    "available": true
    },
    {
     "title": "Grey",
@@ -41532,7 +41538,7 @@
     "title": "Buy 8",
     "price": "313.59",
     "compareAt": "391.99",
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -42049,7 +42055,7 @@
     "title": "Buy 8",
     "price": "127.99",
     "compareAt": "159.99",
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -53778,187 +53784,187 @@
    "Shopify Collective"
   ],
   "price": "56.00",
-  "compareAt": "56.00",
+  "compareAt": "0.00",
   "available": true,
   "variants": [
    {
     "title": "Ivory / 4",
     "price": "56.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Ivory / 6",
     "price": "56.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Ivory / 8",
     "price": "56.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Ivory / 10",
     "price": "56.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Light Blue Grey / 4",
     "price": "56.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": false
    },
    {
     "title": "Light Blue Grey / 6",
     "price": "56.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Light Blue Grey / 8",
     "price": "56.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": false
    },
    {
     "title": "Light Blue Grey / 10",
     "price": "56.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Cherry Red / 4",
     "price": "56.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Cherry Red / 6",
     "price": "56.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": false
    },
    {
     "title": "Cherry Red / 8",
     "price": "56.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": false
    },
    {
     "title": "Cherry Red / 10",
     "price": "56.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": false
    },
    {
     "title": "Espresso / 4",
     "price": "56.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Espresso / 6",
     "price": "56.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Espresso / 8",
     "price": "56.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Espresso / 10",
     "price": "56.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": false
    },
    {
     "title": "Dusk / 4",
     "price": "56.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Dusk / 6",
     "price": "56.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Dusk / 8",
     "price": "56.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Dusk / 10",
     "price": "56.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Black / 4",
     "price": "56.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Black / 6",
     "price": "56.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": false
    },
    {
     "title": "Black / 8",
     "price": "56.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Black / 10",
     "price": "56.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Ivory / 12",
     "price": "56.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": false
    },
    {
     "title": "Light Blue Grey / 12",
     "price": "56.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": false
    },
    {
     "title": "Cherry Red / 12",
     "price": "56.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": false
    },
    {
     "title": "Espresso / 12",
     "price": "56.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": false
    },
    {
     "title": "Dusk / 12",
     "price": "56.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": false
    },
    {
     "title": "Black / 12",
     "price": "56.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": false
    }
   ],
@@ -63388,13 +63394,13 @@
   ],
   "price": "19.99",
   "compareAt": null,
-  "available": false,
+  "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "19.99",
     "compareAt": null,
-    "available": false
+    "available": true
    }
   ],
   "images": [
