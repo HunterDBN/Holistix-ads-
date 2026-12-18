@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "🎁 Holiday Sale: Kivo Vital Mini portable red light, now $289.95 (was $399). Swipe to see why it makes a glowing gift:\n\n• What it does: a portable red + near-infrared light panel with 24 dual-chip LEDs\n• How to use it: set your session with the built-in timer, adjust the dimmer and hold it where you need it\n• Why you'll love it: USB-rechargeable battery + free travel case, so your red light goes wherever you go\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftIdeas #RedLight #Kivo #HealEvolveThrive",
   "images": [
     "creatives/2026-12-19-xmas-kivo-vital-mini-explainer-1.png",
@@ -14,5 +14,14 @@
   "kind": "carousel",
   "carousel": "explainer",
   "holiday": true,
-  "dueAt": "2026-12-19T07:00:00-05:00"
+  "dueAt": "2026-12-19T07:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b2529ae18f908a548d2ef85",
+      "dueAt": "2026-12-19T12:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-18T12:40:15.316Z"
 }
