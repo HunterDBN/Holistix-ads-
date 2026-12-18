@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "🐾 For the pet lovers: The Urban Teepee Pet House, $89.99. Swipe to meet it:\n\n• What it does: a cozy Canadian-wood hideaway with a scratchable carpet floor\n• How to use it: set it where your cat or small dog naps; the carpet doubles as a scratching spot\n• Why you’ll love it: modern, minimalist and Made in Canada, a stylish alternative to cat trees\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftIdeas #PetGifts #CatLovers #HealEvolveThrive",
   "images": [
     "creatives/2026-12-18-xmas-urban-teepee-explainer-1.png",
@@ -14,5 +14,14 @@
   "kind": "carousel",
   "carousel": "explainer",
   "holiday": true,
-  "dueAt": "2026-12-18T21:00:00-05:00"
+  "dueAt": "2026-12-18T21:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b24c1dc51188606e615f7c4",
+      "dueAt": "2026-12-19T02:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-18T05:17:16.958Z"
 }
