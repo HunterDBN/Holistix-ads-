@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "🐾 Gifts for Pets: spoil your furry family this Christmas!\n\n• The Stairs Hideout, $159.99: a cozy hideout and climbing spot for cats and small dogs\n• Treat Pouch (Blue), $11.99 (was $14.99): clip it on for walks and training\n• Lamb Lung Treats 70g, $11.99 (was $12.99): high-protein, crunchy small-batch treats\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftIdeas #PetGifts #StockingStuffers #HealEvolveThrive",
   "images": [
     "creatives/2026-12-19-xmas-gifts-for-pets-1.png",
@@ -16,5 +16,14 @@
   "kind": "carousel",
   "carousel": "theme",
   "holiday": true,
-  "dueAt": "2026-12-19T11:00:00-05:00"
+  "dueAt": "2026-12-19T11:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b258a68e7c97fdf6b2ead6c",
+      "dueAt": "2026-12-19T16:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-18T19:32:56.962Z"
 }
