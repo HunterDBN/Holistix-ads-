@@ -1,0 +1,20 @@
+{
+  "channel": "tiktok",
+  "text": "🕯️ Spa Night Gifts for a cozy night in. Swipe through 3 favourites:\n\n• Prickly Butter Lavender, $75: a rich lavender body butter\n• Peach + Vanilla Body Butter, $25: whipped, sweet and soft\n• AURA Toasty Almond Tea, $19.50: a warm cup to wind down with\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftIdeas #SpaNight #SelfCare #HealEvolveThrive",
+  "images": [
+    "https://export-download.canva.com/5Tn1A/DAHeG65Tn1A/-1/0/0001-499299343367299944.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261218%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261218T050002Z&X-Amz-Expires=56288&X-Amz-Signature=fb68b59a62738fbd96263f1bf975c2f6c07f61d69ff3e326d12e749b60004a96&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2018%20Dec%202026%2020%3A38%3A10%20GMT",
+    "https://export-download.canva.com/4oLWA/DAHeG-4oLWA/-1/0/0001-8889505449972021176.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261218%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261218T111242Z&X-Amz-Expires=36050&X-Amz-Signature=d954b33fd72bd36ce56aee9cbebf66dab2c4696df4e3226012fe72990d7c76bb&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2018%20Dec%202026%2021%3A13%3A32%20GMT",
+    "https://export-download.canva.com/GbBqs/DAHeG0GbBqs/-1/0/0001-802166416741765560.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261218%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261218T052923Z&X-Amz-Expires=55328&X-Amz-Signature=2fa452220dd45b95cfdc562c197a5e336e73f2f922229e55599f63e947982fb1&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2018%20Dec%202026%2020%3A51%3A31%20GMT"
+  ],
+  "canvaDesign": "https://www.canva.com/design/DAHeG65Tn1A",
+  "products": [
+    "prickly-butter-lavender-120-ml",
+    "pure-whip-body-butter-peach-vanilla-120-ml",
+    "aura-signature-toasty-almond-tea"
+  ],
+  "style": "festive-fireplace",
+  "kind": "carousel",
+  "carousel": "theme",
+  "holiday": true,
+  "dueAt": "2026-12-21T19:00:00-05:00"
+}
