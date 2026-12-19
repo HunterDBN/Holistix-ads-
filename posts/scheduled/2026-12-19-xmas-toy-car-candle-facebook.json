@@ -9,5 +9,14 @@
   "style": "festive-snow-window",
   "kind": "esthetic",
   "holiday": true,
-  "dueAt": "2026-12-19T17:00:00-05:00"
+  "dueAt": "2026-12-19T17:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b25cfac9707a6660058307c",
+      "dueAt": "2026-12-19T22:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-19T00:28:28.632Z"
 }

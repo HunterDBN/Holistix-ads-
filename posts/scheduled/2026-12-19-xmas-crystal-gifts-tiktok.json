@@ -1,5 +1,5 @@
 {
-  "channel": "facebook",
+  "channel": "tiktok",
   "text": "💎 Crystal Gifts for everyone on your list:\n\n• Blue Kyanite Chunk XL, $120: a striking raw statement piece for a shelf or altar\n• Labradorite Sphere 230g, $45: polished, with flashes of colour, lovely on a stand\n• Selenite Sphere, $4: a small glowing sphere and the sweetest stocking stuffer\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftIdeas #Crystals #StockingStuffers #HealEvolveThrive",
   "images": [
     "creatives/2026-12-19-xmas-crystal-gifts-1.png",
@@ -16,5 +16,14 @@
   "kind": "carousel",
   "carousel": "theme",
   "holiday": true,
-  "dueAt": "2026-12-19T19:00:00-05:00"
+  "dueAt": "2026-12-19T19:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b25cfac9707a6660058307b",
+      "dueAt": "2026-12-20T00:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-19T00:28:28.248Z"
 }
