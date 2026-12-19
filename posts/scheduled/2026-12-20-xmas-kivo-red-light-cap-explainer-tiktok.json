@@ -1,5 +1,5 @@
 {
-  "channel": "facebook",
+  "channel": "tiktok",
   "text": "🎄 Holiday Sale: Kivo Red Light Cap, now $279 (was $599.99). Swipe to see how it works 👉\n\n• What it does: a cordless cap with 102 red + near-infrared LEDs for your head and scalp\n• How to use it: wear it 30 minutes a day at home, at work or on the go; pick from 4 modes and set the timer\n• Why you'll love it: cordless and battery powered, with a 2-year warranty, and over half off for the holidays\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftIdeas #RedLightTherapy #SelfCareGifts #HealEvolveThrive",
   "images": [
     "creatives/2026-12-20-xmas-kivo-red-light-cap-explainer-1.png",
@@ -14,5 +14,14 @@
   "kind": "carousel",
   "carousel": "explainer",
   "holiday": true,
-  "dueAt": "2026-12-20T07:00:00-05:00"
+  "dueAt": "2026-12-20T07:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b269bb471b6616dbb01303f",
+      "dueAt": "2026-12-20T12:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-19T14:59:01.113Z"
 }
