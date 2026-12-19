@@ -3934,13 +3934,13 @@
   ],
   "price": "37.99",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Default Title",
     "price": "37.99",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -63271,7 +63271,7 @@
     "title": "The Old One: Ancient woods, tobacco & leather",
     "price": "8.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Ishtar: Oats, Honey, Berries",
@@ -63556,13 +63556,13 @@
   ],
   "price": "21.99",
   "compareAt": "24.99",
-  "available": false,
+  "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "21.99",
     "compareAt": "24.99",
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -63749,13 +63749,13 @@
   ],
   "price": "21.99",
   "compareAt": "24.99",
-  "available": false,
+  "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "21.99",
     "compareAt": "24.99",
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -64523,13 +64523,13 @@
   ],
   "price": "21.99",
   "compareAt": "24.99",
-  "available": false,
+  "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "21.99",
     "compareAt": "24.99",
-    "available": false
+    "available": true
    }
   ],
   "images": [
