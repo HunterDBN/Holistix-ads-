@@ -1,5 +1,5 @@
 {
-  "channel": "facebook",
+  "channel": "tiktok",
   "text": "🎁 Cozy self-care gifts for everyone on your list:\n\n• Exosome Skin Repair Serum, $82: plant-based exosomes, ceramides and hyaluronic acid for a smooth, radiant, hydrated look\n• Self Care Elixir Tea, $22: caffeine-free moringa, citrus and cinnamon, 15 pyramid bags for a warm Ayurvedic-inspired ritual\n• Coconut Chamomile Dreams Bath Soak, $8 (was $9): chamomile and coconut milk for an easy, cozy wind-down bath\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftIdeas #SelfCareGifts #StockingStuffers #HealEvolveThrive",
   "images": [
     "creatives/2026-12-20-xmas-cozy-self-care-gifts-1.png",
@@ -16,5 +16,14 @@
   "kind": "carousel",
   "carousel": "theme",
   "holiday": true,
-  "dueAt": "2026-12-20T11:00:00-05:00"
+  "dueAt": "2026-12-20T11:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b26d5cdcdca2b4c2a31a27c",
+      "dueAt": "2026-12-20T16:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-19T19:06:53.904Z"
 }
