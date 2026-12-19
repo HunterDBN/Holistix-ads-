@@ -1,5 +1,5 @@
 {
-  "channel": "facebook",
+  "channel": "tiktok",
   "text": "🎁 Gift idea: AquaFlask 40oz Dream Collection 4 in Confetti Cake, now $41.99 (was $44.99).\n\nA limited-edition, vacuum-insulated stainless steel tumbler with a dreamy gradient finish that keeps drinks hot or cold for hours. Perfect for work, training, travel or cozy days at home.\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftIdeas #AquaFlask #HydrationGifts #HealEvolveThrive",
   "images": [
     "creatives/2026-12-20-xmas-aquaflask-40oz-dream-sale.png"
@@ -11,5 +11,14 @@
   "style": "festive-snow-flatlay",
   "kind": "esthetic",
   "holiday": true,
-  "dueAt": "2026-12-20T17:00:00-05:00"
+  "dueAt": "2026-12-20T17:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b2718a2cdca2b4c2a48787a",
+      "dueAt": "2026-12-20T22:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-19T23:52:02.211Z"
 }
