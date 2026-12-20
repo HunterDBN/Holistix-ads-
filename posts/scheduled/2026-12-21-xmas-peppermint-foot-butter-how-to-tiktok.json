@@ -11,5 +11,14 @@
   "style": "festive-gingerbread",
   "kind": "informational",
   "holiday": true,
-  "dueAt": "2026-12-21T13:00:00-05:00"
+  "dueAt": "2026-12-21T13:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b282c48f2c012c1b7773f81",
+      "dueAt": "2026-12-21T18:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-20T19:28:08.596Z"
 }
