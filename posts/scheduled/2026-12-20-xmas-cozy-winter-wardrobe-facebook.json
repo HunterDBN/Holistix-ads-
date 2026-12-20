@@ -16,5 +16,14 @@
   "kind": "carousel",
   "carousel": "theme",
   "holiday": true,
-  "dueAt": "2026-12-20T19:00:00-05:00"
+  "dueAt": "2026-12-20T19:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b276000544619e160e2dcef",
+      "dueAt": "2026-12-21T00:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-20T04:56:32.901Z"
 }

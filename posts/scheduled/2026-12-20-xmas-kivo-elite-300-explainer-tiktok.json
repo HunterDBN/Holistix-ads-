@@ -1,5 +1,5 @@
 {
-  "channel": "facebook",
+  "channel": "tiktok",
   "text": "✨ Holiday Sale: Kivo Elite 300 Panel, now $789 (was $999.99). Swipe 👉\n\n• What it does: a portable red + near-infrared light panel with 140 dual-chip LEDs\n• How to use it: stand it on a desk or table on its built-in feet, then set the timer with the touch buttons\n• Why you'll love it: a compact aluminium build with a wipeable acrylic front, and you save over $200 this holiday\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftIdeas #RedLightTherapy #WellnessGifts #HealEvolveThrive",
   "images": [
     "creatives/2026-12-20-xmas-kivo-elite-300-explainer-1.png",
@@ -14,5 +14,14 @@
   "kind": "carousel",
   "carousel": "explainer",
   "holiday": true,
-  "dueAt": "2026-12-20T21:00:00-05:00"
+  "dueAt": "2026-12-20T21:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b276002425e7504c47faae9",
+      "dueAt": "2026-12-21T02:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-20T04:56:34.299Z"
 }
