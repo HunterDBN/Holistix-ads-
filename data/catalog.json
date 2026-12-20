@@ -36124,7 +36124,7 @@
     "title": "8\" - Hanging Basket",
     "price": "35.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "6\" Pot - Totem",
@@ -44953,7 +44953,7 @@
     "title": "10g",
     "price": "22.00",
     "compareAt": null,
-    "available": false
+    "available": true
    },
    {
     "title": "20g",
@@ -53809,7 +53809,7 @@
     "title": "Ivory / 10",
     "price": "56.00",
     "compareAt": "0.00",
-    "available": true
+    "available": false
    },
    {
     "title": "Light Blue Grey / 4",
@@ -64418,13 +64418,13 @@
   ],
   "price": "16.99",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Default Title",
     "price": "16.99",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
