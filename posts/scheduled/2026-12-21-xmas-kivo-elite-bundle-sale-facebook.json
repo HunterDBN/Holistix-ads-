@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "❄️ Holiday Sale: Kivo Elite Mask + Mini Bundle, now $649.99 (was $999.88). The LED face mask plus the handheld Elite Mini, together in one glowing gift for your skincare routine.\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftIdeas #RedLight #Kivo #HealEvolveThrive",
   "images": [
     "creatives/2026-12-21-xmas-kivo-elite-bundle-sale.png"
@@ -11,5 +11,14 @@
   "style": "festive-snow-flatlay",
   "kind": "esthetic",
   "holiday": true,
-  "dueAt": "2026-12-21T09:00:00-05:00"
+  "dueAt": "2026-12-21T09:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b280e0dcdca2b4c2a9d6b5b",
+      "dueAt": "2026-12-21T14:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-20T17:19:09.810Z"
 }
