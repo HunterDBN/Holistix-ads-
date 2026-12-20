@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "🎁 Holiday Sale: Condition Pure Natural Bristle Paddle Brush, now $59.99 (was $129.99). Swipe to see why it makes a lovely gift:\n\n• What it does: natural bristles glide through hair to smooth and detangle\n• How to use it: brush gently from the ends up to the roots, on dry hair\n• Why you'll love it: a wide paddle that makes every brush feel like a mini spa moment\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftIdeas #HairCare #SelfCare #HealEvolveThrive",
   "images": [
     "creatives/2026-12-21-xmas-condition-pure-brush-explainer-1.png",
@@ -14,5 +14,14 @@
   "kind": "carousel",
   "carousel": "explainer",
   "holiday": true,
-  "dueAt": "2026-12-21T07:00:00-05:00"
+  "dueAt": "2026-12-21T07:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b27c58dba690c34a142e41b",
+      "dueAt": "2026-12-21T12:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-20T12:09:50.095Z"
 }
