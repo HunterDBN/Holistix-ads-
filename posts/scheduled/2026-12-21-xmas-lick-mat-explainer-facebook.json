@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "🐾 Holiday Sale: 8\" Silicone Lick Mat (Blue), now $8.80 (was $15.99). Swipe to see why pets love it:\n\n• What it does: a textured silicone mat that turns treats into a slow, fun licking session\n• How to use it: spread a pet-safe spread or wet food across the mat and let them lick away\n• Why you'll love it: keeps them busy and happy, a perfect pet stocking stuffer\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftIdeas #PetGifts #DogsOfInstagram #HealEvolveThrive",
   "images": [
     "creatives/2026-12-21-xmas-lick-mat-explainer-1.png",
@@ -14,5 +14,14 @@
   "kind": "carousel",
   "carousel": "explainer",
   "holiday": true,
-  "dueAt": "2026-12-21T15:00:00-05:00"
+  "dueAt": "2026-12-21T15:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b2849dd544619e1603d1ea2",
+      "dueAt": "2026-12-21T20:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-20T21:34:21.360Z"
 }
