@@ -12655,7 +12655,7 @@
     "title": "7",
     "price": "28.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "8",
@@ -37343,7 +37343,7 @@
     "title": "cotton wick / classic",
     "price": "42.00",
     "compareAt": null,
-    "available": false
+    "available": true
    },
    {
     "title": "wood wick / classic",
@@ -41195,13 +41195,13 @@
   ],
   "price": "136.66",
   "compareAt": "170.82",
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Default Title",
     "price": "136.66",
     "compareAt": "170.82",
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -42427,13 +42427,13 @@
   ],
   "price": "9.49",
   "compareAt": "9.49",
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Default Title",
     "price": "9.49",
     "compareAt": "9.49",
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -44500,7 +44500,7 @@
     "title": "100g",
     "price": "35.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "300g",
@@ -45272,13 +45272,13 @@
   ],
   "price": "70.67",
   "compareAt": "84.27",
-  "available": false,
+  "available": true,
   "variants": [
    {
     "title": "200 ml",
     "price": "70.67",
     "compareAt": "84.27",
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -54647,151 +54647,151 @@
    "Shopify Collective"
   ],
   "price": "88.00",
-  "compareAt": "88.00",
+  "compareAt": "0.00",
   "available": true,
   "variants": [
    {
     "title": "Iron Ore / 2",
     "price": "88.00",
-    "compareAt": "88.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Iron Ore / 4",
     "price": "88.00",
-    "compareAt": "88.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Iron Ore / 6",
     "price": "88.00",
-    "compareAt": "88.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Iron Ore / 8",
     "price": "88.00",
-    "compareAt": "88.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Iron Ore / 10",
     "price": "88.00",
-    "compareAt": "88.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Iron Ore / 12",
     "price": "88.00",
-    "compareAt": "88.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Black / 2",
     "price": "88.00",
-    "compareAt": "88.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Black / 4",
     "price": "88.00",
-    "compareAt": "88.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Black / 6",
     "price": "88.00",
-    "compareAt": "88.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Black / 8",
     "price": "88.00",
-    "compareAt": "88.00",
+    "compareAt": "0.00",
     "available": false
    },
    {
     "title": "Black / 10",
     "price": "88.00",
-    "compareAt": "88.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Black / 12",
     "price": "88.00",
-    "compareAt": "88.00",
+    "compareAt": "0.00",
     "available": false
    },
    {
     "title": "Coffee / 2",
     "price": "88.00",
-    "compareAt": "88.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Coffee / 4",
     "price": "88.00",
-    "compareAt": "88.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Coffee / 6",
     "price": "88.00",
-    "compareAt": "88.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Coffee / 8",
     "price": "88.00",
-    "compareAt": "88.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Coffee / 10",
     "price": "88.00",
-    "compareAt": "88.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Coffee / 12",
     "price": "88.00",
-    "compareAt": "88.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Smokey Grey / 2",
     "price": "88.00",
-    "compareAt": "88.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Smokey Grey / 4",
     "price": "88.00",
-    "compareAt": "88.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Smokey Grey / 6",
     "price": "88.00",
-    "compareAt": "88.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Smokey Grey / 8",
     "price": "88.00",
-    "compareAt": "88.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Smokey Grey / 10",
     "price": "88.00",
-    "compareAt": "88.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Smokey Grey / 12",
     "price": "88.00",
-    "compareAt": "88.00",
+    "compareAt": "0.00",
     "available": true
    }
   ],

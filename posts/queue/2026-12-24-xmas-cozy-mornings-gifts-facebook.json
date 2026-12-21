@@ -1,0 +1,20 @@
+{
+  "channel": "facebook",
+  "text": "☕🎄 Cozy Mornings gift guide, all on sale. Swipe for three picks:\n\n• Ninja Pod & Grounds $79.99 (was $179.99): brews pods or grounds in 7 sizes, with a built-in frother\n• Berry Booster Tea $18 (was $22): caffeine-free organic elderberry, currant + hibiscus\n• Wooden Roller Massager $19.95 (was $31.92): roll it over legs, neck, shoulders or feet\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftIdeas #CozyMornings #StockingStuffers #HealEvolveThrive",
+  "images": [
+    "https://export-download.canva.com/r2veM/DAHeY1r2veM/-1/0/0006-25295791029025283.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261221%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261221T113944Z&X-Amz-Expires=33012&X-Amz-Signature=d4e0b205791ef766fc15d0246dea37e4ce0853132a2ffd9aa969ce766741d6b3&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2021%20Dec%202026%2020%3A49%3A56%20GMT",
+    "https://export-download.canva.com/r2veM/DAHeY1r2veM/-1/0/0007-2319879803862595745.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261221%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261221T004302Z&X-Amz-Expires=73651&X-Amz-Signature=dd36d51fe933e4c52263a2fb0085f3f71b2957e3842d9249c7c75517ecce5c40&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2021%20Dec%202026%2021%3A10%3A33%20GMT",
+    "https://export-download.canva.com/r2veM/DAHeY1r2veM/-1/0/0008-7044155810743802978.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261221%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261221T055811Z&X-Amz-Expires=53690&X-Amz-Signature=36755750bf61a98bb45e607eb422c174cabccf0c6e38b504083be3d2a40bcc38&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2021%20Dec%202026%2020%3A53%3A01%20GMT"
+  ],
+  "canvaDesign": "https://www.canva.com/design/DAHeY1r2veM",
+  "products": [
+    "ninja-pb051cco-pod-grounds-specialty-single-serve-coffee-maker-factory-serviced-with-home-essentials-warranty",
+    "berry-booster-organic",
+    "versatile-wooden-roller-massager"
+  ],
+  "style": "festive-fireplace",
+  "kind": "carousel",
+  "carousel": "theme",
+  "holiday": true,
+  "dueAt": "2026-12-24T11:00:00-05:00"
+}
