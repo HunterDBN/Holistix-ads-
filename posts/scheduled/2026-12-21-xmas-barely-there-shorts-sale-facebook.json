@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "🎄 Holiday Sale: Barely There Shorts 2.0 (4\"), now $26 (was $52). Half price on lightweight shorts for workouts, warm-ups and New Year goals.\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftIdeas #Activewear #FitGifts #HealEvolveThrive",
   "images": [
     "creatives/2026-12-21-xmas-barely-there-shorts-sale.png"
@@ -11,5 +11,14 @@
   "style": "festive-snow-window",
   "kind": "esthetic",
   "holiday": true,
-  "dueAt": "2026-12-21T17:00:00-05:00"
+  "dueAt": "2026-12-21T17:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b28ba541ade8fa540e9d986",
+      "dueAt": "2026-12-21T22:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-21T05:34:12.605Z"
 }

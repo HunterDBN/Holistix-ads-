@@ -1,5 +1,5 @@
 {
-  "channel": "facebook",
+  "channel": "tiktok",
   "text": "🕯️ Spa Night Gifts for a cozy night in. Swipe through 3 favourites:\n\n• Prickly Butter Lavender, $75: a rich lavender body butter\n• Peach + Vanilla Body Butter, $25: whipped, sweet and soft\n• AURA Toasty Almond Tea, $19.50: a warm cup to wind down with\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftIdeas #SpaNight #SelfCare #HealEvolveThrive",
   "images": [
     "creatives/2026-12-21-xmas-spa-night-gifts-1.png",
@@ -16,5 +16,14 @@
   "kind": "carousel",
   "carousel": "theme",
   "holiday": true,
-  "dueAt": "2026-12-21T19:00:00-05:00"
+  "dueAt": "2026-12-21T19:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b28ba551ade8fa540e9d99a",
+      "dueAt": "2026-12-22T00:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-21T05:34:13.978Z"
 }
