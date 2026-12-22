@@ -1,5 +1,5 @@
 {
-  "channel": "facebook",
+  "channel": "tiktok",
   "text": "🎁 Holiday Sale: Kivo Vital 1000 red light panel, now $995 (was $1,299). Swipe to see why it's a glowing gift:\n\n• What it does: 180 red and near-infrared LEDs in one medium panel for home sessions\n• How to use it: set the built-in timer and relax in front of the panel at home\n• Why you'll love it: professional-grade light at home, portable and easy to use, now $304 off\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftIdeas #RedLight #WellnessTech #HealEvolveThrive",
   "images": [
     "creatives/2026-12-23-xmas-kivo-vital-1000-explainer-1.png",
@@ -14,5 +14,14 @@
   "kind": "carousel",
   "carousel": "explainer",
   "holiday": true,
-  "dueAt": "2026-12-23T07:00:00-05:00"
+  "dueAt": "2026-12-23T07:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b2aa8d3d98eb5b0fea0a024",
+      "dueAt": "2026-12-23T12:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-22T16:44:03.550Z"
 }

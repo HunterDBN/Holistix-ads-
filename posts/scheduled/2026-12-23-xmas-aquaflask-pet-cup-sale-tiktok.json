@@ -1,5 +1,5 @@
 {
-  "channel": "facebook",
+  "channel": "tiktok",
   "text": "🐾 Holiday Sale: AquaFlask Pet Water Cup, now $8.99 (was $18.99).\n\nSpill-free, BPA-free water on the go for your furry friend. The easiest stocking stuffer for the pet on your list.\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftIdeas #StockingStuffer #PetGifts #DogLovers #HealEvolveThrive",
   "images": [
     "creatives/2026-12-23-xmas-aquaflask-pet-cup-sale.png"
@@ -11,5 +11,14 @@
   "style": "festive-fireplace",
   "kind": "esthetic",
   "holiday": true,
-  "dueAt": "2026-12-23T09:00:00-05:00"
+  "dueAt": "2026-12-23T09:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b2aa8d18b405fb432ea0663",
+      "dueAt": "2026-12-23T14:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-22T16:44:01.606Z"
 }
