@@ -16362,13 +16362,13 @@
   ],
   "price": "76.00",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Default Title",
     "price": "76.00",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -16514,13 +16514,13 @@
   ],
   "price": "21.00",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Default Title",
     "price": "21.00",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -41195,13 +41195,13 @@
   ],
   "price": "136.66",
   "compareAt": "170.82",
-  "available": false,
+  "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "136.66",
     "compareAt": "170.82",
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -41532,7 +41532,7 @@
     "title": "Buy 4",
     "price": "166.59",
     "compareAt": "195.99",
-    "available": true
+    "available": false
    },
    {
     "title": "Buy 8",
@@ -42049,7 +42049,7 @@
     "title": "Buy 4",
     "price": "67.99",
     "compareAt": "79.99",
-    "available": true
+    "available": false
    },
    {
     "title": "Buy 8",
@@ -42427,13 +42427,13 @@
   ],
   "price": "9.49",
   "compareAt": "9.49",
-  "available": false,
+  "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "9.49",
     "compareAt": "9.49",
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -54012,151 +54012,151 @@
    "Shopify Collective"
   ],
   "price": "85.00",
-  "compareAt": "86.00",
+  "compareAt": "0.00",
   "available": true,
   "variants": [
    {
     "title": "Raspberry / 4",
     "price": "85.00",
-    "compareAt": "86.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Raspberry / 6",
     "price": "85.00",
-    "compareAt": "86.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Raspberry / 8",
     "price": "85.00",
-    "compareAt": "86.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Raspberry / 10",
     "price": "85.00",
-    "compareAt": "86.00",
+    "compareAt": "0.00",
     "available": false
    },
    {
     "title": "Shamrock / 4",
     "price": "85.00",
-    "compareAt": "86.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Shamrock / 6",
     "price": "85.00",
-    "compareAt": "86.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Shamrock / 8",
     "price": "85.00",
-    "compareAt": "86.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Shamrock / 10",
     "price": "85.00",
-    "compareAt": "86.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Black / 4",
     "price": "85.00",
-    "compareAt": "86.00",
+    "compareAt": "0.00",
     "available": false
    },
    {
     "title": "Black / 6",
     "price": "85.00",
-    "compareAt": "86.00",
+    "compareAt": "0.00",
     "available": false
    },
    {
     "title": "Black / 8",
     "price": "85.00",
-    "compareAt": "86.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Black / 10",
     "price": "85.00",
-    "compareAt": "86.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "White (Green Stripe) / 4",
     "price": "85.00",
-    "compareAt": "86.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "White (Green Stripe) / 6",
     "price": "85.00",
-    "compareAt": "86.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "White (Green Stripe) / 8",
     "price": "85.00",
-    "compareAt": "86.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "White (Green Stripe) / 10",
     "price": "85.00",
-    "compareAt": "86.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Bright Pink / 4",
     "price": "85.00",
-    "compareAt": "86.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Bright Pink / 6",
     "price": "85.00",
-    "compareAt": "86.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Bright Pink / 8",
     "price": "85.00",
-    "compareAt": "86.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Bright Pink / 10",
     "price": "85.00",
-    "compareAt": "86.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "White (Blue Violet Stripe) / 4",
     "price": "85.00",
-    "compareAt": "86.00",
+    "compareAt": "0.00",
     "available": false
    },
    {
     "title": "White (Blue Violet Stripe) / 6",
     "price": "85.00",
-    "compareAt": "86.00",
+    "compareAt": "0.00",
     "available": false
    },
    {
     "title": "White (Blue Violet Stripe) / 8",
     "price": "85.00",
-    "compareAt": "86.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "White (Blue Violet Stripe) / 10",
     "price": "85.00",
-    "compareAt": "86.00",
+    "compareAt": "0.00",
     "available": true
    }
   ],
@@ -59851,127 +59851,127 @@
    "Shopify Collective"
   ],
   "price": "28.00",
-  "compareAt": "56.00",
+  "compareAt": "0.00",
   "available": true,
   "variants": [
    {
     "title": "Hint of Azure / 4",
     "price": "28.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": false
    },
    {
     "title": "Hint of Azure / 6",
     "price": "28.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": false
    },
    {
     "title": "Hint of Azure / 8",
     "price": "28.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": false
    },
    {
     "title": "Hint of Azure / 10",
     "price": "28.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Hint of Azure / 12",
     "price": "28.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": false
    },
    {
     "title": "Amethyst Grey / 4",
     "price": "28.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Amethyst Grey / 6",
     "price": "28.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": false
    },
    {
     "title": "Amethyst Grey / 8",
     "price": "28.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Amethyst Grey / 10",
     "price": "28.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Amethyst Grey / 12",
     "price": "28.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": false
    },
    {
     "title": "Sage / 4",
     "price": "28.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Sage / 6",
     "price": "28.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Sage / 8",
     "price": "28.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": false
    },
    {
     "title": "Sage / 10",
     "price": "28.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": false
    },
    {
     "title": "Sage / 12",
     "price": "28.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Fuzzy Wuzzy / 4",
     "price": "28.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Fuzzy Wuzzy / 6",
     "price": "28.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Fuzzy Wuzzy / 8",
     "price": "28.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Fuzzy Wuzzy / 10",
     "price": "28.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": true
    },
    {
     "title": "Fuzzy Wuzzy / 12",
     "price": "28.00",
-    "compareAt": "56.00",
+    "compareAt": "0.00",
     "available": false
    }
   ],
@@ -61684,13 +61684,13 @@
   ],
   "price": "13.95",
   "compareAt": null,
-  "available": false,
+  "available": true,
   "variants": [
    {
     "title": "10 sachets / 18g",
     "price": "13.95",
     "compareAt": null,
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -64497,13 +64497,13 @@
   ],
   "price": "16.99",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Default Title",
     "price": "16.99",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
