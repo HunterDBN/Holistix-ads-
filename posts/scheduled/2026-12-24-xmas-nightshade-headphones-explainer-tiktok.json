@@ -1,5 +1,5 @@
 {
-  "channel": "facebook",
+  "channel": "tiktok",
   "text": "🎁 Stocking stuffer under $30: Nightshade Wireless Bluetooth Headphones, now $25.99 (was $59.99). Swipe →\n\n• What they do: wireless headphones with a mic, track control and enhanced bass\n• How to use them: charge in 1.5 to 2 hours, pair by Bluetooth or plug in the aux cable\n• Why you'll love them: up to 8 hours of battery in a sleek rubberized finish\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftIdeas #StockingStuffers #Headphones #HealEvolveThrive",
   "images": [
     "creatives/2026-12-24-xmas-nightshade-headphones-explainer-1.png",
@@ -14,5 +14,14 @@
   "kind": "carousel",
   "carousel": "explainer",
   "holiday": true,
-  "dueAt": "2026-12-24T15:00:00-05:00"
+  "dueAt": "2026-12-24T15:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b2c31a03bd26f9f13f86733",
+      "dueAt": "2026-12-24T20:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-23T20:40:00.973Z"
 }

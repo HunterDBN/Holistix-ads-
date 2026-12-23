@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "🎅 Holiday Sale: Kivo Elite Face + Neck + Chest light therapy system, now $797 (was $1,075).\n\n4 wavelengths (red, near-infrared, blue + yellow) and 480 LEDs covering face, neck and chest, for sessions at home.\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftIdeas #RedLightTherapy #SelfCare #HealEvolveThrive",
   "images": [
     "creatives/2026-12-24-xmas-kivo-face-neck-chest-sale.png"
@@ -11,5 +11,14 @@
   "style": "festive-fireplace",
   "kind": "esthetic",
   "holiday": true,
-  "dueAt": "2026-12-24T09:00:00-05:00"
+  "dueAt": "2026-12-24T09:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b2c319f852c5fa7bd7c6f5b",
+      "dueAt": "2026-12-24T14:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-23T20:39:59.383Z"
 }

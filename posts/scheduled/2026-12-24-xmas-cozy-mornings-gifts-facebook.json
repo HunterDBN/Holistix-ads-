@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "☕🎄 Cozy Mornings gift guide, all on sale. Swipe for three picks:\n\n• Ninja Pod & Grounds $79.99 (was $179.99): brews pods or grounds in 7 sizes, with a built-in frother\n• Berry Booster Tea $18 (was $22): caffeine-free organic elderberry, currant + hibiscus\n• Wooden Roller Massager $19.95 (was $31.92): roll it over legs, neck, shoulders or feet\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftIdeas #CozyMornings #StockingStuffers #HealEvolveThrive",
   "images": [
     "creatives/2026-12-24-xmas-cozy-mornings-gifts-1.png",
@@ -16,5 +16,14 @@
   "kind": "carousel",
   "carousel": "theme",
   "holiday": true,
-  "dueAt": "2026-12-24T11:00:00-05:00"
+  "dueAt": "2026-12-24T11:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b2c319d3bd26f9f13f86722",
+      "dueAt": "2026-12-24T16:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-23T20:39:57.772Z"
 }

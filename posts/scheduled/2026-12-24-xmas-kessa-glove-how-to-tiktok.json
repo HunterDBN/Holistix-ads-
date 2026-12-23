@@ -1,5 +1,5 @@
 {
-  "channel": "facebook",
+  "channel": "tiktok",
   "text": "🛁 How to use the Kessa Exfoliating Glove ($25):\n\n1. Wet the glove and add a little soap\n2. Rub it over wet skin\n3. Rinse and hang it to dry by its built-in loop\n\nMachine washable on gentle, and made for many uses. A sweet stocking stuffer for silky-smooth skin.\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftIdeas #SelfCare #BodyCare #HealEvolveThrive",
   "images": [
     "creatives/2026-12-24-xmas-kessa-glove-how-to.png"
@@ -11,5 +11,14 @@
   "style": "festive-fireplace",
   "kind": "educational",
   "holiday": true,
-  "dueAt": "2026-12-24T13:00:00-05:00"
+  "dueAt": "2026-12-24T13:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b2c319ea67e7d5caa4b8b16",
+      "dueAt": "2026-12-24T18:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-23T20:39:59.039Z"
 }
