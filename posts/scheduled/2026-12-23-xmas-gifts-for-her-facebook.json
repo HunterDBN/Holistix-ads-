@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "🎄 Gifts for Her, all on sale. Swipe for three picks:\n\n• Stampede Skirt $80 (was $88): classic lace with built-in shorts, style and comfort for any event\n• Natural Deodorant $14.99 (was $19.99): no aluminum, no baking soda, no synthetic scents\n• Active Women Multivitamin $18.99 (was $26.99): 30+ essential vitamins and minerals made for women\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftIdeas #GiftsForHer #SelfCare #HealEvolveThrive",
   "images": [
     "creatives/2026-12-23-xmas-gifts-for-her-1.png",
@@ -16,5 +16,14 @@
   "kind": "carousel",
   "carousel": "theme",
   "holiday": true,
-  "dueAt": "2026-12-23T19:00:00-05:00"
+  "dueAt": "2026-12-23T19:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b2b62c2a30292cd8350984a",
+      "dueAt": "2026-12-24T00:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-23T05:57:22.336Z"
 }
