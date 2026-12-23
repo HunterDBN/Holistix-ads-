@@ -1689,13 +1689,13 @@
    "Shopify Collective"
   ],
   "price": "189.99",
-  "compareAt": "127.97",
+  "compareAt": "127.95",
   "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "189.99",
-    "compareAt": "127.97",
+    "compareAt": "127.95",
     "available": true
    }
   ],
@@ -11454,13 +11454,13 @@
   ],
   "price": "20.00",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Default Title",
     "price": "20.00",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -36081,7 +36081,7 @@
     "title": "8\" Pot - Large Braided (28\" Tall)",
     "price": "48.00",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -41526,7 +41526,7 @@
     "title": "Buy 2",
     "price": "88.19",
     "compareAt": "97.99",
-    "available": true
+    "available": false
    },
    {
     "title": "Buy 4",
@@ -42031,19 +42031,19 @@
   ],
   "price": "19.99",
   "compareAt": "19.99",
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Buy 1",
     "price": "19.99",
     "compareAt": "19.99",
-    "available": true
+    "available": false
    },
    {
     "title": "Buy 2",
     "price": "35.99",
     "compareAt": "39.99",
-    "available": true
+    "available": false
    },
    {
     "title": "Buy 4",
@@ -42120,31 +42120,31 @@
   ],
   "price": "12.59",
   "compareAt": "12.59",
-  "available": false,
+  "available": true,
   "variants": [
    {
     "title": "Buy 1",
     "price": "12.59",
     "compareAt": "12.59",
-    "available": false
+    "available": true
    },
    {
     "title": "Buy 2",
     "price": "22.66",
     "compareAt": "25.18",
-    "available": false
+    "available": true
    },
    {
     "title": "Buy 4",
     "price": "42.81",
     "compareAt": "50.36",
-    "available": false
+    "available": true
    },
    {
     "title": "Buy 8",
     "price": "80.58",
     "compareAt": "100.72",
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -53523,7 +53523,7 @@
     "title": "Midnight Blue / 8",
     "price": "96.00",
     "compareAt": "96.00",
-    "available": true
+    "available": false
    },
    {
     "title": "Midnight Blue / 10",
@@ -53535,7 +53535,7 @@
     "title": "Black / 4",
     "price": "96.00",
     "compareAt": "96.00",
-    "available": true
+    "available": false
    },
    {
     "title": "Black / 6",
@@ -64368,13 +64368,13 @@
   ],
   "price": "19.99",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Default Title",
     "price": "19.99",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -64445,13 +64445,13 @@
   ],
   "price": "12.99",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Default Title",
     "price": "12.99",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
