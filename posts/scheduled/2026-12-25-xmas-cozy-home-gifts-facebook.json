@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "🕯️🎄 Cozy Home Gifts. Swipe for three picks:\n\n• Radiant Fan Jewelry Tray $74.89: hand-poured pleated tray, every piece is unique\n• Fireside Candle $42: black amber, lavender + musk for late nights with a book\n• Petit Maison Candle $23.98 each: a handmade little townhouse candle in 5 colours\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftIdeas #CozyHome #CandleLover #HealEvolveThrive",
   "images": [
     "creatives/2026-12-25-xmas-cozy-home-gifts-1.png",
@@ -16,5 +16,14 @@
   "kind": "carousel",
   "carousel": "theme",
   "holiday": true,
-  "dueAt": "2026-12-25T11:00:00-05:00"
+  "dueAt": "2026-12-25T11:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b2d67ba7d6a8c0c2288a100",
+      "dueAt": "2026-12-25T16:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-24T18:43:06.998Z"
 }

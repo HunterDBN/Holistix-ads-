@@ -14,5 +14,14 @@
   "kind": "carousel",
   "carousel": "explainer",
   "holiday": true,
-  "dueAt": "2026-12-25T07:00:00-05:00"
+  "dueAt": "2026-12-25T07:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b2d67be9b795f9a8dba3116",
+      "dueAt": "2026-12-25T12:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-24T18:43:10.270Z"
 }
