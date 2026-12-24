@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "🎄 Holiday Sale: Hamilton Beach 10 Cup Stainless Steel Food Processor, now $69.99 (was $109.99).\n\nA 500W motor and stainless blades to chop, shred or purée, with a big 10-cup bowl for family meals and holiday prep.\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftIdeas #HolidayCooking #Kitchen #HealEvolveThrive",
   "images": [
     "creatives/2026-12-24-xmas-hamilton-beach-food-processor-sale.png"
@@ -11,5 +11,14 @@
   "style": "festive-fireplace",
   "kind": "esthetic",
   "holiday": true,
-  "dueAt": "2026-12-24T17:00:00-05:00"
+  "dueAt": "2026-12-24T17:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b2c7501f4651c6202c89e8f",
+      "dueAt": "2026-12-24T22:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-24T01:27:30.068Z"
 }
