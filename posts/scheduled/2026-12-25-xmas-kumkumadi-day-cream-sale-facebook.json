@@ -11,5 +11,14 @@
   "style": "festive-fireplace",
   "kind": "esthetic",
   "holiday": true,
-  "dueAt": "2026-12-25T17:00:00-05:00"
+  "dueAt": "2026-12-25T17:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b2dc481b153ef714df937d5",
+      "dueAt": "2026-12-25T22:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-25T01:18:57.483Z"
 }
