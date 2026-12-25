@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "🌿 Gift it: Starter Smudge Kit, $26. Swipe →\n\n• What it is: white sage, palo santo, selenite, rose quartz, abalone shell + a how-to card\n• How to use it: light the sage, rest it in the shell, walk the smoke around your space and open a window\n• Why you'll love it: a complete, beginner-friendly ritual for a fresh start\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftIdeas #SmudgeKit #NewYearReset #HealEvolveThrive",
   "images": [
     "creatives/2026-12-25-xmas-smudge-kit-explainer-1.png",
@@ -14,5 +14,14 @@
   "kind": "carousel",
   "carousel": "explainer",
   "holiday": true,
-  "dueAt": "2026-12-25T21:00:00-05:00"
+  "dueAt": "2026-12-25T21:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b2e44c3b153ef714d1e1993",
+      "dueAt": "2026-12-26T02:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-25T10:26:11.163Z"
 }
