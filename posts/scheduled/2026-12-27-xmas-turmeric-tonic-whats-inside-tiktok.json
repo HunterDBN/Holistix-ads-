@@ -11,5 +11,14 @@
   "style": "festive-fireplace",
   "kind": "educational",
   "holiday": true,
-  "dueAt": "2026-12-27T13:00:00-05:00"
+  "dueAt": "2026-12-27T13:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b30144908ffecf39e991034",
+      "dueAt": "2026-12-27T18:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-26T19:23:53.825Z"
 }
