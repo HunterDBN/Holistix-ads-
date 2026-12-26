@@ -1,0 +1,20 @@
+{
+  "channel": "facebook",
+  "text": "🌿🎄 Green Home Gifts. Swipe for three picks:\n\n• Monstera Thai Constellation $25 (3.5\" pot): creamy marbled leaves, a rare pick for plant collectors\n• Suzuki Ceramic Vase $85: sculptural, for fresh bouquets or dried stems\n• BIOS Natural Plant Fertilizer from $12 (90 g): handmade in Guelph, Ontario\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftIdeas #PlantLover #HomeDecor #HealEvolveThrive",
+  "images": [
+    "https://export-download.canva.com/4NpW4/DAHek44NpW4/-1/0/0009-558b6d4b1cdf411e889ac2327f31e554.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261226%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261226T084208Z&X-Amz-Expires=30490&X-Amz-Signature=8aa7e9c95b883e11b71cdb9ce2a4ccc16d08f02304cede74623205ce00114dab&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2026%20Dec%202026%2017%3A10%3A18%20GMT",
+    "https://export-download.canva.com/4NpW4/DAHek44NpW4/-1/0/0010-558b6d4b1cdf411e889ac2327f31e554.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261226%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261226T011005Z&X-Amz-Expires=55723&X-Amz-Signature=9b0078febba991958b95cec853f70babdab490b49e6752b69d2370a086034874&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2026%20Dec%202026%2016%3A38%3A48%20GMT",
+    "https://export-download.canva.com/4NpW4/DAHek44NpW4/-1/0/0011-558b6d4b1cdf411e889ac2327f31e554.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261226%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261226T000327Z&X-Amz-Expires=60044&X-Amz-Signature=e39ccc4d1ff7e4c9aaf3520d8e8509e76ca7e3e4bafded59b37fc1a90a56ffdb&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2026%20Dec%202026%2016%3A44%3A11%20GMT"
+  ],
+  "canvaDesign": "https://www.canva.com/design/DAHek44NpW4",
+  "products": [
+    "monstera-thai-constellation",
+    "suzuki-vase",
+    "bios-natural-plant-fertilizer"
+  ],
+  "style": "festive-fireplace",
+  "kind": "carousel",
+  "carousel": "theme",
+  "holiday": true,
+  "dueAt": "2026-12-26T20:25:00-05:00"
+}
