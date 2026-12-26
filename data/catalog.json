@@ -53541,7 +53541,7 @@
     "title": "Black / 6",
     "price": "96.00",
     "compareAt": "96.00",
-    "available": false
+    "available": true
    },
    {
     "title": "Black / 8",
@@ -53905,7 +53905,7 @@
     "title": "Dusk / 10",
     "price": "56.00",
     "compareAt": "0.00",
-    "available": false
+    "available": true
    },
    {
     "title": "Black / 4",
@@ -59053,7 +59053,7 @@
     "title": "Dusk / 6",
     "price": "52.00",
     "compareAt": "0.00",
-    "available": false
+    "available": true
    },
    {
     "title": "Dusk / 8",
@@ -68098,13 +68098,13 @@
    "Shopify Collective"
   ],
   "price": "29.99",
-  "compareAt": null,
+  "compareAt": "29.99",
   "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "29.99",
-    "compareAt": null,
+    "compareAt": "29.99",
     "available": true
    }
   ],
@@ -68184,19 +68184,19 @@
    "Shopify Collective"
   ],
   "price": "29.99",
-  "compareAt": null,
+  "compareAt": "31.00",
   "available": true,
   "variants": [
    {
     "title": "Pineapple Punch",
     "price": "29.99",
-    "compareAt": null,
+    "compareAt": "31.00",
     "available": true
    },
    {
     "title": "Raspberry Lemonade",
     "price": "29.99",
-    "compareAt": null,
+    "compareAt": "31.00",
     "available": true
    }
   ],
@@ -68265,31 +68265,31 @@
    "Shopify Collective"
   ],
   "price": "47.99",
-  "compareAt": null,
+  "compareAt": "52.95",
   "available": true,
   "variants": [
    {
     "title": "Fresh Berries",
     "price": "47.99",
-    "compareAt": null,
+    "compareAt": "52.95",
     "available": true
    },
    {
     "title": "Pineapple Mango Tango",
     "price": "47.99",
-    "compareAt": null,
+    "compareAt": "52.95",
     "available": false
    },
    {
     "title": "Lemon Lime Twist",
     "price": "47.99",
-    "compareAt": null,
+    "compareAt": "52.95",
     "available": false
    },
    {
     "title": "Cherry Limeade",
     "price": "47.99",
-    "compareAt": null,
+    "compareAt": "52.95",
     "available": false
    }
   ],
@@ -68348,37 +68348,37 @@
    "Shopify Collective"
   ],
   "price": "40.00",
-  "compareAt": null,
+  "compareAt": "44.99",
   "available": true,
   "variants": [
    {
     "title": "Peach Mango",
     "price": "40.00",
-    "compareAt": null,
+    "compareAt": "44.99",
     "available": true
    },
    {
     "title": "Blue Razz Gummies",
     "price": "40.00",
-    "compareAt": null,
+    "compareAt": "44.99",
     "available": true
    },
    {
     "title": "Pink Lemonade",
     "price": "40.00",
-    "compareAt": null,
+    "compareAt": "44.99",
     "available": true
    },
    {
     "title": "Sour Dino Candy",
     "price": "40.00",
-    "compareAt": null,
+    "compareAt": "44.99",
     "available": true
    },
    {
     "title": "Dragonfruit Lemonade",
     "price": "40.00",
-    "compareAt": null,
+    "compareAt": "44.99",
     "available": true
    }
   ],
@@ -68443,13 +68443,13 @@
    "Shopify Collective"
   ],
   "price": "13.00",
-  "compareAt": null,
+  "compareAt": "17.95",
   "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "13.00",
-    "compareAt": null,
+    "compareAt": "17.95",
     "available": true
    }
   ],
@@ -68496,13 +68496,13 @@
    "Shopify Collective"
   ],
   "price": "38.00",
-  "compareAt": null,
+  "compareAt": "38.00",
   "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "38.00",
-    "compareAt": null,
+    "compareAt": "38.00",
     "available": true
    }
   ],
@@ -68549,13 +68549,13 @@
    "Shopify Collective"
   ],
   "price": "39.00",
-  "compareAt": null,
+  "compareAt": "39.00",
   "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "39.00",
-    "compareAt": null,
+    "compareAt": "39.00",
     "available": true
    }
   ],
@@ -68842,13 +68842,13 @@
    "Shopify Collective"
   ],
   "price": "34.99",
-  "compareAt": null,
+  "compareAt": "34.00",
   "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "34.99",
-    "compareAt": null,
+    "compareAt": "34.00",
     "available": true
    }
   ],
@@ -68957,13 +68957,13 @@
   ],
   "price": "79.99",
   "compareAt": null,
-  "available": true,
+  "available": false,
   "variants": [
    {
     "title": "Default Title",
     "price": "79.99",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -69147,43 +69147,43 @@
    "Shopify Collective"
   ],
   "price": "39.99",
-  "compareAt": null,
+  "compareAt": "47.00",
   "available": true,
   "variants": [
    {
     "title": "Blizzard",
     "price": "39.99",
-    "compareAt": null,
+    "compareAt": "47.00",
     "available": true
    },
    {
     "title": "Pink Paradise",
     "price": "39.99",
-    "compareAt": null,
+    "compareAt": "47.00",
     "available": false
    },
    {
     "title": "Royal lemonade",
     "price": "39.99",
-    "compareAt": null,
+    "compareAt": "47.00",
     "available": false
    },
    {
     "title": "Rainbow Burst",
     "price": "39.99",
-    "compareAt": null,
+    "compareAt": "47.00",
     "available": false
    },
    {
     "title": "Cherry Slushy",
     "price": "39.99",
-    "compareAt": null,
+    "compareAt": "47.00",
     "available": false
    },
    {
     "title": "Blue Razz Gummies",
     "price": "39.99",
-    "compareAt": null,
+    "compareAt": "47.00",
     "available": false
    }
   ],
@@ -69234,31 +69234,31 @@
    "Shopify Collective"
   ],
   "price": "39.99",
-  "compareAt": null,
+  "compareAt": "43.00",
   "available": true,
   "variants": [
    {
     "title": "Strawberry Watermelon",
     "price": "39.99",
-    "compareAt": null,
+    "compareAt": "43.00",
     "available": true
    },
    {
     "title": "Peach Mango",
     "price": "39.99",
-    "compareAt": null,
+    "compareAt": "43.00",
     "available": true
    },
    {
     "title": "Electric LemonLime",
     "price": "39.99",
-    "compareAt": null,
+    "compareAt": "43.00",
     "available": false
    },
    {
     "title": "Blue Razz Gummies",
     "price": "39.99",
-    "compareAt": null,
+    "compareAt": "43.00",
     "available": false
    }
   ],
