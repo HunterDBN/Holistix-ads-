@@ -11151,7 +11151,7 @@
     "title": "8",
     "price": "32.00",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -11976,7 +11976,7 @@
     "title": "Or",
     "price": "25.00",
     "compareAt": null,
-    "available": true
+    "available": false
    },
    {
     "title": "Argent",
@@ -12215,7 +12215,7 @@
     "title": "8",
     "price": "35.00",
     "compareAt": null,
-    "available": true
+    "available": false
    }
   ],
   "images": [
@@ -35796,13 +35796,13 @@
   ],
   "price": "30.00",
   "compareAt": null,
-  "available": false,
+  "available": true,
   "variants": [
    {
     "title": "3.5\" Pot - Small",
     "price": "30.00",
     "compareAt": null,
-    "available": false
+    "available": true
    }
   ],
   "images": [
@@ -37206,19 +37206,19 @@
    "Shopify Collective"
   ],
   "price": "42.00",
-  "compareAt": null,
+  "compareAt": "42.00",
   "available": true,
   "variants": [
    {
     "title": "cotton wick / classic",
     "price": "42.00",
-    "compareAt": null,
+    "compareAt": "42.00",
     "available": true
    },
    {
     "title": "wood wick / classic",
     "price": "42.00",
-    "compareAt": null,
+    "compareAt": "42.00",
     "available": false
    }
   ],
@@ -37239,25 +37239,25 @@
    "Shopify Collective"
   ],
   "price": "42.00",
-  "compareAt": null,
+  "compareAt": "42.00",
   "available": true,
   "variants": [
    {
     "title": "cotton wick / classic",
     "price": "42.00",
-    "compareAt": null,
+    "compareAt": "42.00",
     "available": true
    },
    {
     "title": "cotton wick / mini",
     "price": "26.00",
-    "compareAt": null,
+    "compareAt": "26.00",
     "available": true
    },
    {
     "title": "wood wick / classic",
     "price": "42.00",
-    "compareAt": null,
+    "compareAt": "42.00",
     "available": false
    }
   ],
@@ -37277,43 +37277,43 @@
    "Shopify Collective"
   ],
   "price": "42.00",
-  "compareAt": null,
+  "compareAt": "42.00",
   "available": true,
   "variants": [
    {
     "title": "cotton wick / classic",
     "price": "42.00",
-    "compareAt": null,
+    "compareAt": "42.00",
     "available": true
    },
    {
     "title": "wood wick / classic",
     "price": "42.00",
-    "compareAt": null,
+    "compareAt": "42.00",
     "available": true
    },
    {
     "title": "wood wick / mini",
     "price": "26.00",
-    "compareAt": null,
+    "compareAt": "26.00",
     "available": false
    },
    {
     "title": "wood wick / jumbo",
     "price": "64.00",
-    "compareAt": null,
+    "compareAt": "64.00",
     "available": false
    },
    {
     "title": "cotton wick / mini",
     "price": "26.00",
-    "compareAt": null,
+    "compareAt": "26.00",
     "available": true
    },
    {
     "title": "cotton wick / jumbo",
     "price": "64.00",
-    "compareAt": null,
+    "compareAt": "64.00",
     "available": true
    }
   ],
@@ -37336,43 +37336,43 @@
    "Shopify Collective"
   ],
   "price": "42.00",
-  "compareAt": null,
+  "compareAt": "42.00",
   "available": true,
   "variants": [
    {
     "title": "cotton wick / classic",
     "price": "42.00",
-    "compareAt": null,
+    "compareAt": "42.00",
     "available": true
    },
    {
     "title": "wood wick / classic",
     "price": "42.00",
-    "compareAt": null,
+    "compareAt": "42.00",
     "available": false
    },
    {
     "title": "wood wick / mini",
     "price": "26.00",
-    "compareAt": null,
+    "compareAt": "26.00",
     "available": false
    },
    {
     "title": "wood wick / jumbo",
     "price": "64.00",
-    "compareAt": null,
+    "compareAt": "64.00",
     "available": false
    },
    {
     "title": "cotton wick / mini",
     "price": "26.00",
-    "compareAt": null,
+    "compareAt": "26.00",
     "available": true
    },
    {
     "title": "cotton wick / jumbo",
     "price": "64.00",
-    "compareAt": null,
+    "compareAt": "64.00",
     "available": true
    }
   ],
@@ -37395,19 +37395,19 @@
    "Shopify Collective"
   ],
   "price": "42.00",
-  "compareAt": null,
+  "compareAt": "42.00",
   "available": false,
   "variants": [
    {
     "title": "cotton wick / classic",
     "price": "42.00",
-    "compareAt": null,
+    "compareAt": "42.00",
     "available": false
    },
    {
     "title": "wood wick / classic",
     "price": "42.00",
-    "compareAt": null,
+    "compareAt": "42.00",
     "available": false
    }
   ],
@@ -37430,25 +37430,25 @@
    "Shopify Collective"
   ],
   "price": "42.00",
-  "compareAt": null,
+  "compareAt": "42.00",
   "available": true,
   "variants": [
    {
     "title": "cotton wick / classic",
     "price": "42.00",
-    "compareAt": null,
+    "compareAt": "42.00",
     "available": true
    },
    {
     "title": "cotton wick / mini",
     "price": "26.00",
-    "compareAt": null,
+    "compareAt": "26.00",
     "available": true
    },
    {
     "title": "wood wick / classic",
     "price": "42.00",
-    "compareAt": null,
+    "compareAt": "42.00",
     "available": false
    }
   ],
@@ -37468,19 +37468,19 @@
    "Shopify Collective"
   ],
   "price": "42.00",
-  "compareAt": null,
+  "compareAt": "42.00",
   "available": true,
   "variants": [
    {
     "title": "cotton wick / classic",
     "price": "42.00",
-    "compareAt": null,
+    "compareAt": "42.00",
     "available": true
    },
    {
     "title": "wood wick / classic",
     "price": "42.00",
-    "compareAt": null,
+    "compareAt": "42.00",
     "available": false
    }
   ],
@@ -37502,19 +37502,19 @@
    "Shopify Collective"
   ],
   "price": "42.00",
-  "compareAt": null,
+  "compareAt": "42.00",
   "available": true,
   "variants": [
    {
     "title": "cotton wick / classic",
     "price": "42.00",
-    "compareAt": null,
+    "compareAt": "42.00",
     "available": true
    },
    {
     "title": "wood wick / classic",
     "price": "42.00",
-    "compareAt": null,
+    "compareAt": "42.00",
     "available": false
    }
   ],
@@ -37536,25 +37536,25 @@
    "Shopify Collective"
   ],
   "price": "42.00",
-  "compareAt": null,
+  "compareAt": "42.00",
   "available": true,
   "variants": [
    {
     "title": "cotton wick / classic",
     "price": "42.00",
-    "compareAt": null,
+    "compareAt": "42.00",
     "available": true
    },
    {
     "title": "cotton wick / mini",
     "price": "26.00",
-    "compareAt": null,
+    "compareAt": "26.00",
     "available": true
    },
    {
     "title": "wood wick / classic",
     "price": "42.00",
-    "compareAt": null,
+    "compareAt": "42.00",
     "available": false
    }
   ],
@@ -37576,13 +37576,13 @@
    "Shopify Collective"
   ],
   "price": "42.00",
-  "compareAt": null,
+  "compareAt": "42.00",
   "available": true,
   "variants": [
    {
     "title": "cotton / classic",
     "price": "42.00",
-    "compareAt": null,
+    "compareAt": "42.00",
     "available": true
    }
   ],
@@ -37656,13 +37656,13 @@
    "Shopify Collective"
   ],
   "price": "42.00",
-  "compareAt": null,
+  "compareAt": "42.00",
   "available": true,
   "variants": [
    {
     "title": "cotton / classic",
     "price": "42.00",
-    "compareAt": null,
+    "compareAt": "42.00",
     "available": true
    }
   ],
@@ -37681,13 +37681,13 @@
    "Shopify Collective"
   ],
   "price": "42.00",
-  "compareAt": null,
+  "compareAt": "42.00",
   "available": true,
   "variants": [
    {
     "title": "cotton / classic",
     "price": "42.00",
-    "compareAt": null,
+    "compareAt": "42.00",
     "available": true
    }
   ],
@@ -40320,19 +40320,19 @@
    "Shopify Collective"
   ],
   "price": "99.99",
-  "compareAt": null,
+  "compareAt": "99.99",
   "available": false,
   "variants": [
    {
     "title": "Black",
     "price": "99.99",
-    "compareAt": null,
+    "compareAt": "99.99",
     "available": false
    },
    {
     "title": "Grey",
     "price": "99.99",
-    "compareAt": null,
+    "compareAt": "99.99",
     "available": false
    }
   ],
@@ -40358,19 +40358,19 @@
    "Shopify Collective"
   ],
   "price": "29.99",
-  "compareAt": null,
+  "compareAt": "29.99",
   "available": true,
   "variants": [
    {
     "title": "Grey",
     "price": "29.99",
-    "compareAt": null,
+    "compareAt": "29.99",
     "available": true
    },
    {
     "title": "Black",
     "price": "29.99",
-    "compareAt": null,
+    "compareAt": "29.99",
     "available": true
    }
   ],
@@ -40389,25 +40389,25 @@
    "Shopify Collective"
   ],
   "price": "69.99",
-  "compareAt": null,
+  "compareAt": "69.99",
   "available": true,
   "variants": [
    {
     "title": "Grey",
     "price": "69.99",
-    "compareAt": null,
+    "compareAt": "69.99",
     "available": true
    },
    {
     "title": "Black",
     "price": "69.99",
-    "compareAt": null,
+    "compareAt": "69.99",
     "available": true
    },
    {
     "title": "White",
     "price": "69.99",
-    "compareAt": null,
+    "compareAt": "69.99",
     "available": true
    }
   ],
@@ -40430,19 +40430,19 @@
    "Shopify Collective"
   ],
   "price": "199.99",
-  "compareAt": null,
+  "compareAt": "199.99",
   "available": true,
   "variants": [
    {
     "title": "Natural",
     "price": "199.99",
-    "compareAt": null,
+    "compareAt": "199.99",
     "available": true
    },
    {
     "title": "Pink",
     "price": "199.99",
-    "compareAt": null,
+    "compareAt": "199.99",
     "available": true
    }
   ],
@@ -40465,13 +40465,13 @@
    "Shopify Collective"
   ],
   "price": "29.99",
-  "compareAt": null,
+  "compareAt": "29.99",
   "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "29.99",
-    "compareAt": null,
+    "compareAt": "29.99",
     "available": true
    }
   ],
@@ -40501,19 +40501,19 @@
    "Shopify Collective"
   ],
   "price": "89.99",
-  "compareAt": null,
+  "compareAt": "89.99",
   "available": true,
   "variants": [
    {
     "title": "Black",
     "price": "89.99",
-    "compareAt": null,
+    "compareAt": "89.99",
     "available": true
    },
    {
     "title": "Grey",
     "price": "89.99",
-    "compareAt": null,
+    "compareAt": "89.99",
     "available": true
    }
   ],
@@ -40539,43 +40539,43 @@
    "Shopify Collective"
   ],
   "price": "249.99",
-  "compareAt": null,
+  "compareAt": "249.99",
   "available": true,
   "variants": [
    {
     "title": "Black / Cat Head",
     "price": "249.99",
-    "compareAt": null,
+    "compareAt": "249.99",
     "available": true
    },
    {
     "title": "Black / Paw",
     "price": "249.99",
-    "compareAt": null,
+    "compareAt": "249.99",
     "available": true
    },
    {
     "title": "Gray / Cat Head",
     "price": "249.99",
-    "compareAt": null,
+    "compareAt": "249.99",
     "available": false
    },
    {
     "title": "Gray / Paw",
     "price": "249.99",
-    "compareAt": null,
+    "compareAt": "249.99",
     "available": true
    },
    {
     "title": "White / Cat Head",
     "price": "249.99",
-    "compareAt": null,
+    "compareAt": "249.99",
     "available": true
    },
    {
     "title": "White / Paw",
     "price": "249.99",
-    "compareAt": null,
+    "compareAt": "249.99",
     "available": true
    }
   ],
@@ -40606,43 +40606,43 @@
    "Shopify Collective"
   ],
   "price": "159.99",
-  "compareAt": null,
+  "compareAt": "159.99",
   "available": true,
   "variants": [
    {
     "title": "Black / Circle",
     "price": "159.99",
-    "compareAt": null,
+    "compareAt": "159.99",
     "available": true
    },
    {
     "title": "Black / Cat",
     "price": "159.99",
-    "compareAt": null,
+    "compareAt": "159.99",
     "available": true
    },
    {
     "title": "Grey / Circle",
     "price": "159.99",
-    "compareAt": null,
+    "compareAt": "159.99",
     "available": true
    },
    {
     "title": "Grey / Cat",
     "price": "159.99",
-    "compareAt": null,
+    "compareAt": "159.99",
     "available": true
    },
    {
     "title": "White / Circle",
     "price": "159.99",
-    "compareAt": null,
+    "compareAt": "159.99",
     "available": true
    },
    {
     "title": "White / Cat",
     "price": "159.99",
-    "compareAt": null,
+    "compareAt": "159.99",
     "available": true
    }
   ],
@@ -40689,13 +40689,13 @@
    "Shopify Collective"
   ],
   "price": "11.99",
-  "compareAt": null,
+  "compareAt": "11.99",
   "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "11.99",
-    "compareAt": null,
+    "compareAt": "11.99",
     "available": true
    }
   ],
@@ -40713,19 +40713,19 @@
    "Shopify Collective"
   ],
   "price": "139.99",
-  "compareAt": null,
+  "compareAt": "139.99",
   "available": true,
   "variants": [
    {
     "title": "Black",
     "price": "139.99",
-    "compareAt": null,
+    "compareAt": "139.99",
     "available": true
    },
    {
     "title": "Grey",
     "price": "139.99",
-    "compareAt": null,
+    "compareAt": "139.99",
     "available": true
    }
   ],
@@ -40750,19 +40750,19 @@
    "Shopify Collective"
   ],
   "price": "69.99",
-  "compareAt": null,
+  "compareAt": "69.99",
   "available": true,
   "variants": [
    {
     "title": "Black",
     "price": "69.99",
-    "compareAt": null,
+    "compareAt": "69.99",
     "available": true
    },
    {
     "title": "Grey",
     "price": "69.99",
-    "compareAt": null,
+    "compareAt": "69.99",
     "available": true
    }
   ],
@@ -40787,13 +40787,13 @@
    "Shopify Collective"
   ],
   "price": "9.99",
-  "compareAt": null,
+  "compareAt": "9.99",
   "available": true,
   "variants": [
    {
     "title": "Default Title",
     "price": "9.99",
-    "compareAt": null,
+    "compareAt": "9.99",
     "available": true
    }
   ],
