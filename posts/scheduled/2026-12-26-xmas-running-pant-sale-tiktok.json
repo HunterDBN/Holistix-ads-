@@ -1,5 +1,5 @@
 {
-  "channel": "facebook",
+  "channel": "tiktok",
   "text": "🎁 Merry & Well: The Running Pant, now $88 (was $112)\n\n• High-rise waistband with a hidden drawstring\n• Ultra-light, sweat-wicking fabric\n• Shown in Russet, sizes vary by colour\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftIdeas #RunningPants #Activewear #HealEvolveThrive",
   "images": [
     "creatives/2026-12-26-xmas-running-pant-sale.png"
@@ -11,5 +11,14 @@
   "style": "festive-fireplace",
   "kind": "esthetic",
   "holiday": true,
-  "dueAt": "2026-12-26T18:50:00-05:00"
+  "dueAt": "2026-12-26T18:50:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b2fdb6020526577bbd6c58f",
+      "dueAt": "2026-12-26T23:50:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-26T15:21:04.299Z"
 }

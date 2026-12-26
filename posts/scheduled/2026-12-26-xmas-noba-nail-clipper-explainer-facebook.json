@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "🐾 Under $30: Noba LED Nail Clipper for cats + dogs, $29.99. Swipe →\n\n• What it does: the LED lights up the quick so you can see where to trim\n• How to use it: turn on the light, trim just the tip, then smooth with the hidden nail file\n• Why you'll love it: a built-in catcher keeps clippings tidy, plus a non-slip grip\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftIdeas #DogMom #CatLovers #HealEvolveThrive",
   "images": [
     "creatives/2026-12-26-xmas-noba-nail-clipper-explainer-1.png",
@@ -14,5 +14,14 @@
   "kind": "carousel",
   "carousel": "explainer",
   "holiday": true,
-  "dueAt": "2026-12-26T22:00:00-05:00"
+  "dueAt": "2026-12-26T22:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b2fdb5d20526577bbd6c51a",
+      "dueAt": "2026-12-27T03:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-26T15:21:01.547Z"
 }

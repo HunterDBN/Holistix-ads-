@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "☕🕯️ Cozy Night Gifts. Swipe for three picks:\n\n• Smart Heated Mug Kit 2.0 $115 (was $149): keeps your drink warm, and the coaster doubles as a wireless charger\n• Cabin Fever Candle $42: citrus, cedar + golden amber\n• Cashmere Soap Bar $10: 125 g argan oil bar for face or body\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftIdeas #CozyNight #CandleLover #HealEvolveThrive",
   "images": [
     "creatives/2026-12-26-xmas-cozy-night-gifts-1.png",
@@ -16,5 +16,14 @@
   "kind": "carousel",
   "carousel": "theme",
   "holiday": true,
-  "dueAt": "2026-12-26T14:05:00-05:00"
+  "dueAt": "2026-12-26T14:05:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b2fdb599150bd720abc1485",
+      "dueAt": "2026-12-26T19:05:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-26T15:20:58.182Z"
 }

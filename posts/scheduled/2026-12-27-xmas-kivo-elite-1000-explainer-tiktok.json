@@ -1,5 +1,5 @@
 {
-  "channel": "facebook",
+  "channel": "tiktok",
   "text": "❄️ Holiday Sale: Kivo Elite 1000 light therapy panel, now $1,695 (was $1,999.99). Swipe →\n\n• What it does: 210 LEDs deliver red + near-infrared light at home\n• How to use it: hang it on a door or wall, then set the timer, dimmer + pulse mode\n• Why you'll love it: remote, goggles + door hanging kit are included\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftIdeas #RedLightTherapy #Kivo #HealEvolveThrive",
   "images": [
     "creatives/2026-12-27-xmas-kivo-elite-1000-explainer-1.png",
@@ -14,5 +14,14 @@
   "kind": "carousel",
   "carousel": "explainer",
   "holiday": true,
-  "dueAt": "2026-12-27T07:00:00-05:00"
+  "dueAt": "2026-12-27T07:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b2fdb633b7750b7ea0a5b82",
+      "dueAt": "2026-12-27T12:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-26T15:21:07.357Z"
 }
