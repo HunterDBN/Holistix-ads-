@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "🧣 Cozy Layers for snowy days. Swipe for three picks:\n\n• UrbanFlow Hoodie $89.95: full zip, high collar + thumbhole cuffs\n• UrbanFlow Wide Sweatpants $59.95: relaxed wide leg, drawstring waist + side pockets\n• CloudModal Crew T-shirt $44.95: modal blend with a relaxed drape\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #HolidaySale #GiftIdeas #Loungewear #CozySeason #HealEvolveThrive",
   "images": [
     "creatives/2026-12-28-xmas-cozy-layers-1.png",
@@ -16,5 +16,14 @@
   "kind": "carousel",
   "carousel": "theme",
   "holiday": true,
-  "dueAt": "2026-12-28T11:00:00-05:00"
+  "dueAt": "2026-12-28T11:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b3165617b4f623d92923012",
+      "dueAt": "2026-12-28T16:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-27T19:22:10.023Z"
 }
