@@ -4,6 +4,7 @@
 //   node scripts/buffer.mjs channels             List organizations and connected channels
 //   node scripts/buffer.mjs localize             Download remote images in posts/queue/ into creatives/
 //   node scripts/buffer.mjs schedule [--dry-run] Send queued posts due within WINDOW_HOURS to Buffer
+//   node scripts/buffer.mjs check-upload         Upload one creative to confirm the key may send images
 //
 // The API key is read from BUFFER_ACCESS_TOKEN (GitHub Actions secret, or a local
 // gitignored .env file). It is never printed.
@@ -23,6 +24,7 @@ const CREATIVES_DIR = join(ROOT, "creatives");
 // run (the workflow runs every 3 hours) sends them ahead of time.
 const WINDOW_HOURS = Number(process.env.WINDOW_HOURS || 24);
 const API_URL = "https://api.buffer.com";
+const UPLOAD_URL = "https://uploads.buffer.com/uploads";
 
 loadDotEnv();
 const TOKEN = process.env.BUFFER_ACCESS_TOKEN;
@@ -102,7 +104,56 @@ function toGraphQL(v) {
   return JSON.stringify(v);
 }
 
-// Turn a repo-relative image path into a public raw.githubusercontent.com URL.
+// Send an image from this checkout straight to Buffer and return its asset id, so the
+// repo does not have to be public. Facebook and TikTok copies of an ad share one upload.
+const uploaded = new Map();
+async function uploadImage(image, organizationId) {
+  const path = image.replace(/^\.?\//, "");
+  if (uploaded.has(path)) return uploaded.get(path);
+  const body = readFileSync(join(ROOT, path));
+  const b64 = (v) => Buffer.from(v).toString("base64");
+  for (let attempt = 1; ; attempt++) {
+    const res = await fetch(UPLOAD_URL, {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${TOKEN}`,
+        "Tus-Resumable": "1.0.0",
+        "Content-Type": "application/offset+octet-stream",
+        "Upload-Length": String(body.length),
+        "Upload-Metadata": `filename ${b64(basename(path))},organizationId ${b64(organizationId)}`,
+      },
+      body,
+    });
+    if (res.status === 429 && attempt < 4) {
+      await new Promise((done) => setTimeout(done, 1000 * Math.min(Number(res.headers.get("retry-after")) || 20, 60)));
+      continue;
+    }
+    const text = await res.text();
+    if (!res.ok) throw new Error(`Buffer upload of ${path} failed (HTTP ${res.status}): ${text.slice(0, 300)}`);
+    const { id } = JSON.parse(text);
+    if (!id) throw new Error(`Buffer upload of ${path} returned no asset id: ${text.slice(0, 300)}`);
+    uploaded.set(path, id);
+    return id;
+  }
+}
+
+// The asset for one image: uploaded by id, or by link when that is refused and the
+// link is public (Buffer removes links on 2027-04-14).
+async function imageAsset(image, organizationId) {
+  if (/^https?:\/\//.test(image)) return { image: { url: image } };
+  if (!existsSync(join(ROOT, image))) throw new Error(`image ${image} is not in the repo`);
+  try {
+    return { image: { id: await uploadImage(image, organizationId) } };
+  } catch (err) {
+    const url = publicImageUrl(image);
+    const reachable = await fetch(url, { method: "HEAD" }).then((r) => r.ok, () => false);
+    if (!reachable) throw Object.assign(err, { retryLater: true });
+    console.error(`  ${err.message}; using the public link instead`);
+    return { image: { url } };
+  }
+}
+
+// Turn a repo-relative image path into a raw.githubusercontent.com URL (public repos only).
 function publicImageUrl(image) {
   if (/^https?:\/\//.test(image)) return image;
   const repo = process.env.GITHUB_REPOSITORY || "HunterDBN/Holistix-ads-";
@@ -162,7 +213,8 @@ async function cmdSchedule(dryRun) {
   console.log(`${all.length} post(s) in the queue, ${files.length} due within ${WINDOW_HOURS}h.`);
   if (!files.length) return;
 
-  const channels = await getChannels(await resolveOrganization());
+  const organizationId = await resolveOrganization();
+  const channels = await getChannels(organizationId);
   mkdirSync(DONE_DIR, { recursive: true });
   let failures = 0;
 
@@ -174,6 +226,8 @@ async function cmdSchedule(dryRun) {
       const targets = [].concat(post.channels ?? post.channel ?? []);
       if (!targets.length) throw new Error('missing "channel" (for example "facebook" or "tiktok")');
       const images = [].concat(post.images ?? post.image ?? []);
+      const assets = [];
+      if (!dryRun) for (const img of images) assets.push(await imageAsset(img, organizationId));
 
       for (const target of targets) {
         const channel = pickChannel(channels, target);
@@ -184,7 +238,7 @@ async function cmdSchedule(dryRun) {
           mode: enumValue(post.dueAt ? "customScheduled" : "addToQueue"),
           // A time that has already passed (a late run) is moved to 10 minutes from now.
           ...(post.dueAt && { dueAt: new Date(Math.max(new Date(post.dueAt).getTime(), Date.now() + 10 * 60e3)).toISOString() }),
-          ...(images.length && { assets: images.map((img) => ({ image: { url: publicImageUrl(img) } })) }),
+          ...(assets.length && { assets }),
           // Facebook (and Instagram) need a post type: post, story or reel. Defaults to a feed post.
           ...(["facebook", "instagram"].includes(channel.service) && {
             metadata: { [channel.service]: { type: enumValue(post.type || "post") } },
@@ -217,7 +271,8 @@ async function cmdSchedule(dryRun) {
       console.error(`✗ ${file}: ${err.message}`);
       // Buffer refused it for the free-plan cap: nothing was created, so leave it in the
       // queue and let a later run (after earlier posts have published) send it.
-      if (/limit reached/i.test(err.message)) { console.error(`  (left in the queue to retry later)`); continue; }
+      // The same goes for an image that could not be uploaded.
+      if (err.retryLater || /limit reached/i.test(err.message)) { console.error(`  (left in the queue to retry later)`); continue; }
       // Park it in posts/failed/ so the next run does not retry (and double-post) it.
       if (!dryRun && existsSync(path)) {
         mkdirSync(FAILED_DIR, { recursive: true });
@@ -229,6 +284,16 @@ async function cmdSchedule(dryRun) {
     }
   }
   if (failures) process.exit(1);
+}
+
+async function cmdCheckUpload() {
+  const [image] = readdirSync(CREATIVES_DIR).filter((f) => f.endsWith(".png")).sort().slice(-1);
+  if (!image) return console.log("No creatives to test with.");
+  // An asset that is never attached to a post is deleted by Buffer after 7 days.
+  try {
+    const id = await uploadImage(`creatives/${image}`, await resolveOrganization());
+    console.log(`✓ Buffer accepts direct image uploads (test asset ${id}).`);
+  } catch (err) { fail(err.message); }
 }
 
 // Delete Buffer posts by id (for example a duplicate). Usage: delete <postId> [<postId> ...]
@@ -250,9 +315,10 @@ async function cmdDelete(ids) {
 const [cmd, ...args] = process.argv.slice(2);
 if (cmd === "channels") await cmdChannels();
 else if (cmd === "localize") await cmdLocalize();
+else if (cmd === "check-upload") await cmdCheckUpload();
 else if (cmd === "delete") await cmdDelete(args);
 else if (cmd === "schedule") await cmdSchedule(args.includes("--dry-run"));
 else {
-  console.log("Usage: node scripts/buffer.mjs <channels|localize|schedule|delete> [--dry-run]");
+  console.log("Usage: node scripts/buffer.mjs <channels|check-upload|localize|schedule|delete> [--dry-run]");
   process.exit(cmd ? 1 : 0);
 }
