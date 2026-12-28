@@ -10,5 +10,14 @@
   ],
   "style": "how-to-guide",
   "kind": "educational",
-  "dueAt": "2026-12-29T15:00:00-05:00"
+  "dueAt": "2026-12-29T15:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b32e1c3308dc3a0c64f1f97",
+      "dueAt": "2026-12-29T20:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-28T22:25:07.896Z"
 }
