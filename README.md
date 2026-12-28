@@ -32,6 +32,10 @@ Ad creatives for Holistix Health, with posting to any channel connected in Buffe
 
 3. Commit to `main`. The **Buffer - schedule posts** workflow sends each queued file to Buffer and moves it to `posts/scheduled/` with the Buffer post id, so nothing is posted twice. You can also run that workflow by hand with **Dry run** ticked to preview.
 
+## Supplier videos
+
+Supplier clips from Google Drive get the brand outro added and go to Facebook and TikTok: see [`docs/supplier-videos.md`](docs/supplier-videos.md).
+
 ## Running locally
 
 ```sh

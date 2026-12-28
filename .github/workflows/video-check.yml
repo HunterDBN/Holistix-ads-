@@ -1,0 +1,28 @@
+name: Supplier videos - check setup
+
+# Confirms the video pipeline works: ffmpeg, the Buffer upload, a draft on each channel
+# (deleted right away, never published) and the Google Drive folder. Run it by hand after
+# changing the outro or the SUPPLIER_DRIVE_FOLDER secret.
+on:
+  workflow_dispatch:
+  pull_request:
+    paths: ["scripts/video.mjs", "scripts/buffer.mjs", ".github/workflows/video-check.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - run: node scripts/video.mjs check
+        env:
+          BUFFER_ACCESS_TOKEN: ${{ secrets.BUFFER_ACCESS_TOKEN }}
+          BUFFER_ORGANIZATION_ID: ${{ vars.BUFFER_ORGANIZATION_ID }}
+          SUPPLIER_DRIVE_FOLDER: ${{ secrets.SUPPLIER_DRIVE_FOLDER }}
