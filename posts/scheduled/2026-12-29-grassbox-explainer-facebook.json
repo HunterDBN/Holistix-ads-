@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "🌱 Real grass, no yard needed: Real GrassBox, $59. Swipe →\n\n• What it does: gives your pup a real grass potty spot indoors, on a balcony or patio\n• How to use it: arrives ready to use. Set it down + reward with the included treats\n• Why you'll love it: biodegradable + grown without pesticides\n\nXL (46 x 23 in) is $79.\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #GrassBox #DogLovers #PuppyLife #HealEvolveThrive",
   "images": [
     "creatives/2026-12-29-grassbox-explainer-1.png",
@@ -13,5 +13,14 @@
   "style": "quote-over-product",
   "kind": "carousel",
   "carousel": "explainer",
-  "dueAt": "2026-12-29T09:00:00-05:00"
+  "dueAt": "2026-12-29T09:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b32b6c361da62bb5d294537",
+      "dueAt": "2026-12-29T14:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-28T19:21:39.388Z"
 }
