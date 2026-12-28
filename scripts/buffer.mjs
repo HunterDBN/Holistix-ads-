@@ -8,9 +8,9 @@
 // The API key is read from BUFFER_ACCESS_TOKEN (GitHub Actions secret, or a local
 // gitignored .env file). It is never printed.
 
-import { readFileSync, readdirSync, writeFileSync, renameSync, existsSync, mkdirSync } from "node:fs";
+import { readFileSync, readdirSync, writeFileSync, renameSync, existsSync, mkdirSync, realpathSync } from "node:fs";
 import { join, dirname, basename } from "node:path";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const QUEUE_DIR = join(ROOT, "posts", "queue");
@@ -36,7 +36,7 @@ function loadDotEnv() {
   }
 }
 
-async function gql(query, variables = {}) {
+export async function gql(query, variables = {}) {
   if (!TOKEN) fail("BUFFER_ACCESS_TOKEN is not set. Add it as a GitHub Actions secret or in a local .env file.");
   const res = await fetch(API_URL, {
     method: "POST",
@@ -62,7 +62,7 @@ async function getOrganizations() {
   return data.account.organizations;
 }
 
-async function getChannels(organizationId) {
+export async function getChannels(organizationId) {
   const data = await gql(
     `query { channels(input: { organizationId: ${JSON.stringify(organizationId)} }) {
        id name displayName service isQueuePaused
@@ -71,7 +71,7 @@ async function getChannels(organizationId) {
   return data.channels;
 }
 
-async function resolveOrganization() {
+export async function resolveOrganization() {
   if (process.env.BUFFER_ORGANIZATION_ID) return process.env.BUFFER_ORGANIZATION_ID;
   const orgs = await getOrganizations();
   if (!orgs.length) fail("This Buffer account has no organizations.");
@@ -94,8 +94,8 @@ async function cmdChannels() {
 
 // Serialize a JS value as a GraphQL input literal. Values wrapped in enumValue() stay unquoted.
 const ENUM = Symbol("enum");
-const enumValue = (v) => ({ [ENUM]: v });
-function toGraphQL(v) {
+export const enumValue = (v) => ({ [ENUM]: v });
+export function toGraphQL(v) {
   if (v && v[ENUM]) return v[ENUM];
   if (Array.isArray(v)) return `[${v.map(toGraphQL).join(", ")}]`;
   if (v && typeof v === "object") return `{ ${Object.entries(v).map(([k, x]) => `${k}: ${toGraphQL(x)}`).join(", ")} }`;
@@ -111,7 +111,7 @@ function publicImageUrl(image) {
   return `https://raw.githubusercontent.com/${repo}/${ref}/${path}`;
 }
 
-function pickChannel(channels, wanted) {
+export function pickChannel(channels, wanted) {
   const w = String(wanted).toLowerCase();
   const matches = channels.filter(
     (c) => c.id === wanted || c.service.toLowerCase() === w || (c.name || "").toLowerCase() === w || (c.displayName || "").toLowerCase() === w,
@@ -247,12 +247,15 @@ async function cmdDelete(ids) {
   }
 }
 
-const [cmd, ...args] = process.argv.slice(2);
-if (cmd === "channels") await cmdChannels();
-else if (cmd === "localize") await cmdLocalize();
-else if (cmd === "delete") await cmdDelete(args);
-else if (cmd === "schedule") await cmdSchedule(args.includes("--dry-run"));
-else {
-  console.log("Usage: node scripts/buffer.mjs <channels|localize|schedule|delete> [--dry-run]");
-  process.exit(cmd ? 1 : 0);
+// Run as a command only when started directly, so scripts/video.mjs can import the helpers above.
+if (process.argv[1] && import.meta.url === pathToFileURL(realpathSync(process.argv[1])).href) {
+  const [cmd, ...args] = process.argv.slice(2);
+  if (cmd === "channels") await cmdChannels();
+  else if (cmd === "localize") await cmdLocalize();
+  else if (cmd === "delete") await cmdDelete(args);
+  else if (cmd === "schedule") await cmdSchedule(args.includes("--dry-run"));
+  else {
+    console.log("Usage: node scripts/buffer.mjs <channels|localize|schedule|delete> [--dry-run]");
+    process.exit(cmd ? 1 : 0);
+  }
 }
