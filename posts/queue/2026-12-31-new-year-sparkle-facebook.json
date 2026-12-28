@@ -1,0 +1,19 @@
+{
+  "channel": "facebook",
+  "text": "🥂 Sparkle into the New Year. Swipe for three picks:\n\n• Dolko Earrings $60: freshwater pearl hoops, and the pearls come off for a simpler look\n• Satia Necklace $32: a fine beaded chain to wear alone or layered\n• La Tillia Ring $38: an 18k gold-plated signet with an engraved star, sizes 6 to 8\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #Jewelry #NewYearStyle #GoldJewelry #HealEvolveThrive",
+  "images": [
+    "https://export-download.canva.com/JMbEU/DAHfCzJMbEU/-1/0/0009-98cbcfd962c04d4fb093d118f8ad07ec.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261228%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261228T124111Z&X-Amz-Expires=30008&X-Amz-Signature=ef3db1a8442279a4c856fa8f6fc7e8ac8420cfeaaaa173311fa4ef4bc11e2af5&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2028%20Dec%202026%2021%3A01%3A19%20GMT",
+    "https://export-download.canva.com/JMbEU/DAHfCzJMbEU/-1/0/0010-98cbcfd962c04d4fb093d118f8ad07ec.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261228%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261228T100213Z&X-Amz-Expires=38748&X-Amz-Signature=e22a4eb05c67d0a6336236b9b4e459246ef1f538ee5d68442770e7a6716d0383&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2028%20Dec%202026%2020%3A48%3A01%20GMT",
+    "https://export-download.canva.com/JMbEU/DAHfCzJMbEU/-1/0/0011-98cbcfd962c04d4fb093d118f8ad07ec.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261227%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261227T192643Z&X-Amz-Expires=92055&X-Amz-Signature=0efa9e3569dcdeeb83e409b007f408377a4c178a4ae5de2e35ba6c43e44063e1&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2028%20Dec%202026%2021%3A00%3A58%20GMT"
+  ],
+  "canvaDesign": "https://www.canva.com/design/DAHfCzJMbEU",
+  "products": [
+    "dolko",
+    "satia",
+    "la-tillia-or"
+  ],
+  "style": "hero-collage",
+  "kind": "carousel",
+  "carousel": "theme",
+  "dueAt": "2026-12-31T20:30:00-05:00"
+}
