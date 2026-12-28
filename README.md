@@ -5,12 +5,12 @@ Ad creatives for Holistix Health, with posting to any channel connected in Buffe
 ## One-time setup
 
 1. In Buffer, create an API key at **Settings → API** (publish.buffer.com/settings/api).
-2. In this repo on GitHub, go to **Settings → Secrets and variables → Actions → New repository secret**, name it `BUFFER_ACCESS_TOKEN`, and paste the key. Never put the key in a file in this repo: the repo is public.
+2. In this repo on GitHub, go to **Settings → Secrets and variables → Actions → New repository secret**, name it `BUFFER_ACCESS_TOKEN`, and paste the key. The key needs the `assets:write` permission so images can be uploaded. Never put the key in a file in this repo.
 3. Go to **Actions → Buffer - check connection → Run workflow**. The log lists your Buffer organization and every connected channel with its id.
 
 ## Scheduling a post
 
-1. Put the image in `creatives/` (it must be committed, because Buffer fetches it from the public raw GitHub URL).
+1. Put the image in `creatives/` (it must be committed: the workflow uploads it to Buffer from there, so the repo can be private).
 2. Add a JSON file to `posts/queue/`, for example `posts/queue/2026-11-20-lumo.json`:
 
 ```json
