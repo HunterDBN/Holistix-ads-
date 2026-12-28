@@ -26,15 +26,3 @@ jobs:
           BUFFER_ACCESS_TOKEN: ${{ secrets.BUFFER_ACCESS_TOKEN }}
           BUFFER_ORGANIZATION_ID: ${{ vars.BUFFER_ORGANIZATION_ID }}
           SUPPLIER_DRIVE_FOLDER: ${{ secrets.SUPPLIER_DRIVE_FOLDER }}
-      - name: TEMPORARY - try the Drive listing on a public sample folder
-        if: ${{ always() }}
-        run: |
-          cat > /tmp/t.mjs <<'X'
-          const { parseFolderListing } = await import(process.env.GITHUB_WORKSPACE + "/scripts/video.mjs");
-          const r = await fetch("https://drive.google.com/embeddedfolderview?id=15uNXeRBIhVvZJIhL4yTw4IsStMhUaaxl");
-          const h = await r.text(); const l = parseFolderListing(h);
-          console.log(r.status, h.length, l); if (!l.length) console.log(h.slice(0, 1500));
-          const f = l.find((x) => !x.isFolder);
-          if (f) { const d = await fetch(`https://drive.usercontent.google.com/download?id=${f.id}&export=download&confirm=t`); console.log(d.status, d.headers.get("content-type"), (await d.arrayBuffer()).byteLength); }
-          X
-          node /tmp/t.mjs
