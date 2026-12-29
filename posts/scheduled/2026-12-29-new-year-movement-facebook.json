@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "🤸 New Year Movement. Swipe for three picks to move in:\n\n• ContourFlex High Rise Legging $58.95\n• Onyx Raglan Top $48.99: full-length zip, high collar\n• Urban Track Pants $69.95: stretchy, cuffed ankles + side pockets\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #Activewear #NewYearMovement #MoveDaily #HealEvolveThrive",
   "images": [
     "creatives/2026-12-29-new-year-movement-1.png",
@@ -15,5 +15,14 @@
   "style": "framed-arch",
   "kind": "carousel",
   "carousel": "theme",
-  "dueAt": "2026-12-29T18:00:00-05:00"
+  "dueAt": "2026-12-29T18:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b335ad22e0f5d2fa05f8df9",
+      "dueAt": "2026-12-29T23:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-29T07:01:38.897Z"
 }

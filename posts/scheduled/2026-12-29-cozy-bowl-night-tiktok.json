@@ -1,5 +1,5 @@
 {
-  "channel": "facebook",
+  "channel": "tiktok",
   "text": "🍜 Cozy Bowl Night. Swipe for three picks:\n\n• Tora Bowl from $54: handcrafted ceramic with a gold rim\n• Tetsu Chopsticks $26: set of 5 for sushi or ramen\n• Mountain Spice Shaker $25: smoky blend with wild chaga + rosehip\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #BowlNight #TableStyling #CozyKitchen #HealEvolveThrive",
   "images": [
     "creatives/2026-12-29-cozy-bowl-night-1.png",
@@ -15,5 +15,14 @@
   "style": "hero-collage",
   "kind": "carousel",
   "carousel": "theme",
-  "dueAt": "2026-12-29T20:30:00-05:00"
+  "dueAt": "2026-12-29T20:30:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b335ad27cf40506c88206f1",
+      "dueAt": "2026-12-30T01:30:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-29T07:01:38.394Z"
 }
