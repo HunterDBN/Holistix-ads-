@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "🖤 Made to keep moving: Fight or Flight Pant (27\"), $96\n\n• Anti-slip, anti-pill, anti-snag\n• Contouring, flattering fit\n• In black or midnight blue, select sizes\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #Activewear #MoveDaily #Leggings #HealEvolveThrive",
   "image": "creatives/2026-12-30-fight-or-flight-pant.png",
   "canvaDesign": "https://www.canva.com/design/DAHe88ZKWUc",
@@ -8,5 +8,14 @@
   ],
   "style": "photo-band",
   "kind": "esthetic",
-  "dueAt": "2026-12-30T12:00:00-05:00"
+  "dueAt": "2026-12-30T12:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b33ea85ee76f8b08e0c91f1",
+      "dueAt": "2026-12-30T17:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-29T17:14:46.028Z"
 }
