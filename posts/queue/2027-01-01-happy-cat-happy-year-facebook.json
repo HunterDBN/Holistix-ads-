@@ -1,0 +1,19 @@
+{
+  "channel": "facebook",
+  "text": "🐱 Happy cat, happy year. Swipe for three picks:\n\n• Hut Hideout 3-Level Cat Tree $249.99: room to climb, scratch and hide, made in Canada with natural fique rope\n• Freeze-Dried Salmon $17.99: one ingredient, 100% Canadian salmon, for cats and dogs\n• Noba Bliss Catnip $9.99: 100% natural, organically grown and sun-dried\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #CatLovers #CatTree #CatTreats #HealEvolveThrive",
+  "images": [
+    "https://export-download.canva.com/R5fgM/DAHfI0R5fgM/-1/0/0009-9b3fe04009f94aa89efb7175bc5f1cff.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUHUDZHV36Y%2F20261230%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261230T153043Z&X-Amz-Expires=17978&X-Amz-Signature=2d04c7f949c799576ce2c62a427831cef43c1997a3469f3331731897142aac57&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2030%20Dec%202026%2020%3A30%3A21%20GMT",
+    "https://export-download.canva.com/R5fgM/DAHfI0R5fgM/-1/0/0010-9b3fe04009f94aa89efb7175bc5f1cff.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUHUDZHV36Y%2F20261229%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261229T235002Z&X-Amz-Expires=74807&X-Amz-Signature=8058fd41fc7d5abf3eb44a82f448c3499c052d349c05a879d32551737f0990c0&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2030%20Dec%202026%2020%3A36%3A49%20GMT",
+    "https://export-download.canva.com/R5fgM/DAHfI0R5fgM/-1/0/0011-9b3fe04009f94aa89efb7175bc5f1cff.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUHUDZHV36Y%2F20261229%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261229T220134Z&X-Amz-Expires=82494&X-Amz-Signature=54799101c5ad7018454066aafe466f579dde1cbdce252f9b1ab0e6f611c3ff66&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2030%20Dec%202026%2020%3A56%3A28%20GMT"
+  ],
+  "canvaDesign": "https://www.canva.com/design/DAHfI0R5fgM",
+  "products": [
+    "hut-hideout-deluxe-3-level-cat-tree",
+    "freeze-dried-salmon-85g",
+    "noba-bliss-catnip-100-natural-entertainment-and-relaxation-for-your-cat"
+  ],
+  "style": "quote-over-product",
+  "kind": "carousel",
+  "carousel": "theme",
+  "dueAt": "2027-01-01T20:30:00-05:00"
+}
