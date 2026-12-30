@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "☀️ Why daily SPF earns its spot\n\n1. Broad-spectrum SPF 35, for UVA + UVB\n2. Oil-free with a soft matte finish\n3. Sinks in fast, no white residue\n\nFeatured: Sunscreen SPF 35 with 10% micronized zinc oxide, $45 (90 ml).\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #DailySPF #SkincareTips #Sunscreen #HealEvolveThrive",
   "image": "creatives/2026-12-31-daily-spf-guide.png",
   "canvaDesign": "https://www.canva.com/design/DAHfCzJMbEU",
@@ -8,5 +8,14 @@
   ],
   "style": "how-to-guide",
   "kind": "educational",
-  "dueAt": "2026-12-31T15:00:00-05:00"
+  "dueAt": "2026-12-31T15:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b3575a8efeef029ca449961",
+      "dueAt": "2026-12-31T20:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-30T21:20:41.018Z"
 }

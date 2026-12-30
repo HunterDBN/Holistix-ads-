@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "✨ The 4-step skin reset, on sale: 4 Step Solution for Acne, $157.20 (was $196.50)\n\n1. Foaming Cleanser\n2. Clarifying Charcoal Mask\n3. Clear Skin Solution\n4. Soothing Gel\n\nFour products plus a bag, made for oily, combination and acne-prone skin.\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #SkincareRoutine #SkincareSale #SkincareSet #HealEvolveThrive",
   "image": "creatives/2026-12-31-4-step-skin-kit.png",
   "canvaDesign": "https://www.canva.com/design/DAHfCzJMbEU",
@@ -8,5 +8,14 @@
   ],
   "style": "sale-icons",
   "kind": "esthetic",
-  "dueAt": "2026-12-31T12:00:00-05:00"
+  "dueAt": "2026-12-31T12:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b3575a72d966fc1e3d57969",
+      "dueAt": "2026-12-31T17:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-30T21:20:40.101Z"
 }
