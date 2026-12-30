@@ -13,5 +13,14 @@
   "style": "split-panel",
   "kind": "carousel",
   "carousel": "explainer",
-  "dueAt": "2026-12-31T09:00:00-05:00"
+  "dueAt": "2026-12-31T09:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b3514d50ddb17bb3ee5c10d",
+      "dueAt": "2026-12-31T14:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-30T14:27:33.514Z"
 }
