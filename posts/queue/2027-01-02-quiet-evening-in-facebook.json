@@ -1,0 +1,19 @@
+{
+  "channel": "facebook",
+  "text": "🌙 A quiet evening in. Swipe for three cozy picks:\n\n• Tassi Light $248: a tassel-inspired pendant with warm ambient light\n• Bay Beach + Bergamot Room & Linen Spray $29: scented with essential oils, 120 ml\n• Apple & Meadowsweet Tisane $13.95: a fruity loose herbal infusion with eight spices, 35 g\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #CozyHome #EveningRoutine #HerbalTea #HealEvolveThrive",
+  "images": [
+    "https://export-download.canva.com/GuAuE/DAHfOxGuAuE/-1/0/0009-a35dae17f8ed415ca2f026808942f5b2.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUHUDZHV36Y%2F20261231%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261231T191147Z&X-Amz-Expires=5852&X-Amz-Signature=68e3a2f127c4fa5b4efb878e73755da77e68c9599b1fa9e495db777682984fdc&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2031%20Dec%202026%2020%3A49%3A19%20GMT",
+    "https://export-download.canva.com/GuAuE/DAHfOxGuAuE/-1/0/0010-a35dae17f8ed415ca2f026808942f5b2.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUHUDZHV36Y%2F20261231%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261231T025517Z&X-Amz-Expires=65322&X-Amz-Signature=0c2a11dfb3d623e6e3991a69cb412f889ab86ad39254077ad61df43e7825bc0f&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2031%20Dec%202026%2021%3A03%3A59%20GMT",
+    "https://export-download.canva.com/GuAuE/DAHfOxGuAuE/-1/0/0011-a35dae17f8ed415ca2f026808942f5b2.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUHUDZHV36Y%2F20261230%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261230T213604Z&X-Amz-Expires=84071&X-Amz-Signature=dcec6204ab1bec0844ab8e1464346198b79278a3242c9eebc66ca64464756e01&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2031%20Dec%202026%2020%3A57%3A15%20GMT"
+  ],
+  "canvaDesign": "https://www.canva.com/design/DAHfOxGuAuE",
+  "products": [
+    "tassi-light",
+    "new-formula-spritz-room-linen-spray-bay-beach-bergamot",
+    "tisane-en-vrac-pomme-reine-des-pres"
+  ],
+  "style": "hero-collage",
+  "kind": "carousel",
+  "carousel": "theme",
+  "dueAt": "2027-01-02T20:30:00-05:00"
+}
