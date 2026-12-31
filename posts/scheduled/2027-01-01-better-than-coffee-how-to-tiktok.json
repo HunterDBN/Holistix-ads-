@@ -1,5 +1,5 @@
 {
-  "channel": "facebook",
+  "channel": "tiktok",
   "text": "☕ 3 ways to enjoy Better Than Coffee tea\n\n1. Pour it in place of your morning coffee\n2. Chill it for an iced tea\n3. Pack a pyramid bag for the office\n\nA black tea blend with notes of maple, apple and grapefruit. $22 for 15 pyramid tea bags.\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #BlackTea #TeaTime #MorningRoutine #HealEvolveThrive",
   "image": "creatives/2027-01-01-better-than-coffee-how-to.png",
   "canvaDesign": "https://www.canva.com/design/DAHfI0R5fgM",
@@ -8,5 +8,14 @@
   ],
   "style": "how-to-guide",
   "kind": "educational",
-  "dueAt": "2027-01-01T15:00:00-05:00"
+  "dueAt": "2027-01-01T15:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b36c7e37dc5efb273e3b3c0",
+      "dueAt": "2027-01-01T20:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-31T21:23:47.128Z"
 }
