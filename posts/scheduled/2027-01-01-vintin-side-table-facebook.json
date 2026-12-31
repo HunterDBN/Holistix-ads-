@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "📚 A cozy spot for every book. The Vintin Side Table, $378, is made from quality wood with a built-in nook for your books and magazines.\n\nStart the year with a reading corner you'll actually use.\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #SideTable #ReadingNook #HomeDecor #HealEvolveThrive",
   "image": "creatives/2027-01-01-vintin-side-table.png",
   "canvaDesign": "https://www.canva.com/design/DAHfI0R5fgM",
@@ -8,5 +8,14 @@
   ],
   "style": "photo-band",
   "kind": "esthetic",
-  "dueAt": "2027-01-01T12:00:00-05:00"
+  "dueAt": "2027-01-01T12:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b36aaba1ce30ac4b7a4836b",
+      "dueAt": "2027-01-01T17:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-31T19:19:22.256Z"
 }

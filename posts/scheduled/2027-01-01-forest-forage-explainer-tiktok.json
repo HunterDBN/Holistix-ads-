@@ -1,5 +1,5 @@
 {
-  "channel": "facebook",
+  "channel": "tiktok",
   "text": "🌿 Wild flavour in one shake: Forest Forage Shaker, $25. Swipe →\n\n• What it does: seasons your food with wild nettle, burdock, usnea, calendula petals and sea salt\n• How to use it: sprinkle on pasta, salads or eggs, or dust over roasted roots and mushrooms\n• Why you'll love it: wild-harvested in British Columbia, in a 105 g glass shaker with a bamboo lid\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #WildFood #Seasoning #MadeInBC #HealEvolveThrive",
   "images": [
     "creatives/2027-01-01-forest-forage-explainer-1.png",
@@ -13,5 +13,14 @@
   "style": "botanical-card",
   "kind": "carousel",
   "carousel": "explainer",
-  "dueAt": "2027-01-01T09:00:00-05:00"
+  "dueAt": "2027-01-01T09:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b36aab9e2ea5b483675f5bd",
+      "dueAt": "2027-01-01T14:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-31T19:19:21.717Z"
 }
