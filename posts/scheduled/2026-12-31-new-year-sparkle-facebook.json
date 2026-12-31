@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "🥂 Sparkle into the New Year. Swipe for three picks:\n\n• Dolko Earrings $60: freshwater pearl hoops, and the pearls come off for a simpler look\n• Satia Necklace $32: a fine beaded chain to wear alone or layered\n• La Tillia Ring $38: an 18k gold-plated signet with an engraved star, sizes 6 to 8\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #Jewelry #NewYearStyle #GoldJewelry #HealEvolveThrive",
   "images": [
     "creatives/2026-12-31-new-year-sparkle-1.png",
@@ -15,5 +15,14 @@
   "style": "hero-collage",
   "kind": "carousel",
   "carousel": "theme",
-  "dueAt": "2026-12-31T20:30:00-05:00"
+  "dueAt": "2026-12-31T20:30:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b35f2f82d966fc1e3065f17",
+      "dueAt": "2027-01-01T01:30:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-31T06:15:20.523Z"
 }

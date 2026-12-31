@@ -1,5 +1,5 @@
 {
-  "channel": "tiktok",
+  "channel": "facebook",
   "text": "🌙 A fresh start for the New Year. Swipe for three picks:\n\n• Palo Santo, 2 sticks with crystal $9.99 (single stick $4): a gentle, woodsy aroma for quiet moments\n• Clear Quartz Point $6: a small reminder of your intentions\n• Shizuka Ornament $66: calm, modern art in black, white or gold\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #NewYearRitual #PaloSanto #Crystals #HealEvolveThrive",
   "images": [
     "creatives/2026-12-31-fresh-start-ritual-1.png",
@@ -15,5 +15,14 @@
   "style": "framed-arch",
   "kind": "carousel",
   "carousel": "theme",
-  "dueAt": "2026-12-31T18:00:00-05:00"
+  "dueAt": "2026-12-31T18:00:00-05:00",
+  "buffer": [
+    {
+      "channel": "facebook",
+      "channelId": "6af80f3862b70b94b0297432",
+      "postId": "6b35f2f75871fb99d5b41c97",
+      "dueAt": "2026-12-31T23:00:00.000Z"
+    }
+  ],
+  "scheduledAt": "2026-12-31T06:15:19.634Z"
 }
