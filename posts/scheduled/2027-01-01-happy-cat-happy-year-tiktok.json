@@ -15,5 +15,14 @@
   "style": "quote-over-product",
   "kind": "carousel",
   "carousel": "theme",
-  "dueAt": "2027-01-01T20:30:00-05:00"
+  "dueAt": "2027-01-01T20:30:00-05:00",
+  "buffer": [
+    {
+      "channel": "tiktok",
+      "channelId": "6af80ed162b70b94b029717a",
+      "postId": "6b374c76392b2fb2d38d78b9",
+      "dueAt": "2027-01-02T01:30:00.000Z"
+    }
+  ],
+  "scheduledAt": "2027-01-01T06:49:26.942Z"
 }
