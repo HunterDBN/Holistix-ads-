@@ -1,0 +1,19 @@
+{
+  "channel": "facebook",
+  "text": "🌙 Your evening glow in three steps. Swipe →\n\n• 0.25% Retinol Serum $94: a gentle serum with hyaluronic acid, vitamin C and peptides. Use it at night, and wear SPF the next morning\n• Kama Ayurveda Kumkumadi Night Cream $27.49: an Ayurvedic cream with saffron, 8 g\n• GlowSense Face & Eye Roller $19.95: a resin massage tool for face, neck and eye area, in 5 colours\n\nFast shipping + 30-day money-back guarantee.\nShop now 👉 holistixhealth.ca\n\n#HolistixHealth #EveningRoutine #SkincareRoutine #FaceRoller #HealEvolveThrive",
+  "images": [
+    "https://export-download.canva.com/6ddeY/DAHfa26ddeY/-1/0/0006-ef2a4d04b118490c91db48c2c94167da.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUHUDZHV36Y%2F20261231%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261231T200400Z&X-Amz-Expires=88925&X-Amz-Signature=6a5cca8cfe1cc7c6867b180199f71a0bffa692470d41a102b67983c3e048402a&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2001%20Jan%202027%2020%3A46%3A05%20GMT",
+    "https://export-download.canva.com/6ddeY/DAHfa26ddeY/-1/0/0007-ef2a4d04b118490c91db48c2c94167da.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUHUDZHV36Y%2F20270101%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T030218Z&X-Amz-Expires=65244&X-Amz-Signature=47f10c5012e86ad702c378e533583c17c6c10bcfd04308cc7be45d6b06674d8f&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2001%20Jan%202027%2021%3A09%3A42%20GMT",
+    "https://export-download.canva.com/6ddeY/DAHfa26ddeY/-1/0/0008-ef2a4d04b118490c91db48c2c94167da.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUHUDZHV36Y%2F20261231%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261231T193444Z&X-Amz-Expires=91594&X-Amz-Signature=ca110db8beb84321193710ab090d1f20d8ce07a31ff461965b6a28f3b04c4fd2&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2001%20Jan%202027%2021%3A01%3A18%20GMT"
+  ],
+  "canvaDesign": "https://www.canva.com/design/DAHfa26ddeY",
+  "products": [
+    "0-25-retinol-serum",
+    "kama-ayurveda-kumkumadi-rejuvenating-brightening-night-cream",
+    "glowsense-face-eye-roller"
+  ],
+  "style": "framed-arch",
+  "kind": "carousel",
+  "carousel": "theme",
+  "dueAt": "2027-01-04T18:00:00-05:00"
+}
